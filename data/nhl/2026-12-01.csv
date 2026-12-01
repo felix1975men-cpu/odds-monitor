@@ -1858,3 +1858,432 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2026-12-01T21:09:15Z,scheduled,acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,pinnacle,spreads,Winnipeg Jets,1.5,1.45
 2026-12-01T21:09:15Z,scheduled,acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,pinnacle,totals,Over,6.0,1.85
 2026-12-01T21:09:15Z,scheduled,acc75cbc94e4d331aecc8fbaef409406,2026-12-03T02:40:00Z,Utah Mammoth,Winnipeg Jets,pinnacle,totals,Under,6.0,2.03
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,h2h,Calgary Flames,,2.24
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,h2h,Detroit Red Wings,,1.68
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,spreads,Calgary Flames,1.5,1.46
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,spreads,Detroit Red Wings,-1.5,2.8
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,totals,Over,5.5,1.87
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,h2h,Calgary Flames,,2.18
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,h2h,Detroit Red Wings,,1.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,spreads,Calgary Flames,1.5,1.47
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,spreads,Detroit Red Wings,-1.5,2.72
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,totals,Over,5.5,1.91
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,totals,Under,5.5,1.91
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,h2h,Calgary Flames,,2.25
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,h2h,Detroit Red Wings,,1.68
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,spreads,Calgary Flames,1.5,1.47
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,spreads,Detroit Red Wings,-1.5,2.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,totals,Over,5.5,1.83
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betrivers,totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,h2h,Calgary Flames,,2.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,h2h,Detroit Red Wings,,1.69
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,spreads,Calgary Flames,1.5,1.48
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,spreads,Detroit Red Wings,-1.5,2.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,totals,Over,5.5,1.87
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betmgm,totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betsson,h2h,Calgary Flames,,2.18
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betsson,h2h,Detroit Red Wings,,1.68
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betsson,spreads,Calgary Flames,1.5,1.48
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,betsson,spreads,Detroit Red Wings,-1.5,2.65
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,h2h,Calgary Flames,,2.26
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,h2h,Detroit Red Wings,,1.71
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,spreads,Calgary Flames,1.5,1.48
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,spreads,Detroit Red Wings,-1.5,2.8
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,totals,Over,5.5,1.9
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,totals,Under,5.5,1.98
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,h2h,Calgary Flames,,2.3
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,h2h,Detroit Red Wings,,1.74
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,h2h_lay,Calgary Flames,,2.36
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,h2h_lay,Detroit Red Wings,,1.76
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,spreads,Calgary Flames,1.5,1.51
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,spreads,Detroit Red Wings,-1.5,2.88
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,totals,Over,5.5,1.94
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,matchbook,totals,Under,5.5,2.02
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,h2h_3way,Calgary Flames,,2.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,h2h_3way,Detroit Red Wings,,2.11
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,h2h_3way,Draw,,4.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,spreads,Calgary Flames,1.5,1.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,spreads,Detroit Red Wings,-1.5,2.78
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,totals,Over,5.5,1.87
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,h2h,Florida Panthers,,1.74
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,h2h,New York Islanders,,2.14
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,spreads,Florida Panthers,-1.5,2.95
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,spreads,New York Islanders,1.5,1.42
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,totals,Over,5.5,1.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,totals,Under,5.5,1.98
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,h2h,Florida Panthers,,1.77
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,h2h,New York Islanders,,2.08
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,spreads,Florida Panthers,-1.5,2.94
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,spreads,New York Islanders,1.5,1.41
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,totals,Over,5.5,1.89
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,totals,Under,5.5,1.93
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,h2h,Florida Panthers,,1.73
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,h2h,New York Islanders,,2.16
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,spreads,Florida Panthers,-1.5,2.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,spreads,New York Islanders,1.5,1.42
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,totals,Over,5.5,1.82
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betrivers,totals,Under,5.5,2.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,h2h,Florida Panthers,,1.77
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,h2h,New York Islanders,,2.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,spreads,Florida Panthers,-1.5,2.9
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,spreads,New York Islanders,1.5,1.43
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,totals,Over,5.5,1.87
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betmgm,totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betsson,h2h,Florida Panthers,,1.73
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betsson,h2h,New York Islanders,,2.11
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betsson,spreads,Florida Panthers,-1.5,2.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,betsson,spreads,New York Islanders,1.5,1.42
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,h2h,Florida Panthers,,1.79
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,h2h,New York Islanders,,2.22
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,h2h_lay,Florida Panthers,,1.81
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,h2h_lay,New York Islanders,,2.28
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,spreads,Florida Panthers,-1.5,3.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,spreads,New York Islanders,1.5,1.46
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,totals,Over,5.5,1.92
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,matchbook,totals,Under,5.5,2.04
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,h2h,Florida Panthers,,1.78
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,h2h,New York Islanders,,2.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,spreads,Florida Panthers,-1.5,2.97
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,spreads,New York Islanders,1.5,1.44
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,totals,Over,5.5,1.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,totals,Under,5.5,2.04
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,h2h_3way,Florida Panthers,,2.26
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,h2h_3way,New York Islanders,,2.8
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,h2h_3way,Draw,,4.05
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,spreads,Florida Panthers,-1.5,2.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,spreads,New York Islanders,1.5,1.43
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,totals,Over,5.5,1.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,totals,Under,5.5,1.96
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,h2h,Vancouver Canucks,,4.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,h2h,Washington Capitals,,1.25
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,spreads,Vancouver Canucks,1.5,2.36
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,spreads,Washington Capitals,-1.5,1.62
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,totals,Over,6.5,1.68
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,totals,Under,6.5,2.24
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,h2h,Vancouver Canucks,,4.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,h2h,Washington Capitals,,1.25
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,spreads,Vancouver Canucks,1.5,2.32
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,spreads,Washington Capitals,-1.5,1.62
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,totals,Over,6.5,1.69
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,totals,Under,6.5,2.18
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,h2h,Vancouver Canucks,,4.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,h2h,Washington Capitals,,1.26
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,spreads,Vancouver Canucks,1.5,2.2
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,spreads,Washington Capitals,-1.5,1.67
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,totals,Over,6.5,1.71
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betrivers,totals,Under,6.5,2.14
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,h2h,Vancouver Canucks,,4.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,h2h,Washington Capitals,,1.25
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,spreads,Vancouver Canucks,2.5,1.77
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,spreads,Washington Capitals,-2.5,2.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,totals,Over,7.0,2.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betmgm,totals,Under,7.0,1.83
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,h2h,Vancouver Canucks,,4.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,h2h,Washington Capitals,,1.28
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,h2h_lay,Vancouver Canucks,,4.6
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,h2h_lay,Washington Capitals,,1.29
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,spreads,Vancouver Canucks,1.5,2.34
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,spreads,Washington Capitals,-1.5,1.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,totals,Over,6.5,1.68
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,matchbook,totals,Under,6.5,2.36
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betsson,h2h,Vancouver Canucks,,3.94
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betsson,h2h,Washington Capitals,,1.25
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betsson,spreads,Vancouver Canucks,1.5,2.15
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,betsson,spreads,Washington Capitals,-1.5,1.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,h2h,Vancouver Canucks,,4.28
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,h2h,Washington Capitals,,1.26
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,spreads,Vancouver Canucks,2.5,1.75
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,spreads,Washington Capitals,-2.5,2.18
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,totals,Over,7.0,2.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,totals,Under,7.0,1.79
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,h2h_3way,Vancouver Canucks,,5.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,h2h_3way,Washington Capitals,,1.45
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,h2h_3way,Draw,,5.4
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,spreads,Vancouver Canucks,2.5,1.71
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,spreads,Washington Capitals,-2.5,2.15
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,totals,Over,6.5,1.89
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,totals,Under,6.5,1.92
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Calgary Flames,-3.5,12.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Calgary Flames,-2.5,5.4
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Calgary Flames,-1.5,3.55
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Calgary Flames,2.5,1.23
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Calgary Flames,3.5,1.07
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Detroit Red Wings,3.5,1.03
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Detroit Red Wings,2.5,1.13
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Detroit Red Wings,1.5,1.27
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Detroit Red Wings,-2.5,3.9
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_spreads,Detroit Red Wings,-3.5,8.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,3.5,1.15
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,6.5,2.3
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,7.5,3.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,8.5,5.5
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Over,9.5,11.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,3.5,5.1
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,4.5,3.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,6.5,1.59
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,7.5,1.23
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,8.5,1.13
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,draftkings,alternate_totals,Under,9.5,1.04
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,1.5,1.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,2.5,1.21
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,3.5,1.06
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,-1.5,3.8
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,-2.5,6.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,-3.5,15.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Calgary Flames,-4.5,44.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,1.5,1.24
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,2.5,1.12
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,3.5,1.03
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,-1.5,2.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,-2.5,4.3
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,-3.5,9.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,-4.5,24.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_spreads,Detroit Red Wings,-5.5,61.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,3.5,1.15
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,5.5,1.89
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,6.5,2.4
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,7.5,4.3
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,8.5,6.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,9.5,14.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,10.5,21.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Over,11.5,56.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,2.5,17.5
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,3.5,5.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,4.5,3.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,5.5,1.89
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,6.5,1.56
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,7.5,1.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,8.5,1.12
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,9.5,1.03
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,fanduel,alternate_totals,Under,10.5,1.02
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Calgary Flames,1.5,1.48
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Calgary Flames,-2.5,6.15
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Calgary Flames,-1.5,4.1
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Calgary Flames,2.5,1.26
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Detroit Red Wings,-1.5,2.8
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Detroit Red Wings,2.5,1.13
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Detroit Red Wings,1.5,1.25
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_spreads,Detroit Red Wings,-2.5,3.98
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,5.5,1.9
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,5.0,1.44
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,6.0,2.11
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,6.5,2.34
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Over,8.5,5.96
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,5.5,1.98
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,4.5,3.76
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,5.0,2.9
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,6.0,1.77
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,6.5,1.64
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,pinnacle,alternate_totals,Under,8.5,1.15
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Calgary Flames,1.5,1.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Calgary Flames,2.5,1.23
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Calgary Flames,-1.5,4.0
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Calgary Flames,-2.5,6.7
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Detroit Red Wings,-1.5,2.78
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Detroit Red Wings,-2.5,4.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Detroit Red Wings,1.5,1.25
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_spreads,Detroit Red Wings,2.5,1.11
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,7.5,4.2
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,6.5,2.78
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,4.5,1.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,5.5,1.87
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,3.5,1.17
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Over,8.5,7.1
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,7.5,1.23
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,6.5,1.45
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,4.5,2.78
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,5.5,1.95
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,3.5,5.1
+2026-12-01T23:50:01Z,closing,18f5021e317bfc92f99f41354a3004ae,2026-12-02T00:10:00Z,Detroit Red Wings,Calgary Flames,coolbet,alternate_totals,Under,8.5,1.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,Florida Panthers,-3.5,8.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,Florida Panthers,-2.5,4.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,Florida Panthers,1.5,1.31
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,Florida Panthers,2.5,1.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,Florida Panthers,3.5,1.05
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,New York Islanders,3.5,1.06
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,New York Islanders,2.5,1.21
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,New York Islanders,-1.5,3.25
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,New York Islanders,-2.5,5.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_spreads,New York Islanders,-3.5,10.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,3.5,1.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,6.5,2.35
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,7.5,4.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,8.5,5.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Over,9.5,11.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,3.5,5.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,4.5,3.45
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,6.5,1.57
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,7.5,1.22
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,8.5,1.13
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,draftkings,alternate_totals,Under,9.5,1.04
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,1.5,1.28
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,2.5,1.14
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,3.5,1.03
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,-1.5,2.9
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,-2.5,4.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,-3.5,10.6
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,-4.5,25.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,Florida Panthers,-5.5,66.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,1.5,1.4
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,2.5,1.18
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,3.5,1.06
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,-1.5,3.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,-2.5,5.3
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,-3.5,14.2
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_spreads,New York Islanders,-4.5,44.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,3.5,1.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,5.5,1.86
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,6.5,2.38
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,7.5,4.3
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,8.5,6.3
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,9.5,14.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,10.5,21.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Over,11.5,50.0
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,2.5,19.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,3.5,5.2
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,4.5,3.4
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,5.5,1.91
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,6.5,1.57
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,7.5,1.21
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,8.5,1.11
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,9.5,1.03
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,fanduel,alternate_totals,Under,10.5,1.02
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,Florida Panthers,-1.5,2.97
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,Florida Panthers,-2.5,4.24
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,Florida Panthers,1.5,1.28
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,Florida Panthers,2.5,1.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,New York Islanders,1.5,1.44
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,New York Islanders,2.5,1.24
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,New York Islanders,-1.5,3.8
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_spreads,New York Islanders,-2.5,5.67
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,5.5,1.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,4.5,1.29
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,5.0,1.42
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,6.0,2.06
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,6.5,2.3
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Over,8.5,5.88
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,5.5,2.04
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,4.5,3.83
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,5.0,2.99
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,6.0,1.81
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,6.5,1.66
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,pinnacle,alternate_totals,Under,8.5,1.15
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,Florida Panthers,-2.5,4.3
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,Florida Panthers,1.5,1.27
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,Florida Panthers,-1.5,2.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,Florida Panthers,2.5,1.13
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,New York Islanders,2.5,1.22
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,New York Islanders,-1.5,3.8
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,New York Islanders,1.5,1.43
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_spreads,New York Islanders,-2.5,6.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,8.5,6.5
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,7.5,4.1
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,6.5,2.7
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,4.5,1.44
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,5.5,1.85
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Over,3.5,1.17
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,8.5,1.12
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,7.5,1.24
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,6.5,1.47
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,4.5,2.8
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,5.5,1.96
+2026-12-01T23:50:01Z,closing,8cc194f857794535b569d3138dbcb2fe,2026-12-02T00:10:00Z,New York Islanders,Florida Panthers,coolbet,alternate_totals,Under,3.5,5.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Vancouver Canucks,-2.5,11.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Vancouver Canucks,-1.5,6.75
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Vancouver Canucks,2.5,1.74
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Vancouver Canucks,3.5,1.32
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Washington Capitals,2.5,1.04
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Washington Capitals,1.5,1.1
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Washington Capitals,-2.5,1.95
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_spreads,Washington Capitals,-3.5,3.2
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,3.5,1.05
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,4.5,1.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,5.5,1.38
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,7.5,2.45
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,8.5,3.35
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Over,9.5,5.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,3.5,9.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,4.5,5.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,5.5,2.9
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,7.5,1.53
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,8.5,1.3
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,draftkings,alternate_totals,Under,9.5,1.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,1.5,2.28
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,2.5,1.74
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,3.5,1.28
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,4.5,1.11
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,5.5,1.04
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,-1.5,8.3
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,-2.5,14.8
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Vancouver Canucks,-3.5,39.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,1.5,1.07
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,2.5,1.03
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-1.5,1.61
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-2.5,2.08
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-3.5,3.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-4.5,6.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-5.5,12.2
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_spreads,Washington Capitals,-6.5,22.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,2.5,1.01
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,3.5,1.06
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,4.5,1.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,5.5,1.38
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,6.5,1.68
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,7.5,2.52
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,8.5,3.45
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,9.5,6.2
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,10.5,9.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,11.5,18.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Over,12.5,32.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,2.5,44.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,3.5,10.4
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,4.5,6.0
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,5.5,2.92
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,6.5,2.16
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,7.5,1.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,8.5,1.29
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,9.5,1.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,10.5,1.06
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,11.5,1.02
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,fanduel,alternate_totals,Under,12.5,1.01
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_spreads,Vancouver Canucks,2.5,1.75
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_spreads,Vancouver Canucks,1.5,2.3
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_spreads,Washington Capitals,-2.5,2.18
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_spreads,Washington Capitals,-1.5,1.65
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,7.0,2.12
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,6.0,1.52
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,6.5,1.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,7.5,2.61
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,8.0,3.24
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Over,9.5,6.7
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,7.0,1.79
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,6.0,2.62
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,6.5,2.22
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,7.5,1.53
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,8.0,1.37
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,pinnacle,alternate_totals,Under,9.5,1.13
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_spreads,Vancouver Canucks,1.5,2.23
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_spreads,Vancouver Canucks,2.5,1.71
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_spreads,Washington Capitals,-1.5,1.66
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_spreads,Washington Capitals,-2.5,2.15
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,6.5,1.89
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,4.5,1.21
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,5.5,1.44
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,7.5,2.6
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,8.5,3.9
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Over,3.5,1.07
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,6.5,1.92
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,4.5,4.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,5.5,2.8
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,7.5,1.5
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,8.5,1.26
+2026-12-01T23:50:01Z,closing,73f5b6d09294aee7eca8a4fa6e6d4edf,2026-12-02T00:10:00Z,Washington Capitals,Vancouver Canucks,coolbet,alternate_totals,Under,3.5,8.7
