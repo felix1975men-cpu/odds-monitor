@@ -1403,3 +1403,519 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2026-12-04T15:09:02Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,spreads,Seattle Kraken,1.5,1.7
 2026-12-04T15:09:02Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,totals,Over,6.5,1.83
 2026-12-04T15:09:02Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,totals,Under,6.5,2.07
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,h2h,New York Islanders,,1.62
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,h2h,San Jose Sharks,,2.36
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,spreads,New York Islanders,-1.5,2.42
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,spreads,San Jose Sharks,1.5,1.59
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,totals,Over,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,draftkings,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,h2h,New York Islanders,,1.62
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,h2h,San Jose Sharks,,2.35
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,spreads,New York Islanders,-1.5,2.45
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,spreads,San Jose Sharks,1.5,1.57
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,totals,Over,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betmgm,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,h2h,New York Islanders,,1.6
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,h2h,San Jose Sharks,,2.43
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,spreads,New York Islanders,-1.5,2.4
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,spreads,San Jose Sharks,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,totals,Over,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betrivers,totals,Under,6.5,1.94
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betsson,h2h,New York Islanders,,1.61
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betsson,h2h,San Jose Sharks,,2.31
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betsson,spreads,New York Islanders,-1.5,2.42
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,betsson,spreads,San Jose Sharks,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,h2h,New York Islanders,,1.61
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,h2h,San Jose Sharks,,2.36
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,spreads,New York Islanders,-1.5,2.48
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,spreads,San Jose Sharks,1.5,1.54
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,totals,Over,6.5,1.83
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,fanduel,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,h2h,New York Islanders,,1.69
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,h2h,San Jose Sharks,,2.44
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,h2h_lay,New York Islanders,,1.7
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,h2h_lay,San Jose Sharks,,2.46
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,spreads,New York Islanders,-1.5,2.5
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,spreads,San Jose Sharks,1.5,1.62
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,totals,Over,6.5,1.95
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,matchbook,totals,Under,6.5,2.0
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,h2h_3way,New York Islanders,,1.99
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,h2h_3way,San Jose Sharks,,3.1
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,h2h_3way,Draw,,4.5
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,spreads,New York Islanders,-1.5,2.45
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,spreads,San Jose Sharks,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,coolbet,totals,Under,6.5,1.75
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,h2h,New York Islanders,,1.65
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,h2h,San Jose Sharks,,2.4
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,spreads,New York Islanders,-1.5,2.46
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,spreads,San Jose Sharks,1.5,1.6
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,totals,Over,6.5,1.91
+2026-12-04T21:09:10Z,scheduled,218a62ec819ad6431dd5dc200d9159ff,2026-12-05T00:10:00Z,New York Islanders,San Jose Sharks,pinnacle,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,h2h,Chicago Blackhawks,,3.35
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,h2h,St Louis Blues,,1.34
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,spreads,Chicago Blackhawks,1.5,1.91
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,spreads,St Louis Blues,-1.5,1.91
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,draftkings,totals,Under,6.5,1.77
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,h2h,Chicago Blackhawks,,3.3
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,h2h,St Louis Blues,,1.34
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,spreads,Chicago Blackhawks,1.5,1.95
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,spreads,St Louis Blues,-1.5,1.87
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,totals,Over,6.0,1.87
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betmgm,totals,Under,6.0,1.95
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,h2h,Chicago Blackhawks,,3.3
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,h2h,St Louis Blues,,1.35
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,spreads,Chicago Blackhawks,1.5,1.89
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,spreads,St Louis Blues,-1.5,1.89
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,totals,Over,6.5,2.08
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betrivers,totals,Under,6.5,1.74
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betsson,h2h,Chicago Blackhawks,,3.22
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betsson,h2h,St Louis Blues,,1.35
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betsson,spreads,Chicago Blackhawks,1.5,1.9
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,betsson,spreads,St Louis Blues,-1.5,1.9
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,h2h,Chicago Blackhawks,,3.3
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,h2h,St Louis Blues,,1.35
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,spreads,Chicago Blackhawks,1.5,1.94
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,spreads,St Louis Blues,-1.5,1.88
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,fanduel,totals,Under,6.5,1.75
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,h2h,Chicago Blackhawks,,3.5
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,h2h,St Louis Blues,,1.39
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,h2h_lay,Chicago Blackhawks,,3.6
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,h2h_lay,St Louis Blues,,1.4
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,spreads,Chicago Blackhawks,1.5,2.02
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,spreads,St Louis Blues,-1.5,1.93
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,totals,Over,5.5,1.77
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,matchbook,totals,Under,5.5,2.22
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,h2h_3way,Chicago Blackhawks,,4.7
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,h2h_3way,St Louis Blues,,1.6
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,h2h_3way,Draw,,4.8
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,spreads,Chicago Blackhawks,1.5,1.92
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,spreads,St Louis Blues,-1.5,1.89
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,totals,Over,5.5,1.7
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,coolbet,totals,Under,5.5,2.17
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,h2h,Chicago Blackhawks,,3.44
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,h2h,St Louis Blues,,1.36
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,spreads,Chicago Blackhawks,1.5,2.0
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,spreads,St Louis Blues,-1.5,1.88
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,totals,Over,6.0,1.93
+2026-12-04T21:09:10Z,scheduled,cb7bf8f46cd3dc0e96887169dd05f2a4,2026-12-05T01:10:00Z,St Louis Blues,Chicago Blackhawks,pinnacle,totals,Under,6.0,1.95
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,h2h,Buffalo Sabres,,1.51
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,h2h,Vancouver Canucks,,2.64
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,spreads,Buffalo Sabres,-1.5,2.24
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,spreads,Vancouver Canucks,1.5,1.68
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,totals,Over,6.5,1.82
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,draftkings,totals,Under,6.5,2.02
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,h2h,Buffalo Sabres,,1.53
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,h2h,Vancouver Canucks,,2.55
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,spreads,Buffalo Sabres,-1.5,2.25
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,spreads,Vancouver Canucks,1.5,1.67
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,totals,Over,6.5,1.83
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betmgm,totals,Under,6.5,2.0
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,h2h,Buffalo Sabres,,1.51
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,h2h,Vancouver Canucks,,2.63
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,spreads,Buffalo Sabres,-1.5,2.23
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,spreads,Vancouver Canucks,1.5,1.66
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,totals,Over,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betrivers,totals,Under,6.5,1.94
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betsson,h2h,Buffalo Sabres,,1.51
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betsson,h2h,Vancouver Canucks,,2.57
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betsson,spreads,Buffalo Sabres,-1.5,2.12
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,betsson,spreads,Vancouver Canucks,1.5,1.72
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,h2h,Buffalo Sabres,,1.52
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,h2h,Vancouver Canucks,,2.6
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,spreads,Buffalo Sabres,-1.5,2.24
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,spreads,Vancouver Canucks,1.5,1.66
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,totals,Over,6.5,1.83
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,fanduel,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,h2h,Buffalo Sabres,,1.55
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,h2h,Vancouver Canucks,,2.74
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,h2h_lay,Buffalo Sabres,,1.57
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,h2h_lay,Vancouver Canucks,,2.8
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,spreads,Buffalo Sabres,-1.5,2.32
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,spreads,Vancouver Canucks,1.5,1.7
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,totals,Over,6.5,1.87
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,matchbook,totals,Under,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,h2h_3way,Buffalo Sabres,,1.85
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,h2h_3way,Vancouver Canucks,,3.5
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,h2h_3way,Draw,,4.5
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,spreads,Buffalo Sabres,-1.5,2.23
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,spreads,Vancouver Canucks,1.5,1.66
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,totals,Over,6.5,2.05
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,coolbet,totals,Under,6.5,1.78
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,h2h,Buffalo Sabres,,1.53
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,h2h,Vancouver Canucks,,2.69
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,spreads,Buffalo Sabres,-1.5,2.26
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,spreads,Vancouver Canucks,1.5,1.7
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,totals,Over,6.5,1.81
+2026-12-04T21:09:10Z,scheduled,5752b61ba32837f68f50dbf83aee464f,2026-12-05T02:10:00Z,Vancouver Canucks,Buffalo Sabres,pinnacle,totals,Under,6.5,2.09
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,h2h,Anaheim Ducks,,1.51
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,h2h,Seattle Kraken,,2.64
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,spreads,Anaheim Ducks,-1.5,2.2
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,spreads,Seattle Kraken,1.5,1.7
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,totals,Over,6.5,1.77
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,draftkings,totals,Under,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,h2h,Anaheim Ducks,,1.5
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,h2h,Seattle Kraken,,2.65
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,spreads,Anaheim Ducks,-1.5,2.18
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,spreads,Seattle Kraken,1.5,1.69
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,totals,Over,6.5,1.77
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betmgm,totals,Under,6.5,2.05
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,h2h,Anaheim Ducks,,1.51
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,h2h,Seattle Kraken,,2.6
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,spreads,Anaheim Ducks,-1.5,2.25
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,spreads,Seattle Kraken,1.5,1.65
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,totals,Over,6.5,1.78
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betrivers,totals,Under,6.5,2.04
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betsson,h2h,Anaheim Ducks,,1.5
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betsson,h2h,Seattle Kraken,,2.6
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betsson,spreads,Anaheim Ducks,-1.5,2.25
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,betsson,spreads,Seattle Kraken,1.5,1.65
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,h2h,Anaheim Ducks,,1.5
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,h2h,Seattle Kraken,,2.64
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,spreads,Anaheim Ducks,-1.5,2.18
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,spreads,Seattle Kraken,1.5,1.69
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,totals,Over,6.5,1.78
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,fanduel,totals,Under,6.5,2.04
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,h2h_3way,Anaheim Ducks,,1.82
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,h2h_3way,Seattle Kraken,,3.58
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,h2h_3way,Draw,,4.6
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,spreads,Anaheim Ducks,-1.5,2.2
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,spreads,Seattle Kraken,1.5,1.68
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,totals,Over,6.5,2.0
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,coolbet,totals,Under,6.5,1.82
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,h2h,Anaheim Ducks,,1.52
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,h2h,Seattle Kraken,,2.9
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,h2h_lay,Anaheim Ducks,,1.53
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,h2h_lay,Seattle Kraken,,2.92
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,spreads,Anaheim Ducks,-1.5,2.2
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,spreads,Seattle Kraken,1.5,1.76
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,totals,Over,6.5,1.84
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,matchbook,totals,Under,6.5,2.08
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,h2h,Anaheim Ducks,,1.52
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,h2h,Seattle Kraken,,2.73
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,spreads,Anaheim Ducks,-1.5,2.23
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,spreads,Seattle Kraken,1.5,1.72
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,totals,Over,6.5,1.82
+2026-12-04T21:09:10Z,scheduled,e3f669dd03b3990212177a5202480869,2026-12-05T03:10:00Z,Anaheim Ducks,Seattle Kraken,pinnacle,totals,Under,6.5,2.08
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,h2h,Boston Bruins,,1.57
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,h2h,Detroit Red Wings,,2.45
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,spreads,Boston Bruins,-1.5,2.5
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,spreads,Detroit Red Wings,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,totals,Over,5.5,1.77
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,draftkings,totals,Under,5.5,2.1
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betsson,h2h,Boston Bruins,,1.57
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betsson,h2h,Detroit Red Wings,,2.42
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betsson,spreads,Boston Bruins,-1.5,2.42
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betsson,spreads,Detroit Red Wings,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,h2h,Boston Bruins,,1.57
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,h2h,Detroit Red Wings,,2.43
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,spreads,Boston Bruins,-1.5,2.48
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,spreads,Detroit Red Wings,1.5,1.54
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,totals,Over,5.5,1.73
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,betrivers,totals,Under,5.5,2.1
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,h2h,Boston Bruins,,1.56
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,h2h,Detroit Red Wings,,2.46
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,spreads,Boston Bruins,-1.5,2.46
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,spreads,Detroit Red Wings,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,totals,Over,5.5,1.78
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,fanduel,totals,Under,5.5,2.04
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,h2h,Boston Bruins,,1.55
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,h2h,Detroit Red Wings,,2.16
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,h2h_lay,Boston Bruins,,1.86
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,h2h_lay,Detroit Red Wings,,2.82
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,spreads,Boston Bruins,-1.5,2.18
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,spreads,Detroit Red Wings,1.5,1.48
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,totals,Over,5.5,1.71
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,matchbook,totals,Under,5.5,1.93
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,h2h,Boston Bruins,,1.6
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,h2h,Detroit Red Wings,,2.51
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,spreads,Boston Bruins,-1.5,2.53
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,spreads,Detroit Red Wings,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,totals,Over,6.0,2.02
+2026-12-04T21:09:10Z,scheduled,52ae2e941683c481406b9de58cd3baa3,2026-12-05T18:10:00Z,Boston Bruins,Detroit Red Wings,pinnacle,totals,Under,6.0,1.87
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,h2h,Florida Panthers,,1.93
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,h2h,Montréal Canadiens,,1.89
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,spreads,Florida Panthers,-1.5,3.25
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,spreads,Montréal Canadiens,1.5,1.36
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,totals,Over,5.5,1.77
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,draftkings,totals,Under,5.5,2.1
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betsson,h2h,Florida Panthers,,1.91
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betsson,h2h,Montréal Canadiens,,1.89
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betsson,spreads,Florida Panthers,1.5,1.35
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betsson,spreads,Montréal Canadiens,-1.5,3.25
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,h2h,Florida Panthers,,1.93
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,h2h,Montréal Canadiens,,1.91
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,spreads,Florida Panthers,1.5,1.34
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,spreads,Montréal Canadiens,-1.5,3.3
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,totals,Over,5.5,1.73
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,betrivers,totals,Under,5.5,2.12
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,h2h,Florida Panthers,,1.91
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,h2h,Montréal Canadiens,,1.91
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,spreads,Florida Panthers,1.5,1.34
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,spreads,Montréal Canadiens,-1.5,3.25
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,totals,Over,5.5,1.71
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,fanduel,totals,Under,5.5,2.14
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,h2h,Florida Panthers,,1.84
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,h2h,Montréal Canadiens,,1.77
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,h2h_lay,Florida Panthers,,2.3
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,h2h_lay,Montréal Canadiens,,2.18
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,spreads,Florida Panthers,1.5,1.31
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,spreads,Montréal Canadiens,-1.5,2.7
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,totals,Over,5.5,1.71
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,matchbook,totals,Under,5.5,1.94
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,h2h,Florida Panthers,,1.98
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,h2h,Montréal Canadiens,,1.93
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,spreads,Florida Panthers,1.5,1.36
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,spreads,Montréal Canadiens,-1.5,3.29
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,totals,Over,6.0,2.03
+2026-12-04T21:09:10Z,scheduled,7ddbb0a2ef1564cbfd54e9ce2e535aab,2026-12-05T18:10:00Z,Montréal Canadiens,Florida Panthers,pinnacle,totals,Under,6.0,1.86
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,h2h,Columbus Blue Jackets,,2.1
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,h2h,Nashville Predators,,1.77
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,spreads,Columbus Blue Jackets,1.5,1.43
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,spreads,Nashville Predators,-1.5,2.9
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,draftkings,totals,Under,6.5,1.77
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,h2h,Columbus Blue Jackets,,2.15
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,h2h,Nashville Predators,,1.73
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,spreads,Columbus Blue Jackets,1.5,1.43
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,spreads,Nashville Predators,-1.5,2.85
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,totals,Over,6.5,2.12
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betrivers,totals,Under,6.5,1.72
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,h2h,Columbus Blue Jackets,,2.12
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,h2h,Nashville Predators,,1.75
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,spreads,Columbus Blue Jackets,1.5,1.42
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,spreads,Nashville Predators,-1.5,2.9
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,fanduel,totals,Under,6.5,1.75
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,h2h,Columbus Blue Jackets,,2.06
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,h2h,Nashville Predators,,1.68
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,h2h_lay,Columbus Blue Jackets,,2.48
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,h2h_lay,Nashville Predators,,1.94
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,spreads,Columbus Blue Jackets,1.5,1.37
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,spreads,Nashville Predators,-1.5,2.52
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,totals,Over,5.5,1.66
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,matchbook,totals,Under,5.5,2.0
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,h2h,Columbus Blue Jackets,,2.16
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,h2h,Nashville Predators,,1.78
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,spreads,Columbus Blue Jackets,1.5,1.43
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,spreads,Nashville Predators,-1.5,2.96
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,totals,Over,6.0,1.94
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,pinnacle,totals,Under,6.0,1.94
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betsson,h2h,Columbus Blue Jackets,,2.11
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betsson,h2h,Nashville Predators,,1.73
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betsson,spreads,Columbus Blue Jackets,1.5,1.44
+2026-12-04T21:09:10Z,scheduled,6c174497d0013941d3e252f8a10d9ddf,2026-12-05T19:10:00Z,Nashville Predators,Columbus Blue Jackets,betsson,spreads,Nashville Predators,-1.5,2.8
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,h2h,New Jersey Devils,,1.68
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,h2h,Pittsburgh Penguins,,2.24
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,spreads,New Jersey Devils,-1.5,2.7
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,spreads,Pittsburgh Penguins,1.5,1.49
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,totals,Over,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,draftkings,totals,Under,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,h2h,New Jersey Devils,,1.67
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,h2h,Pittsburgh Penguins,,2.25
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,spreads,New Jersey Devils,-1.5,2.6
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,spreads,Pittsburgh Penguins,1.5,1.5
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,totals,Over,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betrivers,totals,Under,6.5,1.93
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,h2h,New Jersey Devils,,1.7
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,h2h,Pittsburgh Penguins,,2.18
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,spreads,New Jersey Devils,-1.5,2.6
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,spreads,Pittsburgh Penguins,1.5,1.5
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,totals,Over,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,fanduel,totals,Under,6.5,1.94
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,h2h,New Jersey Devils,,1.7
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,h2h,Pittsburgh Penguins,,2.28
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,spreads,New Jersey Devils,-1.5,2.7
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,spreads,Pittsburgh Penguins,1.5,1.5
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,totals,Over,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,pinnacle,totals,Under,6.5,2.01
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betsson,h2h,New Jersey Devils,,1.67
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betsson,h2h,Pittsburgh Penguins,,2.21
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betsson,spreads,New Jersey Devils,-1.5,2.65
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,betsson,spreads,Pittsburgh Penguins,1.5,1.48
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,h2h,New Jersey Devils,,1.64
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,h2h,Pittsburgh Penguins,,2.1
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,h2h_lay,New Jersey Devils,,1.91
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,h2h_lay,Pittsburgh Penguins,,2.54
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,spreads,New Jersey Devils,-1.5,2.46
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,spreads,Pittsburgh Penguins,1.5,1.42
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,totals,Over,6.5,1.79
+2026-12-04T21:09:10Z,scheduled,e801bea2525f49ff468786f9e634ef23,2026-12-05T20:10:00Z,Pittsburgh Penguins,New Jersey Devils,matchbook,totals,Under,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,h2h,Calgary Flames,,2.3
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,h2h,Washington Capitals,,1.65
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,spreads,Calgary Flames,1.5,1.52
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,spreads,Washington Capitals,-1.5,2.6
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,totals,Over,6.5,1.95
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,draftkings,totals,Under,6.5,1.87
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,h2h,Calgary Flames,,2.25
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,h2h,Washington Capitals,,1.67
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,spreads,Calgary Flames,1.5,1.5
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,spreads,Washington Capitals,-1.5,2.55
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,totals,Over,6.5,1.93
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betrivers,totals,Under,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,h2h,Calgary Flames,,2.26
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,h2h,Washington Capitals,,1.66
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,spreads,Calgary Flames,1.5,1.48
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,spreads,Washington Capitals,-1.5,2.68
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,totals,Over,6.5,2.04
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,fanduel,totals,Under,6.5,1.78
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,h2h,Calgary Flames,,2.38
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,h2h,Washington Capitals,,1.65
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,spreads,Calgary Flames,1.5,1.52
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,spreads,Washington Capitals,-1.5,2.63
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,totals,Over,6.5,2.0
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,pinnacle,totals,Under,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betsson,h2h,Calgary Flames,,2.25
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betsson,h2h,Washington Capitals,,1.65
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betsson,spreads,Calgary Flames,1.5,1.5
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,betsson,spreads,Washington Capitals,-1.5,2.55
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,h2h,Calgary Flames,,2.2
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,h2h,Washington Capitals,,1.58
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,h2h_lay,Calgary Flames,,2.7
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,h2h_lay,Washington Capitals,,1.84
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,spreads,Calgary Flames,1.5,1.41
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,spreads,Washington Capitals,-1.5,2.4
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,totals,Over,6.5,1.87
+2026-12-04T21:09:10Z,scheduled,67ab241d8f91e2f712554f3b544ebd0b,2026-12-05T20:40:00Z,Calgary Flames,Washington Capitals,matchbook,totals,Under,6.5,1.76
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,h2h,Ottawa Senators,,1.8
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,h2h,Tampa Bay Lightning,,2.05
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,spreads,Ottawa Senators,-1.5,2.95
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,spreads,Tampa Bay Lightning,1.5,1.42
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,totals,Over,5.5,1.8
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,draftkings,totals,Under,5.5,2.05
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,h2h,Ottawa Senators,,1.77
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,h2h,Tampa Bay Lightning,,2.1
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,spreads,Ottawa Senators,-1.5,2.95
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,spreads,Tampa Bay Lightning,1.5,1.4
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,totals,Over,5.5,1.74
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betrivers,totals,Under,5.5,2.08
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,h2h,Ottawa Senators,,1.76
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,h2h,Tampa Bay Lightning,,2.1
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,spreads,Ottawa Senators,-1.5,2.94
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,spreads,Tampa Bay Lightning,1.5,1.41
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,totals,Over,5.5,1.82
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,fanduel,totals,Under,5.5,2.0
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,h2h,Ottawa Senators,,1.79
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,h2h,Tampa Bay Lightning,,2.15
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,spreads,Ottawa Senators,-1.5,3.03
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,spreads,Tampa Bay Lightning,1.5,1.41
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,totals,Over,5.5,1.85
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,pinnacle,totals,Under,5.5,2.04
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betsson,h2h,Ottawa Senators,,1.75
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betsson,h2h,Tampa Bay Lightning,,2.08
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betsson,spreads,Ottawa Senators,-1.5,2.95
+2026-12-04T21:09:10Z,scheduled,b1ae067c63404367702432053e877779,2026-12-06T00:00:00Z,Ottawa Senators,Tampa Bay Lightning,betsson,spreads,Tampa Bay Lightning,1.5,1.4
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,h2h,Carolina Hurricanes,,1.34
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,h2h,Toronto Maple Leafs,,3.4
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,spreads,Carolina Hurricanes,-1.5,1.85
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,spreads,Toronto Maple Leafs,1.5,1.98
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,totals,Over,6.5,1.87
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,draftkings,totals,Under,6.5,1.95
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,h2h,Carolina Hurricanes,,1.34
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,h2h,Toronto Maple Leafs,,3.35
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,spreads,Carolina Hurricanes,-1.5,1.88
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,spreads,Toronto Maple Leafs,1.5,1.92
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,totals,Over,6.5,1.87
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betrivers,totals,Under,6.5,1.93
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,h2h,Carolina Hurricanes,,1.34
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,3.35
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,spreads,Carolina Hurricanes,-1.5,1.87
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,spreads,Toronto Maple Leafs,1.5,1.95
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,totals,Over,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,fanduel,totals,Under,6.5,1.94
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,h2h,Carolina Hurricanes,,1.36
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,h2h,Toronto Maple Leafs,,3.44
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,spreads,Carolina Hurricanes,-1.5,1.92
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,spreads,Toronto Maple Leafs,1.5,1.95
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,totals,Over,6.5,1.88
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,pinnacle,totals,Under,6.5,2.01
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betsson,h2h,Carolina Hurricanes,,1.34
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betsson,h2h,Toronto Maple Leafs,,3.28
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betsson,spreads,Carolina Hurricanes,-1.5,1.88
+2026-12-04T21:09:10Z,scheduled,61e8f0aa571c9388ce40cbe7af43b54b,2026-12-06T00:10:00Z,Carolina Hurricanes,Toronto Maple Leafs,betsson,spreads,Toronto Maple Leafs,1.5,1.95
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,h2h,Colorado Avalanche,,1.7
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,h2h,New York Rangers,,2.2
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,spreads,Colorado Avalanche,-1.5,2.8
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,spreads,New York Rangers,1.5,1.46
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,draftkings,totals,Under,6.5,1.77
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,h2h,Colorado Avalanche,,1.73
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,h2h,New York Rangers,,2.15
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,spreads,Colorado Avalanche,-1.5,2.8
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,spreads,New York Rangers,1.5,1.43
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,totals,Over,6.5,1.95
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betrivers,totals,Under,6.5,1.83
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,h2h,Colorado Avalanche,,1.66
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,h2h,New York Rangers,,2.26
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,spreads,Colorado Avalanche,-1.5,2.64
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,spreads,New York Rangers,1.5,1.49
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,totals,Over,6.5,2.14
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,fanduel,totals,Under,6.5,1.71
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,h2h,Colorado Avalanche,,1.72
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,h2h,New York Rangers,,2.26
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,spreads,Colorado Avalanche,-1.5,2.81
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,spreads,New York Rangers,1.5,1.47
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,totals,Over,6.0,1.89
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,pinnacle,totals,Under,6.0,2.0
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betsson,h2h,Colorado Avalanche,,1.69
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betsson,h2h,New York Rangers,,2.17
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betsson,spreads,Colorado Avalanche,-1.5,2.8
+2026-12-04T21:09:10Z,scheduled,6d3f9778321f30aca5cbf1682c7967f5,2026-12-06T00:10:00Z,New York Rangers,Colorado Avalanche,betsson,spreads,New York Rangers,1.5,1.44
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,h2h,Vegas Golden Knights,,1.62
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,h2h,Winnipeg Jets,,2.36
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,spreads,Vegas Golden Knights,-1.5,2.5
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,spreads,Winnipeg Jets,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,totals,Over,6.5,1.91
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,draftkings,totals,Under,6.5,1.91
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,h2h,Vegas Golden Knights,,1.6
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,h2h,Winnipeg Jets,,2.43
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,spreads,Vegas Golden Knights,-1.5,2.43
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,spreads,Winnipeg Jets,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,totals,Over,6.5,1.93
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betrivers,totals,Under,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,h2h,Vegas Golden Knights,,1.61
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,h2h,Winnipeg Jets,,2.36
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,spreads,Vegas Golden Knights,-1.5,2.48
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,spreads,Winnipeg Jets,1.5,1.54
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,totals,Over,6.5,1.96
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,fanduel,totals,Under,6.5,1.85
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,h2h,Vegas Golden Knights,,1.64
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,h2h,Winnipeg Jets,,2.42
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,spreads,Vegas Golden Knights,-1.5,2.57
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,spreads,Winnipeg Jets,1.5,1.55
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,totals,Over,6.5,1.98
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,pinnacle,totals,Under,6.5,1.91
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betsson,h2h,Vegas Golden Knights,,1.6
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betsson,h2h,Winnipeg Jets,,2.33
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betsson,spreads,Vegas Golden Knights,-1.5,2.42
+2026-12-04T21:09:10Z,scheduled,04739240b7624d53dc2a21983d7f536b,2026-12-06T00:10:00Z,Vegas Golden Knights,Winnipeg Jets,betsson,spreads,Winnipeg Jets,1.5,1.56
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,h2h,Minnesota Wild,,1.43
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,h2h,Philadelphia Flyers,,2.9
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,spreads,Minnesota Wild,-1.5,2.14
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,spreads,Philadelphia Flyers,1.5,1.74
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,totals,Over,6.5,2.14
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,draftkings,totals,Under,6.5,1.74
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,h2h,Minnesota Wild,,1.43
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,h2h,Philadelphia Flyers,,2.9
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,spreads,Minnesota Wild,-1.5,2.12
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,spreads,Philadelphia Flyers,1.5,1.72
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,totals,Over,6.5,2.1
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betrivers,totals,Under,6.5,1.73
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,h2h,Minnesota Wild,,1.41
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,h2h,Philadelphia Flyers,,2.98
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,spreads,Minnesota Wild,-1.5,2.06
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,spreads,Philadelphia Flyers,1.5,1.77
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,totals,Over,6.5,2.12
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,fanduel,totals,Under,6.5,1.72
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,h2h,Minnesota Wild,,1.45
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,h2h,Philadelphia Flyers,,2.96
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,spreads,Minnesota Wild,-1.5,2.18
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,spreads,Philadelphia Flyers,1.5,1.74
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,totals,Over,6.0,1.9
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,pinnacle,totals,Under,6.0,1.99
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betsson,h2h,Minnesota Wild,,1.43
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betsson,h2h,Philadelphia Flyers,,2.83
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betsson,spreads,Minnesota Wild,-1.5,2.08
+2026-12-04T21:09:10Z,scheduled,445739ead4aa8b65c0b90c9f6d47b0c6,2026-12-06T01:10:00Z,Minnesota Wild,Philadelphia Flyers,betsson,spreads,Philadelphia Flyers,1.5,1.75
