@@ -67,12 +67,26 @@ def tg_send(text):
         "text": text[:4000],
         "disable_web_page_preview": "true",
     }).encode()
-    try:
-        urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
-    except Exception as e:
-        # раньше ошибка глушилась и job оставался зелёным при пустом телеграме
-        print("Telegram send failed: %s" % e)
-        raise
+    # обрыв соединения с Telegram (Errno 104) бывает разовым: пробуем до 5 раз,
+    # с паузой 10, 20, 30, 40 секунд; ошибка 4xx от Telegram не повторяется
+    last = None
+    for attempt in range(1, 6):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
+            return
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429:
+                print("Telegram error %s: %s" % (e.code, e.read().decode("utf-8")[:300]))
+                raise
+            last = "HTTP %s" % e.code
+        except Exception as e:
+            last = e
+        print("Telegram attempt %d failed: %s" % (attempt, last))
+        if attempt < 5:
+            time.sleep(10 * attempt)
+    # раньше ошибка глушилась и job оставался зелёным при пустом телеграме
+    print("Telegram send failed after 5 attempts: %s" % last)
+    sys.exit(1)
 
 
 def score_of(game, team):
