@@ -52,7 +52,21 @@ COUNT_TYPES = (2, 3)  # регулярка и плей-офф; 1 — предс�
 TG_CHUNK = 3800
 
 
+MSG_NAME = "totals"
+def _save(text):
+    # копия сообщения в репозиторий, чтобы агент читал данные без Telegram
+    try:
+        d = os.path.join("data", "nhl", "msgs")
+        os.makedirs(d, exist_ok=True)
+        day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        with open(os.path.join(d, "%s-%s.txt" % (day, MSG_NAME)), "a", encoding="utf-8") as f:
+            f.write(text + "\n\n")
+    except Exception as e:
+        print("save copy failed: %s" % e)
+
+
 def _post(text):
+    _save(text)
     url = "https://api.telegram.org/bot%s/sendMessage" % os.environ["TG_TOKEN"]
     data = urllib.parse.urlencode({
         "chat_id": os.environ["TG_CHAT_ID"],

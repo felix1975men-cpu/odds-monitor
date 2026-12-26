@@ -5,6 +5,13 @@ on:
   #  - cron: "7 9 * * *"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: odds-commit
+  cancel-in-progress: false
+
 jobs:
   digest:
     runs-on: ubuntu-latest
@@ -20,3 +27,21 @@ jobs:
           TG_TOKEN: ${{ secrets.TG_TOKEN_NHL }}
           TG_CHAT_ID: ${{ secrets.TG_CHAT_ID }}
         run: python nhl_digest.py
+
+      - name: Commit data
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add -A data/nhl
+          if git diff --staged --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "nhl digest msgs $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep 5
+          done
+          echo "push failed after retries" >&2
+          exit 1
