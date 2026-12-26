@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Метод по тоталам · NHL</title><style>
+:root{--void:#070D1A;--surface:#0F1A33;--surface2:#16264A;--line:#24407A;--chalk:#EAF1FB;--muted:#8EA6C8;--lamp:#5CC8FF;--lampd:#2A6AA3;--win:#3DE08C;--loss:#FF6B8B;--accent:#FF8A3D;--gold:#FFD24A}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:radial-gradient(1200px 500px at 50% -100px,#1B2F66 0%,var(--void) 70%) no-repeat,var(--void);color:var(--chalk);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;padding:0 0 50px}
+.wrap{max-width:680px;margin:0 auto;padding:24px 14px 0}
+.eyebrow{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between}
+.dot{color:var(--lamp)}
+h1{font-size:32px;line-height:1.05;margin-top:6px;font-weight:700}
+h1 span{color:var(--lamp)}
+.sub{font-size:13px;color:var(--muted);margin:6px 0 18px;line-height:1.5}
+h2{font-size:17px;font-weight:800;margin:28px 0 10px;letter-spacing:.06em;text-transform:uppercase;border-left:4px solid var(--accent);padding-left:10px}
+.cap{font-size:11px;color:var(--muted);margin:-4px 0 8px;line-height:1.45}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.kpi{background:linear-gradient(180deg,var(--surface2),var(--surface));border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:10px;padding:12px 8px;text-align:center}
+.kpi .k{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:#9DB6FF;font-weight:700}
+.kpi .v{font-size:32px;font-weight:700;line-height:1.2;margin:2px 0;font-variant-numeric:tabular-nums}
+.kpi .s{font-size:11px;color:var(--muted)}
+.pos{color:var(--win)}.neg{color:var(--loss)}.neu{color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:12.5px;background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th{font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:#9DB6FF;background:var(--surface2);text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);font-weight:600}
+td{padding:9px 6px;border-bottom:1px solid rgba(36,54,66,.6);font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+.c{text-align:center}
+.kpi .v.neu{color:var(--gold)}.pct{font-weight:600}.pct.pos{color:var(--win)}.pct.neg{color:var(--loss)}.pct.neu{color:var(--gold)}.pct,.b{font-weight:700}
+.daysep{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:16px 0 8px}
+.note{grid-column:1/-1;font-size:10px;color:var(--muted);line-height:1.3}.note b{font-weight:700}.n-za b{color:#3DE08C}.n-pr b{color:#FF6B8B}.n-ne b{color:#FFD24A}
+.row{border-left:3px solid var(--accent)!important;display:grid;grid-template-columns:42px 1fr 54px 40px 26px;gap:5px;align-items:center;padding:5px 9px;font-size:11px;background:var(--surface);border:1px solid var(--line);border-radius:6px;margin-bottom:3px}
+.grp{font-size:9.5px;letter-spacing:.06em;color:var(--gold);background:rgba(255,210,74,.1);border:1px solid rgba(255,210,74,.4);font-weight:700;border-radius:3px;padding:2px 4px;text-align:center}
+.side{text-align:right;font-variant-numeric:tabular-nums;color:var(--muted);font-size:11px}
+.tot{text-align:right;font-variant-numeric:tabular-nums}
+.res{text-align:center;font-weight:700}
+.res.w{color:var(--win)}.res.l{color:var(--loss)}
+.so{color:var(--gold);font-size:9.5px;font-weight:700}
+.seqwrap{}
+.seqwrap::-webkit-scrollbar{height:4px}
+.seqwrap::-webkit-scrollbar-thumb{background:var(--lampd);border-radius:2px}
+.tscroll{overflow-x:auto;-webkit-overflow-scrolling:touch;margin-top:8px}
+.tinner{width:max-content;min-width:100%}
+.tinner table{width:100%;margin-bottom:10px;border:1px solid var(--line);border-radius:4px;overflow:visible}
+.tscroll::-webkit-scrollbar{height:4px}.tscroll::-webkit-scrollbar-thumb{background:var(--lampd);border-radius:2px}
+.tscroll td.nlab,.tscroll th.nlab{position:sticky;left:0;background:var(--surface);white-space:nowrap;z-index:1;padding:6px 8px 6px 6px}
+.tscroll td{padding:6px 6px;font-size:11.5px}
+.seq{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12px;letter-spacing:0;white-space:nowrap;line-height:1.3}
+.seq .w{color:var(--win)}
+.seq .l{color:var(--loss)}
+.seq .none{color:var(--muted);font-size:12px;letter-spacing:0}
+.nlab{white-space:nowrap}
+.note{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:11px 13px;margin-bottom:8px;font-size:12.5px;line-height:1.5}
+.tag{display:inline-block;font-size:9.5px;letter-spacing:.07em;text-transform:uppercase;color:var(--lamp);border:1px solid var(--lampd);border-radius:3px;padding:2px 6px;margin-bottom:6px}
+.crit{padding:13px 15px}
+.crit .lead{color:var(--muted);margin-bottom:10px}
+.crit ol{margin:0;padding-left:18px}
+.crit li{margin-bottom:9px;line-height:1.5}
+.crit li:last-child{margin-bottom:0}
+.crit b{color:#E8A33D;font-weight:600}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:4px;padding:18px 13px;text-align:center;font-size:12px;color:var(--muted)}
+tbody tr:nth-child(even) td{background:rgba(92,200,255,.04)}
+.note,.empty{border-radius:10px}
+.tag{color:var(--accent)!important;border-color:rgba(255,138,61,.5)!important}
+footer{text-align:center;font-size:10px;color:var(--muted);margin-top:22px}
+.scrollbox{overflow-y:auto;-webkit-overflow-scrolling:touch;background:var(--surface);border:1px solid var(--line);border-radius:4px;position:relative}
+.scrollbox table{border:none;border-radius:0;background:transparent}
+.scrollbox thead th{position:sticky;top:0;z-index:2;background:var(--surface);box-shadow:inset 0 -1px 0 var(--line)}
+.scrollbox::-webkit-scrollbar{width:4px}
+.scrollbox::-webkit-scrollbar-thumb{background:var(--lampd);border-radius:2px}
+.scrollbox tbody tr:last-child td{border-bottom:none}
+.logbox{overflow-y:auto;-webkit-overflow-scrolling:touch;position:relative;padding:0 2px}
+.logbox::-webkit-scrollbar{width:4px}
+.logbox::-webkit-scrollbar-thumb{background:var(--lampd);border-radius:2px}
+.logbox .daysep{position:sticky;top:0;z-index:2;background:var(--void);padding:6px 0;margin:10px 0 8px}
+.logbox .daysep:first-child{margin-top:0}
+tr.tot td{background:var(--surface2)!important;font-weight:800;text-align:inherit}tr.tot td:first-child{text-align:left}
+</style></head><body><div class="wrap">
+<div class="eyebrow"><span>МЕТОД <span class="dot">×</span> ТОТАЛЫ · NHL</span><span id="asof"></span></div>
+<h1>ТРИ <span>СТРОКИ</span></h1>
+<div class="sub">Собственный метод Сергея. Три строки голосуют: домашние игры хозяев, выездные игры гостей, очные на площадке хозяев. Учёт только по проходимости — банк не ведётся, ставка одна в день и по своей цене.</div>
+
+<div class="kpis" id="kpis"></div>
+
+<h2>Последовательности</h2>
+<div class="cap">Старые слева, свежие справа. Позиция считается внутри ДНЯ, а не тура.</div>
+<div class="daysep" style="margin-top:6px">Позиция дня</div>
+<table><thead><tr><th>Позиция</th><th class="c">Игр</th><th class="c">W–L</th><th class="c">%</th></tr></thead><tbody id="posstat"></tbody></table>
+<div class="daysep" style="margin-top:12px">Позиция в дне · серия</div><div class="tscroll" id="sc1" style="margin-top:0"><div class="tinner"><table><tbody id="seqpos"></tbody></table></div></div><div class="daysep" style="margin-top:6px">Категория · серия</div><div class="tscroll" id="sc2" style="margin-top:0"><div class="tinner"><table><tbody id="seqcat"></tbody></table></div></div>
+
+<h2>Проходимость знаков</h2>
+<div class="cap">Как часто знак каждого из пяти критериев совпал с фактом (тотал выше линии = +). Только по ВЕРДИКТНЫМ матчам (3-0 и проходящие 2-1).</div>
+<div class="cap" style="margin-top:-2px">1 сумма · 2 проход серии · 3 после противоположной · 4 после своей · 5 рифма · Σ вердикт строки</div>
+<div id="hit"></div>
+
+<h2>По категориям</h2>
+<table><thead><tr><th>Категория</th><th class="c">Игр</th><th class="c">W–L</th><th class="c">%</th></tr></thead><tbody id="cats"></tbody></table>
+
+<h2>По дням</h2>
+<div class="scrollbox" id="daysbox"><table><thead><tr><th>Дата</th><th class="c">3-0</th><th class="c">2-1</th><th class="c">Итог</th></tr></thead><tbody id="days"></tbody></table></div>
+
+<h2>Вердикты</h2>
+<div class="logbox" id="logbox"><div id="log"></div></div>
+
+<h2>Заметки</h2>
+<div class="note"><span class="tag">Отбор</span><div>3-0 — все три строки согласны. 2-1 — засчитывается ТОЛЬКО когда совпали строка хозяев и строка очных: строка гостей не учитывает фактор площадки и в паре не годится.</div></div>
+<div class="note"><span class="tag">Линия</span><div>Плюсы и минусы в истории ставятся против сегодняшней линии, задним числом по всем прошлым играм. Только .5. Когда книги стоят на целой (в NHL 6.0 — обычное дело), берётся ступенька .5 в ту сторону, которая СОХРАНЯЕТ вердикт голосования: ТМ → 6.5, ТБ → 5.5. Пропуск остаётся только если .5 не стоит минимум на двух книгах.</div></div>
+<div class="note"><span class="tag">Глубина</span><div>Дома и в гостях — по 60 игр с добором из прошлых сезонов (как в NFL): 41 домашняя игра за сезон одной глубины не даёт. Очные — только на площадке сегодняшних хозяев, сколько есть, потолок 60.</div></div>
+<div class="note"><span class="tag">ОТ и буллиты</span><div>Тотал считается по финальному счёту, включая овертайм и буллиты — так же, как в основном трекере. Буллитная победа добавляет искусственный +1; такие матчи помечены <span class="so">Б</span> и при разборе смотрятся отдельно.</div></div>
+<div class="note"><span class="tag">Вся выборка</span><div>В статистику идут ВСЕ вердикты дня, а не только тот, на который ставишь. Иначе процент меряет память, а не метод.</div></div>
+<div class="note"><span class="tag">Отдельно от трекера</span><div>Это не часть полного покрытия. Там свой банк, свои правила и все матчи подряд; здесь — отбор и одна ставка в день. Смешивать нельзя, иначе обе картины смажутся.</div></div>
+
+<h2>Пять критериев</h2>
+<div class="note crit">
+<div class="lead">Строка: старые знаки слева, свежие справа. Хвост — текущая серия, её знак и длина L. Общее правило «поезд ушёл»: прошлые серии короче L в счёт не идут. Вердикт строки — большинство из пяти голосов, ничьей быть не может.</div>
+<ol>
+<li><b>Суммы.</b> Чего в строке больше — плюсов или минусов. Поровну — голос по текущему знаку.</li>
+<li><b>Проход длины.</b> Прошлые серии текущего знака длиной не меньше L: чаще шли дальше или вставали ровно на L? Дальше — продолжение, вставали — слом. Поровну или нет прецедента — продолжение.</li>
+<li><b>После противоположной серии.</b> Серия перед хвостом имеет длину M. Найти прошлые серии противоположного знака ровно длиной M и посмотреть, какой длины была следующая за ними серия текущего знака. Дальше L — продолжение, ровно L — слом.</li>
+<li><b>После такой же серии.</b> Предыдущая серия текущего знака имеет длину N. Найти прошлые серии текущего знака ровно длиной N (если таких нет — длиной не меньше N) и посмотреть, какой длины была следующая серия того же знака. Счёт тот же.</li>
+<li><b>Рифма.</b> Самый длинный хвостовой блок не короче двух знаков, у которого есть более ранняя копия, целиком помещающаяся в строку и не пересекающаяся с самим хвостом. Голос — знак, шедший сразу за копией. Копий несколько — большинство. Копии нет — по текущему знаку.</li>
+</ol>
+</div>
+
+<footer>Проходимость по четырём категориям · банк не ведётся</footer>
+</div>
+
+<script>
+// Новый день СВЕРХУ массива.
+// d: день | g: матч (ХОЗЯЕВА - гости) | grp: 3-0 / 2-1 | side: ТБ / ТМ
+// line: линия | tot: сыграло (финальный счёт, с ОТ/Б) | so: true если решено буллитами | res: W / L
+// Порядок игр внутри дня = порядок разбора; от него считается позиция в дне.
+// Метки пяти критериев по КАЖДОЙ строке каждого матча (не только вердиктные). o = факт: tot>line → +. Новый день ДОБАВЛЯТЬ в конец.
+const MARKS = [
+ {d:"8 окт",g:"BOS - UTA",line:5.5,tot:7,h:"+++++",a:"+++++",x:"-----"},
+ {d:"8 окт",g:"BUF - DAL",line:6.5,tot:4,h:"-----",a:"-----",x:"+++-+"},
+ {d:"8 окт",g:"CAR - VAN",line:6.5,tot:9,h:"+++++",a:"+++++",x:"--+++"},
+ {d:"8 окт",g:"MTL - NSH",line:6.5,tot:7,h:"+--+-",a:"--+--",x:"-----"},
+ {d:"8 окт",g:"OTT - PHI",line:5.5,tot:3,h:"+++--",a:"+---+",x:"-----"},
+ {d:"8 окт",g:"TBL - MIN",line:5.5,tot:5,h:"+---+",a:"++-++",x:"-++++"},
+ {d:"8 окт",g:"NYI - CHI",line:5.5,tot:5,h:"++-+-",a:"+----",x:"-++++"},
+ {d:"8 окт",g:"STL - SJS",line:5.5,tot:5,h:"+++++",a:"+----",x:"---+-"},
+ {d:"8 окт",g:"CGY - COL",line:6.5,tot:10,h:"--+-+",a:"-----",x:"--+++"},
+ {d:"8 окт",g:"VGK - TOR",line:6.5,tot:7,h:"+--++",a:"+----",x:"++++-"},
+ {d:"10 окт",g:"BOS - PHI",line:5.5,tot:6,h:"+-+-+",a:"+----",x:"--+++"},
+ {d:"10 окт",g:"NJD - VAN",line:6.5,tot:5,h:"----+",a:"+++++",x:"-----"},
+ {d:"10 окт",g:"SJS - EDM",line:6.5,tot:4,h:"-++-+",a:"++++-",x:"-++-+"},
+ {d:"10 окт",g:"FLA - MIN",line:5.5,tot:5,h:"+--+-",a:"++-++",x:"++---"},
+ {d:"10 окт",g:"BUF - UTA",line:6.5,tot:5,h:"-++++",a:"-----",x:"-----"},
+ {d:"10 окт",g:"CHI - CAR",line:5.5,tot:7,h:"+++++",a:"+-+--",x:"+++++"},
+ {d:"10 окт",g:"COL - TOR",line:6.5,tot:9,h:"---+-",a:"+-+--",x:"++++-"},
+ {d:"10 окт",g:"MTL - DET",line:6.5,tot:1,h:"+++++",a:"-++++",x:"---++"},
+ {d:"10 окт",g:"OTT - NSH",line:5.5,tot:5,h:"+++-+",a:"+--+-",x:"++--+"},
+ {d:"10 окт",g:"PIT - DAL",line:6.5,tot:3,h:"++---",a:"-----",x:"-++++"},
+ {d:"10 окт",g:"STL - CBJ",line:5.5,tot:8,h:"++-+-",a:"+++++",x:"+++++"},
+ {d:"10 окт",g:"NYI - TBL",line:5.5,tot:8,h:"+-+++",a:"+++++",x:"-----"},
+ {d:"10 окт",g:"CGY - ANA",line:6.5,tot:6,h:"-----",a:"+-+-+",x:"---+-"},
+ {d:"10 окт",g:"VGK - LAK",line:5.5,tot:3,h:"++-++",a:"--+++",x:"++-+-"},
+ {d:"13 окт",g:"DET - NJD",line:5.5,tot:9,h:"++---",a:"--+--",x:"+-++-"},
+ {d:"13 окт",g:"CBJ - FLA",line:5.5,tot:10,h:"+----",a:"+++++",x:"--+++"},
+ {d:"13 окт",g:"MTL - BUF",line:6.5,tot:7,h:"-+-+-",a:"-+-++",x:"-++++"},
+ {d:"13 окт",g:"CAR - WSH",line:6.5,tot:6,h:"+----",a:"--+++",x:"-----"},
+ {d:"13 окт",g:"PHI - SEA",line:5.5,tot:5,h:"-----",a:"+--++",x:"+++++"},
+ {d:"13 окт",g:"NYR - TBL",line:5.5,tot:5,h:"-+++-",a:"+-+++",x:"--+--"},
+ {d:"13 окт",g:"OTT - STL",line:5.5,tot:9,h:"++-+-",a:"+++++",x:"-----"},
+ {d:"13 окт",g:"NYI - VAN",line:6.5,tot:5,h:"-++++",a:"+--+-",x:"+----"},
+ {d:"13 окт",g:"CHI - PIT",line:6.5,tot:8,h:"+--+-",a:"+----",x:"--+++"},
+ {d:"13 окт",g:"WPG - MIN",line:6.5,tot:7,h:"-++++",a:"-+-++",x:"-----"},
+ {d:"13 окт",g:"DAL - COL",line:5.5,tot:5,h:"++-+-",a:"+++-+",x:"++---"},
+ {d:"13 окт",g:"NSH - VGK",line:6.5,tot:7,h:"-----",a:"---++",x:"-+--+"},
+ {d:"13 окт",g:"UTA - TOR",line:6.5,tot:9,h:"--+-+",a:"+++++",x:"+++++"},
+ {d:"13 окт",g:"ANA - CGY",line:6.5,tot:6,h:"+-+++",a:"---+-",x:"----+"},
+ {d:"13 окт",g:"LAK - EDM",line:6.5,tot:5,h:"-----",a:"++-++",x:"--+-+"},
+ {d:"13 окт",g:"SJS - BOS",line:6.5,tot:9,h:"--+-+",a:"-----",x:"-----"},
+ {d:"15 окт",g:"FLA - VAN",line:6.5,tot:5,h:"---+-",a:"++-+-",x:"++-+-"},
+ {d:"15 окт",g:"NJD - NYR",line:5.5,tot:8,h:"++-++",a:"+----",x:"-++++"},
+ {d:"15 окт",g:"OTT - NYI",line:5.5,tot:3,h:"+++++",a:"+++-+",x:"+----"},
+ {d:"15 окт",g:"TBL - SEA",line:6.5,tot:7,h:"----+",a:"-----",x:"+++++"},
+ {d:"15 окт",g:"TOR - BUF",line:6.5,tot:9,h:"+++++",a:"+++++",x:"--+++"},
+ {d:"15 окт",g:"DET - PHI",line:5.5,tot:3,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"15 окт",g:"CHI - WPG",line:6.5,tot:7,h:"+++++",a:"-++--",x:"--+++"},
+ {d:"15 окт",g:"MIN - STL",line:5.5,tot:9,h:"++---",a:"+++-+",x:"-+---"},
+ {d:"15 окт",g:"NSH - SJS",line:6.5,tot:5,h:"-----",a:"+--+-",x:"-----"},
+ {d:"15 окт",g:"EDM - UTA",line:6.5,tot:6,h:"+++++",a:"---++",x:"+++++"},
+ {d:"15 окт",g:"VGK - CGY",line:6.5,tot:8,h:"-+-++",a:"--+--",x:"-++++"},
+ {d:"17 окт",g:"WSH - NJD",line:6.5,tot:6,h:"--+--",a:"-----",x:"-----"},
+ {d:"17 окт",g:"WPG - CAR",line:6.5,tot:5,h:"--+++",a:"-----",x:"--+-+"},
+ {d:"17 окт",g:"TBL - VAN",line:6.5,tot:6,h:"--+-+",a:"+++++",x:"+++++"},
+ {d:"17 окт",g:"FLA - SEA",line:6.5,tot:11,h:"-++++",a:"-++-+",x:"--++-"},
+ {d:"17 окт",g:"CHI - DAL",line:5.5,tot:4,h:"++++-",a:"-++++",x:"+++++"},
+ {d:"17 окт",g:"CBJ - NYR",line:6.5,tot:1,h:"+++++",a:"--+++",x:"--+-+"},
+ {d:"17 окт",g:"DET - SJS",line:6.5,tot:7,h:"-----",a:"+----",x:"---+-"},
+ {d:"17 окт",g:"MTL - BUF",line:6.5,tot:7,h:"+-+--",a:"++-+-",x:"---+-"},
+ {d:"17 окт",g:"PHI - OTT",line:5.5,tot:4,h:"-++++",a:"+++++",x:"---+-"},
+ {d:"17 окт",g:"TOR - NYI",line:6.5,tot:5,h:"+----",a:"----+",x:"-----"},
+ {d:"17 окт",g:"NSH - STL",line:5.5,tot:7,h:"---++",a:"+++++",x:"-++++"},
+ {d:"17 окт",g:"LAK - BOS",line:5.5,tot:5,h:"+----",a:"+--++",x:"+---+"},
+ {d:"17 окт",g:"UTA - EDM",line:6.5,tot:8,h:"-----",a:"+----",x:"+++++"},
+ {d:"17 окт",g:"VGK - PIT",line:6.5,tot:8,h:"++++-",a:"+--+-",x:"+++++"},
+ {d:"25 окт",g:"CHI - FLA",line:6.5,tot:5,h:"---+-",a:"+++++",x:"---+-"},
+ {d:"25 окт",g:"DAL - NYI",line:5.5,tot:9,h:"+---+",a:"-++-+",x:"-----"},
+ {d:"25 окт",g:"WPG - MTL",line:5.5,tot:3,h:"-----",a:"++-+-",x:"+++++"},
+ {d:"25 окт",g:"NSH - COL",line:6.5,tot:8,h:"-----",a:"-++++",x:"+++++"},
+ {d:"25 окт",g:"VAN - MIN",line:6.5,tot:6,h:"+++++",a:"-++++",x:"--+++"},
+ {d:"26 окт",g:"NYR - LAK",line:5.5,tot:9,h:"--+++",a:"--++-",x:"+++--"},
+ {d:"26 окт",g:"CGY - TOR",line:6.5,tot:7,h:"-----",a:"+--+-",x:"-----"},
+ {d:"26 окт",g:"EDM - DET",line:6.5,tot:7,h:"+++++",a:"--+-+",x:"-----"},
+ {d:"27 окт",g:"PHI - CBJ",line:5.5,tot:7,h:"--+++",a:"+++-+",x:"+---+"},
+ {d:"27 окт",g:"CAR - BOS",line:6.5,tot:3,h:"++---",a:"+++++",x:"-----"},
+ {d:"27 окт",g:"CHI - LAK",line:5.5,tot:3,h:"+---+",a:"--+--",x:"-----"},
+ {d:"27 окт",g:"DAL - NJD",line:5.5,tot:6,h:"+++++",a:"-----",x:"-+++-"},
+ {d:"27 окт",g:"NSH - NYI",line:5.5,tot:7,h:"+++++",a:"+++++",x:"-++--"},
+ {d:"27 окт",g:"STL - MTL",line:6.5,tot:2,h:"-+++-",a:"-----",x:"-----"},
+ {d:"27 окт",g:"WPG - FLA",line:5.5,tot:6,h:"---+-",a:"+++++",x:"++-++"},
+ {d:"27 окт",g:"UTA - MIN",line:6.5,tot:4,h:"+-+--",a:"-----",x:"+++++"},
+ {d:"27 окт",g:"ANA - VAN",line:6.5,tot:11,h:"+++++",a:"+----",x:"-++++"},
+ {d:"27 окт",g:"VGK - OTT",line:6.5,tot:5,h:"+--+-",a:"---+-",x:"++++-"},
+ {d:"27 окт",g:"SJS - BUF",line:6.5,tot:2,h:"-+-++",a:"+-+--",x:"---+-"},
+ {d:"28 окт",g:"WSH - PHI",line:6.5,tot:7,h:"--++-",a:"-----",x:"-----"},
+ {d:"28 окт",g:"EDM - CGY",line:6.5,tot:4,h:"+-+-+",a:"-----",x:"-----"},
+ {d:"28 окт",g:"COL - NJD",line:6.5,tot:7,h:"-++++",a:"-+---",x:"-++++"},
+ {d:"28 окт",g:"SEA - TOR",line:6.5,tot:9,h:"-----",a:"++++-",x:"--+++"},
+ {d:"29 окт",g:"CAR - CBJ",line:6.5,tot:5,h:"+----",a:"-++-+",x:"-----"},
+ {d:"29 окт",g:"PIT - UTA",line:6.5,tot:7,h:"---+-",a:"-+---",x:"+++++"},
+ {d:"29 окт",g:"TBL - WPG",line:5.5,tot:10,h:"+++-+",a:"+++++",x:"----+"},
+ {d:"29 окт",g:"DET - CHI",line:5.5,tot:5,h:"++-++",a:"+++++",x:"++++-"},
+ {d:"29 окт",g:"DAL - MTL",line:6.5,tot:7,h:"-++-+",a:"-----",x:"-++-+"},
+ {d:"29 окт",g:"MIN - NYI",line:5.5,tot:7,h:"+++++",a:"+++++",x:"+-+--"},
+ {d:"29 окт",g:"NSH - WSH",line:6.5,tot:7,h:"-++++",a:"-----",x:"----+"},
+ {d:"29 окт",g:"STL - BOS",line:5.5,tot:5,h:"+++++",a:"++-++",x:"+++++"},
+ {d:"29 окт",g:"ANA - BUF",line:6.5,tot:13,h:"+-+-+",a:"+----",x:"---+-"},
+ {d:"29 окт",g:"LAK - OTT",line:5.5,tot:11,h:"+++++",a:"+----",x:"-+-++"},
+ {d:"29 окт",g:"SJS - VAN",line:6.5,tot:5,h:"----+",a:"+-+-+",x:"-+-+-"},
+ {d:"30 окт",g:"VGK - NJD",line:6.5,tot:7,h:"+++++",a:"-----",x:"-++-+"},
+ {d:"30 окт",g:"FLA - WPG",line:6.5,tot:7,h:"----+",a:"-----",x:"-+-++"},
+ {d:"30 окт",g:"CGY - SEA",line:6.5,tot:8,h:"--+--",a:"--+-+",x:"-++--"},
+ {d:"31 окт",g:"BOS - CHI",line:5.5,tot:9,h:"+++++",a:"+---+",x:"+++++"},
+ {d:"31 окт",g:"DET - STL",line:5.5,tot:9,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"31 окт",g:"NSH - TBL",line:6.5,tot:9,h:"-++++",a:"-++++",x:"--+--"},
+ {d:"31 окт",g:"NYI - EDM",line:6.5,tot:4,h:"-+---",a:"+--+-",x:"-----"},
+ {d:"31 окт",g:"LAK - BUF",line:5.5,tot:5,h:"+++++",a:"+++--",x:"+-++-"},
+ {d:"31 окт",g:"SJS - OTT",line:6.5,tot:6,h:"-----",a:"--+--",x:"-----"},
+ {d:"31 окт",g:"MTL - PIT",line:6.5,tot:9,h:"+----",a:"+++++",x:"--+-+"},
+ {d:"31 окт",g:"VAN - TOR",line:6.5,tot:6,h:"-+-++",a:"++++-",x:"--+--"},
+ {d:"31 окт",g:"DAL - CBJ",line:5.5,tot:4,h:"+-+++",a:"+++++",x:"--+--"},
+ {d:"31 окт",g:"COL - CGY",line:6.5,tot:7,h:"-----",a:"--+--",x:"-+++-"},
+ {d:"1 ноя",g:"CAR - WPG",line:6.5,tot:7,h:"+----",a:"-----",x:"-+---"},
+ {d:"1 ноя",g:"WSH - MIN",line:6.5,tot:6,h:"-+++-",a:"-+--+",x:"-----"},
+ {d:"1 ноя",g:"PHI - UTA",line:5.5,tot:9,h:"-++++",a:"+--++",x:"-----"},
+ {d:"1 ноя",g:"NYR - EDM",line:6.5,tot:5,h:"-----",a:"+++++",x:"-----"},
+ {d:"1 ноя",g:"ANA - OTT",line:6.5,tot:9,h:"+++++",a:"----+",x:"----+"},
+ {d:"2 ноя",g:"BOS - VGK",line:6.5,tot:5,h:"-++++",a:"-----",x:"+++++"},
+ {d:"2 ноя",g:"FLA - DET",line:5.5,tot:8,h:"++-++",a:"+++--",x:"-----"},
+ {d:"2 ноя",g:"CHI - COL",line:6.5,tot:7,h:"-----",a:"-----",x:"----+"},
+ {d:"2 ноя",g:"SJS - CGY",line:6.5,tot:3,h:"-----",a:"----+",x:"--+--"},
+ {d:"3 ноя",g:"CBJ - COL",line:6.5,tot:9,h:"-++-+",a:"-+++-",x:"-----"},
+ {d:"3 ноя",g:"MTL - WPG",line:5.5,tot:9,h:"+++++",a:"+++++",x:"+----"},
+ {d:"3 ноя",g:"NYR - STL",line:5.5,tot:4,h:"-----",a:"+----",x:"---+-"},
+ {d:"3 ноя",g:"PHI - MIN",line:5.5,tot:6,h:"--+--",a:"++++-",x:"-----"},
+ {d:"3 ноя",g:"PIT - VGK",line:6.5,tot:5,h:"+++++",a:"-----",x:"----+"},
+ {d:"3 ноя",g:"TBL - DET",line:6.5,tot:6,h:"-----",a:"-+---",x:"-----"},
+ {d:"3 ноя",g:"TOR - UTA",line:6.5,tot:5,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"3 ноя",g:"WSH - DAL",line:5.5,tot:11,h:"++++-",a:"----+",x:"++--+"},
+ {d:"3 ноя",g:"NJD - EDM",line:6.5,tot:7,h:"-++++",a:"+----",x:"---+-"},
+ {d:"3 ноя",g:"NSH - CAR",line:6.5,tot:5,h:"-++++",a:"---+-",x:"-----"},
+ {d:"3 ноя",g:"VAN - ANA",line:6.5,tot:9,h:"--+++",a:"+----",x:"--+++"},
+ {d:"4 ноя",g:"BUF - OTT",line:6.5,tot:3,h:"-----",a:"-----",x:"-++++"},
+ {d:"4 ноя",g:"FLA - CHI",line:5.5,tot:8,h:"+-+-+",a:"+++++",x:"-+-++"},
+ {d:"4 ноя",g:"LAK - SJS",line:6.5,tot:9,h:"---++",a:"+++--",x:"-++--"},
+ {d:"4 ноя",g:"SEA - CGY",line:6.5,tot:3,h:"---+-",a:"-++--",x:"+++++"},
+ {d:"5 ноя",g:"CBJ - DAL",line:5.5,tot:3,h:"+++-+",a:"+++++",x:"-----"},
+ {d:"5 ноя",g:"DET - VGK",line:5.5,tot:3,h:"+--+-",a:"++-++",x:"+----"},
+ {d:"5 ноя",g:"MTL - UTA",line:6.5,tot:9,h:"++++-",a:"-----",x:"+++++"},
+ {d:"5 ноя",g:"NJD - STL",line:5.5,tot:9,h:"+-+--",a:"+++++",x:"-----"},
+ {d:"5 ноя",g:"NYI - CAR",line:5.5,tot:8,h:"-+-++",a:"--+++",x:"-----"},
+ {d:"5 ноя",g:"NYR - PHI",line:5.5,tot:5,h:"-++-+",a:"++++-",x:"-+-+-"},
+ {d:"5 ноя",g:"PIT - BOS",line:6.5,tot:8,h:"-+-+-",a:"----+",x:"-+---"},
+ {d:"5 ноя",g:"TBL - CHI",line:6.5,tot:5,h:"-++++",a:"--+--",x:"-++++"},
+ {d:"5 ноя",g:"WPG - VAN",line:6.5,tot:8,h:"--+++",a:"++-+-",x:"-----"},
+ {d:"5 ноя",g:"EDM - ANA",line:6.5,tot:9,h:"++-+-",a:"+-+++",x:"----+"},
+ {d:"5 ноя",g:"COL - NSH",line:6.5,tot:5,h:"++++-",a:"--+-+",x:"-----"},
+ {d:"6 ноя",g:"BUF - CBJ",line:6.5,tot:7,h:"-++-+",a:"-++++",x:"-----"},
+ {d:"6 ноя",g:"CGY - ANA",line:6.5,tot:8,h:"--+--",a:"+-+-+",x:"-----"},
+ {d:"6 ноя",g:"MIN - SJS",line:6.5,tot:5,h:"-----",a:"+++++",x:"---+-"},
+ {d:"7 ноя",g:"WSH - FLA",line:6.5,tot:7,h:"-+---",a:"+---+",x:"+++++"},
+ {d:"7 ноя",g:"NSH - STL",line:5.5,tot:4,h:"+-+-+",a:"+++--",x:"-++++"},
+ {d:"7 ноя",g:"SEA - NYR",line:6.5,tot:7,h:"----+",a:"-++++",x:"-----"},
+ {d:"7 ноя",g:"NYI - NJD",line:5.5,tot:9,h:"+++++",a:"++++-",x:"-----"},
+ {d:"7 ноя",g:"OTT - UTA",line:6.5,tot:6,h:"-----",a:"-++--",x:"-----"},
+ {d:"7 ноя",g:"TOR - MTL",line:6.5,tot:6,h:"+++++",a:"--+-+",x:"-----"},
+ {d:"7 ноя",g:"CAR - CHI",line:6.5,tot:11,h:"+++++",a:"-----",x:"-----"},
+ {d:"7 ноя",g:"DAL - SJS",line:6.5,tot:7,h:"-++-+",a:"++-+-",x:"-----"},
+ {d:"7 ноя",g:"MIN - TBL",line:6.5,tot:7,h:"-++++",a:"-++++",x:"-----"},
+ {d:"7 ноя",g:"COL - DET",line:6.5,tot:4,h:"---++",a:"--+-+",x:"---+-"},
+ {d:"7 ноя",g:"LAK - PIT",line:6.5,tot:7,h:"-++++",a:"++-++",x:"--+-+"},
+ {d:"7 ноя",g:"EDM - VAN",line:6.5,tot:6,h:"+++++",a:"+----",x:"-----"},
+ {d:"8 ноя",g:"BOS - FLA",line:6.5,tot:5,h:"-+-++",a:"+++-+",x:"--+--"},
+ {d:"8 ноя",g:"BUF - VGK",line:6.5,tot:5,h:"--+++",a:"-----",x:"-----"},
+ {d:"8 ноя",g:"WPG - TBL",line:6.5,tot:7,h:"---+-",a:"-++++",x:"+----"},
+ {d:"8 ноя",g:"CGY - PHI",line:5.5,tot:7,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"8 ноя",g:"TOR - NJD",line:6.5,tot:4,h:"+++++",a:"-----",x:"-----"},
+ {d:"8 ноя",g:"ANA - PIT",line:6.5,tot:7,h:"+++++",a:"+++++",x:"---++"},
+ {d:"9 ноя",g:"EDM - NYR",line:6.5,tot:4,h:"+++++",a:"-++++",x:"-++++"},
+ {d:"9 ноя",g:"VAN - PHI",line:6.5,tot:4,h:"+++++",a:"--+++",x:"--++-"},
+ {d:"9 ноя",g:"SJS - NYI",line:6.5,tot:5,h:"--+++",a:"-+---",x:"-----"},
+ {d:"10 ноя",g:"MTL - MIN",line:6.5,tot:3,h:"++++-",a:"----+",x:"---+-"},
+ {d:"10 ноя",g:"OTT - WSH",line:6.5,tot:5,h:"-----",a:"--+--",x:"--+--"},
+ {d:"10 ноя",g:"TOR - COL",line:6.5,tot:9,h:"+----",a:"-+++-",x:"-----"},
+ {d:"10 ноя",g:"WPG - NJD",line:6.5,tot:6,h:"-++++",a:"----+",x:"-++++"},
+ {d:"10 ноя",g:"CBJ - FLA",line:5.5,tot:5,h:"+++++",a:"++++-",x:"+++++"},
+ {d:"10 ноя",g:"STL - DET",line:5.5,tot:5,h:"+++++",a:"+++--",x:"+----"},
+ {d:"10 ноя",g:"LAK - NSH",line:6.5,tot:3,h:"-----",a:"-----",x:"---++"},
+ {d:"11 ноя",g:"BUF - TBL",line:6.5,tot:11,h:"-----",a:"--+--",x:"-++--"},
+ {d:"11 ноя",g:"CGY - NYR",line:5.5,tot:4,h:"+--+-",a:"+----",x:"+++++"},
+ {d:"11 ноя",g:"EDM - PHI",line:6.5,tot:5,h:"+---+",a:"-+++-",x:"++++-"},
+ {d:"11 ноя",g:"VGK - UTA",line:6.5,tot:8,h:"++++-",a:"----+",x:"--+++"},
+ {d:"11 ноя",g:"ANA - NSH",line:6.5,tot:6,h:"++-+-",a:"-----",x:"-++++"},
+ {d:"11 ноя",g:"SJS - PIT",line:6.5,tot:5,h:"-+-++",a:"+++++",x:"-----"},
+ {d:"12 ноя",g:"SEA - CAR",line:6.5,tot:5,h:"----+",a:"-+-++",x:"-+--+"},
+ {d:"12 ноя",g:"BOS - MTL",line:6.5,tot:7,h:"-----",a:"-+++-",x:"-++++"},
+ {d:"12 ноя",g:"CBJ - TBL",line:6.5,tot:4,h:"--+-+",a:"-+++-",x:"--+-+"},
+ {d:"12 ноя",g:"FLA - DET",line:5.5,tot:9,h:"+----",a:"+----",x:"--+--"},
+ {d:"12 ноя",g:"NJD - WSH",line:6.5,tot:7,h:"---+-",a:"----+",x:"--+--"},
+ {d:"12 ноя",g:"OTT - COL",line:6.5,tot:7,h:"-++-+",a:"-+++-",x:"+++++"},
+ {d:"12 ноя",g:"TOR - MIN",line:6.5,tot:7,h:"+++++",a:"----+",x:"--+--"},
+ {d:"12 ноя",g:"CHI - BUF",line:6.5,tot:5,h:"--+-+",a:"--+--",x:"-----"},
+ {d:"12 ноя",g:"DAL - WPG",line:5.5,tot:11,h:"++-+-",a:"+++++",x:"-++--"},
+ {d:"12 ноя",g:"UTA - STL",line:6.5,tot:1,h:"-+-+-",a:"-+++-",x:"-++++"},
+ {d:"12 ноя",g:"LAK - NYI",line:5.5,tot:7,h:"+--+-",a:"--+++",x:"---+-"},
+ {d:"13 ноя",g:"VAN - NYR",line:6.5,tot:6,h:"+++-+",a:"-+---",x:"-----"},
+ {d:"13 ноя",g:"VGK - NSH",line:6.5,tot:5,h:"+--++",a:"-+--+",x:"+++++"},
+ {d:"14 ноя",g:"CAR - SEA",line:6.5,tot:6,h:"+--+-",a:"-++++",x:"-----"},
+ {d:"14 ноя",g:"CHI - WPG",line:6.5,tot:9,h:"---+-",a:"++++-",x:"-++++"},
+ {d:"14 ноя",g:"MTL - COL",line:6.5,tot:5,h:"++--+",a:"-++++",x:"++++-"},
+ {d:"14 ноя",g:"BOS - MIN",line:5.5,tot:8,h:"++++-",a:"++++-",x:"-----"},
+ {d:"14 ноя",g:"CBJ - PHI",line:5.5,tot:7,h:"++-++",a:"+++-+",x:"-+-+-"},
+ {d:"14 ноя",g:"PIT - OTT",line:6.5,tot:5,h:"+++++",a:"-+++-",x:"-++-+"},
+ {d:"14 ноя",g:"STL - FLA",line:5.5,tot:5,h:"----+",a:"+++++",x:"-++++"},
+ {d:"14 ноя",g:"TBL - DET",line:6.5,tot:2,h:"-----",a:"--++-",x:"-++-+"},
+ {d:"14 ноя",g:"TOR - EDM",line:6.5,tot:1,h:"+----",a:"+----",x:"++++-"},
+ {d:"14 ноя",g:"WSH - NJD",line:6.5,tot:11,h:"--+++",a:"-++-+",x:"-+--+"},
+ {d:"14 ноя",g:"DAL - BUF",line:6.5,tot:2,h:"--+--",a:"-++++",x:"-----"},
+ {d:"14 ноя",g:"UTA - SJS",line:6.5,tot:11,h:"-++++",a:"++++-",x:"+-+++"},
+ {d:"14 ноя",g:"ANA - NYI",line:6.5,tot:8,h:"+++++",a:"-+---",x:"-++-+"},
+ {d:"14 ноя",g:"LAK - CGY",line:5.5,tot:5,h:"+++++",a:"+----",x:"-----"},
+ {d:"15 ноя",g:"PHI - EDM",line:6.5,tot:7,h:"--+-+",a:"+++-+",x:"-----"},
+ {d:"15 ноя",g:"ANA - CGY",line:6.5,tot:7,h:"+++++",a:"---++",x:"-----"},
+ {d:"15 ноя",g:"DAL - FLA",line:5.5,tot:3,h:"++++-",a:"++--+",x:"+---+"},
+ {d:"15 ноя",g:"SJS - NSH",line:6.5,tot:6,h:"----+",a:"----+",x:"-----"},
+ {d:"15 ноя",g:"VGK - VAN",line:6.5,tot:9,h:"++++-",a:"++---",x:"-----"},
+ {d:"16 ноя",g:"NYR - MTL",line:6.5,tot:4,h:"-----",a:"-----",x:"-----"},
+ {d:"16 ноя",g:"UTA - VAN",line:6.5,tot:5,h:"+-+++",a:"+---+",x:"-++++"},
+ {d:"17 ноя",g:"BOS - LAK",line:5.5,tot:3,h:"+++++",a:"----+",x:"-++--"},
+ {d:"17 ноя",g:"FLA - EDM",line:6.5,tot:7,h:"-+++-",a:"+----",x:"---+-"},
+ {d:"17 ноя",g:"NYI - CBJ",line:5.5,tot:6,h:"+++++",a:"+++++",x:"----+"},
+ {d:"17 ноя",g:"PHI - BUF",line:5.5,tot:7,h:"-+++-",a:"+----",x:"+++++"},
+ {d:"17 ноя",g:"WPG - OTT",line:5.5,tot:3,h:"+--+-",a:"+----",x:"++-+-"},
+ {d:"17 ноя",g:"CHI - TOR",line:6.5,tot:9,h:"---+-",a:"+----",x:"---++"},
+ {d:"17 ноя",g:"TBL - WSH",line:6.5,tot:7,h:"-----",a:"----+",x:"-++++"},
+ {d:"17 ноя",g:"MIN - NSH",line:6.5,tot:10,h:"-----",a:"----+",x:"---+-"},
+ {d:"17 ноя",g:"STL - ANA",line:6.5,tot:14,h:"-----",a:"+++++",x:"-----"},
+ {d:"17 ноя",g:"SJS - CGY",line:5.5,tot:7,h:"+-+++",a:"+++++",x:"-----"},
+ {d:"17 ноя",g:"VGK - DAL",line:5.5,tot:7,h:"+++++",a:"----+",x:"-++++"},
+ {d:"18 ноя",g:"DET - BOS",line:5.5,tot:5,h:"+++++",a:"+++-+",x:"--++-"},
+ {d:"18 ноя",g:"NJD - MTL",line:6.5,tot:5,h:"-++++",a:"-++++",x:"-+++-"},
+ {d:"18 ноя",g:"UTA - COL",line:6.5,tot:5,h:"-+---",a:"-----",x:"-----"},
+ {d:"19 ноя",g:"CAR - MTL",line:6.5,tot:3,h:"++-++",a:"--+-+",x:"--+-+"},
+ {d:"19 ноя",g:"OTT - PHI",line:5.5,tot:11,h:"+++++",a:"+++--",x:"-+-++"},
+ {d:"19 ноя",g:"PIT - STL",line:6.5,tot:7,h:"-+---",a:"-----",x:"--++-"},
+ {d:"19 ноя",g:"TOR - LAK",line:6.5,tot:7,h:"+++--",a:"-++-+",x:"-++++"},
+ {d:"19 ноя",g:"WSH - BUF",line:6.5,tot:9,h:"---+-",a:"--++-",x:"+++++"},
+ {d:"19 ноя",g:"WPG - NYI",line:5.5,tot:7,h:"+---+",a:"+++++",x:"+++++"},
+ {d:"19 ноя",g:"TBL - EDM",line:6.5,tot:4,h:"--+-+",a:"+++++",x:"-+---"},
+ {d:"19 ноя",g:"CGY - MIN",line:6.5,tot:5,h:"-----",a:"+-++-",x:"-----"},
+ {d:"19 ноя",g:"CHI - CBJ",line:5.5,tot:6,h:"++-+-",a:"++++-",x:"++++-"},
+ {d:"19 ноя",g:"COL - ANA",line:6.5,tot:4,h:"-+-++",a:"+++++",x:"-----"},
+ {d:"19 ноя",g:"SEA - VAN",line:6.5,tot:6,h:"---+-",a:"++-++",x:"+----"},
+ {d:"19 ноя",g:"VGK - DAL",line:5.5,tot:7,h:"+++++",a:"-++++",x:"-++++"},
+ {d:"21 ноя",g:"CAR - EDM",line:6.5,tot:11,h:"+----",a:"+++++",x:"+--+-"},
+ {d:"21 ноя",g:"CGY - CHI",line:5.5,tot:7,h:"++--+",a:"++++-",x:"--+-+"},
+ {d:"21 ноя",g:"FLA - BUF",line:6.5,tot:7,h:"-++++",a:"+++++",x:"-----"},
+ {d:"21 ноя",g:"NSH - PIT",line:6.5,tot:7,h:"----+",a:"+---+",x:"----+"},
+ {d:"21 ноя",g:"BOS - WSH",line:6.5,tot:12,h:"----+",a:"--+++",x:"-----"},
+ {d:"21 ноя",g:"DET - NYI",line:5.5,tot:5,h:"+--+-",a:"+++++",x:"-+-++"},
+ {d:"21 ноя",g:"MTL - PHI",line:5.5,tot:7,h:"+----",a:"+++-+",x:"++++-"},
+ {d:"21 ноя",g:"OTT - LAK",line:5.5,tot:6,h:"++-+-",a:"-----",x:"-----"},
+ {d:"21 ноя",g:"STL - NJD",line:5.5,tot:15,h:"+-+-+",a:"+++++",x:"+---+"},
+ {d:"21 ноя",g:"TOR - CBJ",line:6.5,tot:7,h:"+++++",a:"-++++",x:"-++++"},
+ {d:"21 ноя",g:"WPG - VGK",line:6.5,tot:9,h:"-+---",a:"-----",x:"---++"},
+ {d:"21 ноя",g:"UTA - ANA",line:6.5,tot:5,h:"-++++",a:"+--+-",x:"-----"},
+ {d:"21 ноя",g:"SJS - SEA",line:6.5,tot:7,h:"-+++-",a:"-----",x:"-----"},
+ {d:"21 ноя",g:"VAN - MIN",line:6.5,tot:7,h:"+--+-",a:"-----",x:"-----"},
+ {d:"22 ноя",g:"STL - EDM",line:6.5,tot:9,h:"-+++-",a:"+----",x:"-+-++"},
+ {d:"22 ноя",g:"DAL - PIT",line:6.5,tot:1,h:"----+",a:"++-++",x:"-----"},
+ {d:"22 ноя",g:"TBL - BUF",line:6.5,tot:8,h:"-++-+",a:"+++++",x:"-+++-"},
+ {d:"22 ноя",g:"NYR - CAR",line:6.5,tot:7,h:"--+-+",a:"--+--",x:"-----"},
+ {d:"22 ноя",g:"VAN - CHI",line:6.5,tot:9,h:"+++++",a:"---+-",x:"---+-"},
+ {d:"23 ноя",g:"NJD - CBJ",line:6.5,tot:5,h:"----+",a:"--+++",x:"---++"},
+ {d:"23 ноя",g:"MTL - LAK",line:6.5,tot:3,h:"++++-",a:"----+",x:"-----"},
+ {d:"23 ноя",g:"NYI - TOR",line:6.5,tot:6,h:"--+++",a:"+-++-",x:"++---"},
+ {d:"23 ноя",g:"OTT - CGY",line:5.5,tot:3,h:"+-+++",a:"+++++",x:"+++++"},
+ {d:"23 ноя",g:"WPG - UTA",line:6.5,tot:6,h:"--++-",a:"--+++",x:"-+---"},
+ {d:"23 ноя",g:"SEA - ANA",line:6.5,tot:5,h:"-----",a:"++---",x:"-----"},
+ {d:"23 ноя",g:"SJS - MIN",line:6.5,tot:7,h:"--++-",a:"++++-",x:"-++++"},
+ {d:"24 ноя",g:"EDM - VGK",line:6.5,tot:8,h:"+----",a:"-+++-",x:"-----"},
+ {d:"25 ноя",g:"BOS - WPG",line:6.5,tot:6,h:"-++--",a:"++++-",x:"--++-"},
+ {d:"25 ноя",g:"BUF - NYR",line:6.5,tot:6,h:"---+-",a:"-----",x:"-----"},
+ {d:"25 ноя",g:"CBJ - NJD",line:6.5,tot:5,h:"+++-+",a:"-++++",x:"----+"},
+ {d:"25 ноя",g:"FLA - OTT",line:5.5,tot:8,h:"++++-",a:"---+-",x:"+++-+"},
+ {d:"25 ноя",g:"NYI - STL",line:5.5,tot:5,h:"+++++",a:"++++-",x:"-----"},
+ {d:"25 ноя",g:"PIT - CGY",line:6.5,tot:9,h:"+++++",a:"-----",x:"-----"},
+ {d:"25 ноя",g:"TBL - CAR",line:6.5,tot:4,h:"-----",a:"-++++",x:"--+++"},
+ {d:"25 ноя",g:"WSH - PHI",line:6.5,tot:10,h:"-+++-",a:"-++-+",x:"---+-"},
+ {d:"25 ноя",g:"DET - VAN",line:6.5,tot:6,h:"-++++",a:"+++++",x:"-----"},
+ {d:"25 ноя",g:"DAL - NSH",line:5.5,tot:4,h:"-----",a:"+-+--",x:"---++"},
+ {d:"25 ноя",g:"MIN - UTA",line:6.5,tot:7,h:"-++--",a:"--+-+",x:"-----"},
+ {d:"25 ноя",g:"COL - MTL",line:6.5,tot:6,h:"---+-",a:"-----",x:"--+--"},
+ {d:"25 ноя",g:"SEA - CHI",line:6.5,tot:4,h:"-++--",a:"-----",x:"----+"},
+ {d:"25 ноя",g:"ANA - SJS",line:6.5,tot:7,h:"+++++",a:"+++--",x:"-++++"},
+ {d:"27 ноя",g:"BOS - TOR",line:6.5,tot:4,h:"-----",a:"+----",x:"--+-+"},
+ {d:"27 ноя",g:"NSH - UTA",line:6.5,tot:11,h:"-----",a:"--+++",x:"+--+-"},
+ {d:"27 ноя",g:"NJD - CGY",line:6.5,tot:8,h:"-+-++",a:"-----",x:"-++++"},
+ {d:"27 ноя",g:"STL - DAL",line:5.5,tot:8,h:"+++-+",a:"+--++",x:"-++++"},
+ {d:"27 ноя",g:"CBJ - DET",line:5.5,tot:2,h:"++++-",a:"+---+",x:"-+-+-"},
+ {d:"27 ноя",g:"PHI - VAN",line:6.5,tot:7,h:"-+-+-",a:"--+++",x:"-++++"},
+ {d:"27 ноя",g:"TBL - OTT",line:5.5,tot:8,h:"+++-+",a:"+++-+",x:"+++++"},
+ {d:"27 ноя",g:"WSH - FLA",line:6.5,tot:5,h:"-+++-",a:"++--+",x:"+-+--"},
+ {d:"27 ноя",g:"ANA - LAK",line:6.5,tot:8,h:"+++++",a:"-++-+",x:"-----"},
+ {d:"27 ноя",g:"MIN - COL",line:6.5,tot:7,h:"+++++",a:"-----",x:"-----"},
+ {d:"27 ноя",g:"SJS - VGK",line:6.5,tot:5,h:"-++++",a:"--++-",x:"+++++"},
+ {d:"27 ноя",g:"CHI - NYR",line:6.5,tot:3,h:"--+-+",a:"-----",x:"-----"},
+ {d:"27 ноя",g:"NYI - WPG",line:6.5,tot:4,h:"--+-+",a:"+---+",x:"-----"},
+ {d:"27 ноя",g:"BUF - PIT",line:6.5,tot:9,h:"-----",a:"++-++",x:"-++++"},
+ {d:"27 ноя",g:"EDM - SEA",line:6.5,tot:6,h:"+++++",a:"-++++",x:"++--+"},
+ {d:"28 ноя",g:"VGK - MTL",line:6.5,tot:8,h:"+----",a:"-----",x:"-+--+"},
+ {d:"28 ноя",g:"FLA - TBL",line:6.5,tot:3,h:"+++++",a:"----+",x:"+---+"},
+ {d:"28 ноя",g:"CAR - OTT",line:6.5,tot:5,h:"+++++",a:"-++++",x:"-----"},
+ {d:"28 ноя",g:"DET - NSH",line:5.5,tot:5,h:"+-+-+",a:"--+-+",x:"+++++"},
+ {d:"28 ноя",g:"NJD - WPG",line:6.5,tot:3,h:"--++-",a:"-+-++",x:"--++-"},
+ {d:"28 ноя",g:"NYR - CGY",line:5.5,tot:1,h:"--+-+",a:"+++++",x:"----+"},
+ {d:"28 ноя",g:"PIT - TOR",line:6.5,tot:5,h:"+++++",a:"+++++",x:"++++-"},
+ {d:"28 ноя",g:"STL - WSH",line:6.5,tot:5,h:"--+--",a:"+--+-",x:"--+--"},
+ {d:"28 ноя",g:"PHI - NYI",line:5.5,tot:3,h:"-+++-",a:"+-+-+",x:"+-+--"},
+ {d:"28 ноя",g:"DAL - UTA",line:5.5,tot:11,h:"--+-+",a:"++++-",x:"+++++"},
+ {d:"28 ноя",g:"COL - SJS",line:6.5,tot:9,h:"-----",a:"+-+++",x:"-++++"},
+ {d:"28 ноя",g:"LAK - ANA",line:6.5,tot:9,h:"-++--",a:"+--++",x:"--+-+"},
+ {d:"28 ноя",g:"SEA - EDM",line:6.5,tot:5,h:"-++++",a:"+++++",x:"-----"},
+ {d:"29 ноя",g:"CHI - MIN",line:5.5,tot:5,h:"+----",a:"+---+",x:"-----"},
+ {d:"29 ноя",g:"BOS - VAN",line:6.5,tot:7,h:"-----",a:"+----",x:"---+-"},
+ {d:"30 ноя",g:"NSH - OTT",line:5.5,tot:5,h:"+++--",a:"--+-+",x:"-++++"},
+ {d:"30 ноя",g:"NYR - CAR",line:6.5,tot:5,h:"-----",a:"--+-+",x:"--++-"},
+ {d:"30 ноя",g:"PIT - CBJ",line:6.5,tot:8,h:"-++-+",a:"--+--",x:"-+++-"},
+ {d:"30 ноя",g:"TOR - PHI",line:6.5,tot:5,h:"+----",a:"--+--",x:"-----"},
+ {d:"30 ноя",g:"WPG - CHI",line:6.5,tot:5,h:"-----",a:"----+",x:"-++-+"},
+ {d:"30 ноя",g:"UTA - MTL",line:6.5,tot:1,h:"-+---",a:"--+--",x:"+++++"},
+ {d:"1 дек",g:"DET - CGY",line:5.5,tot:4,h:"+++--",a:"++---",x:"+----"},
+ {d:"1 дек",g:"NYI - FLA",line:5.5,tot:9,h:"-----",a:"+---+",x:"-+-+-"},
+ {d:"1 дек",g:"WSH - VAN",line:6.5,tot:3,h:"-+-++",a:"+-+--",x:"--+++"},
+ {d:"1 дек",g:"NJD - SJS",line:6.5,tot:7,h:"-----",a:"++-++",x:"-----"},
+ {d:"1 дек",g:"BOS - COL",line:6.5,tot:9,h:"--+++",a:"-+++-",x:"-----"},
+ {d:"1 дек",g:"EDM - BUF",line:6.5,tot:5,h:"++-+-",a:"+++++",x:"-----"},
+ {d:"1 дек",g:"SEA - DAL",line:5.5,tot:6,h:"+++++",a:"+++++",x:"+----"},
+ {d:"1 дек",g:"ANA - MIN",line:6.5,tot:9,h:"+++++",a:"+--+-",x:"-----"},
+ {d:"1 дек",g:"LAK - VGK",line:6.5,tot:7,h:"-++++",a:"-----",x:"+++++"},
+ {d:"2 дек",g:"MTL - TBL",line:5.5,tot:3,h:"+++++",a:"+----",x:"---+-"},
+ {d:"2 дек",g:"STL - PIT",line:6.5,tot:5,h:"-+-+-",a:"+----",x:"--++-"},
+ {d:"2 дек",g:"UTA - WPG",line:6.5,tot:11,h:"-++-+",a:"-+-++",x:"+++++"},
+ {d:"3 дек",g:"CAR - CBJ",line:6.5,tot:5,h:"+-+--",a:"---+-",x:"-----"},
+ {d:"3 дек",g:"DET - COL",line:5.5,tot:4,h:"+----",a:"+++++",x:"-----"},
+ {d:"3 дек",g:"NYR - SJS",line:6.5,tot:13,h:"---++",a:"+-++-",x:"--+--"},
+ {d:"3 дек",g:"OTT - NJD",line:5.5,tot:6,h:"++-+-",a:"++---",x:"-----"},
+ {d:"3 дек",g:"TOR - FLA",line:6.5,tot:3,h:"+++++",a:"++++-",x:"-----"},
+ {d:"3 дек",g:"PHI - NYI",line:5.5,tot:5,h:"-----",a:"+----",x:"+++++"},
+ {d:"3 дек",g:"CGY - BUF",line:6.5,tot:4,h:"---+-",a:"+--+-",x:"+----"},
+ {d:"3 дек",g:"EDM - WSH",line:6.5,tot:6,h:"+----",a:"---++",x:"----+"},
+ {d:"3 дек",g:"NSH - CHI",line:5.5,tot:6,h:"+--+-",a:"+-+-+",x:"--+++"},
+ {d:"3 дек",g:"LAK - MIN",line:5.5,tot:8,h:"++---",a:"+++++",x:"-++++"},
+ {d:"3 дек",g:"SEA - DAL",line:5.5,tot:7,h:"+----",a:"++-+-",x:"+++-+"},
+ {d:"3 дек",g:"VGK - UTA",line:6.5,tot:7,h:"++++-",a:"-----",x:"-++++"},
+ {d:"4 дек",g:"NYI - SJS",line:6.5,tot:5,h:"-++-+",a:"++++-",x:"-+---"},
+ {d:"4 дек",g:"STL - CHI",line:6.5,tot:3,h:"--+-+",a:"-+-+-",x:"-----"},
+ {d:"4 дек",g:"VAN - BUF",line:6.5,tot:10,h:"+++++",a:"-+--+",x:"-----"},
+ {d:"4 дек",g:"ANA - SEA",line:6.5,tot:11,h:"+++++",a:"-----",x:"-----"},
+ {d:"5 дек",g:"BOS - DET",line:5.5,tot:9,h:"++-+-",a:"+-+-+",x:"-----"},
+ {d:"5 дек",g:"MTL - FLA",line:5.5,tot:6,h:"++---",a:"+++-+",x:"-++++"},
+ {d:"5 дек",g:"NSH - CBJ",line:6.5,tot:3,h:"-+---",a:"--+--",x:"-----"},
+ {d:"5 дек",g:"PIT - NJD",line:6.5,tot:11,h:"+++++",a:"-++-+",x:"-----"},
+ {d:"5 дек",g:"CGY - WSH",line:6.5,tot:13,h:"-----",a:"-++-+",x:"----+"},
+ {d:"5 дек",g:"OTT - TBL",line:5.5,tot:4,h:"+++--",a:"+----",x:"+-+++"},
+ {d:"5 дек",g:"CAR - TOR",line:6.5,tot:7,h:"+----",a:"+++++",x:"-----"},
+ {d:"5 дек",g:"NYR - COL",line:6.5,tot:7,h:"-----",a:"-----",x:"-----"},
+ {d:"5 дек",g:"VGK - WPG",line:6.5,tot:5,h:"++++-",a:"+-+++",x:"+-+-+"},
+ {d:"5 дек",g:"MIN - PHI",line:6.5,tot:3,h:"+++++",a:"-----",x:"-----"},
+ {d:"5 дек",g:"LAK - UTA",line:6.5,tot:5,h:"--+--",a:"++++-",x:"+++++"},
+ {d:"5 дек",g:"VAN - DAL",line:6.5,tot:7,h:"+----",a:"+++--",x:"-----"},
+ {d:"6 дек",g:"PIT - SJS",line:6.5,tot:5,h:"+++++",a:"++---",x:"-++++"},
+ {d:"6 дек",g:"STL - NSH",line:6.5,tot:9,h:"-----",a:"-++--",x:"---+-"},
+ {d:"6 дек",g:"CHI - EDM",line:6.5,tot:6,h:"-----",a:"+++++",x:"-++++"},
+ {d:"6 дек",g:"MTL - OTT",line:6.5,tot:3,h:"+-+-+",a:"-----",x:"---+-"},
+ {d:"6 дек",g:"ANA - WPG",line:6.5,tot:7,h:"+++++",a:"-----",x:"--+--"},
+ {d:"6 дек",g:"SEA - BUF",line:6.5,tot:8,h:"--+--",a:"+----",x:"++--+"},
+ {d:"7 дек",g:"NYI - COL",line:6.5,tot:3,h:"-----",a:"-++-+",x:"++++-"},
+ {d:"7 дек",g:"NYR - NJD",line:6.5,tot:11,h:"-----",a:"---+-",x:"---++"},
+ {d:"7 дек",g:"TBL - CBJ",line:5.5,tot:5,h:"++-++",a:"+++++",x:"-+++-"},
+ {d:"7 дек",g:"VAN - WSH",line:6.5,tot:6,h:"+-+--",a:"+++++",x:"-++++"},
+ {d:"8 дек",g:"CAR - NYR",line:6.5,tot:6,h:"+++++",a:"-----",x:"---+-"},
+ {d:"8 дек",g:"FLA - BOS",line:5.5,tot:10,h:"+--++",a:"+++-+",x:"--+++"},
+ {d:"8 дек",g:"MTL - VGK",line:6.5,tot:8,h:"-----",a:"-++++",x:"+----"},
+ {d:"8 дек",g:"OTT - ANA",line:6.5,tot:7,h:"-----",a:"+-+++",x:"----+"},
+ {d:"8 дек",g:"WPG - PHI",line:5.5,tot:7,h:"+-+-+",a:"++-+-",x:"-++-+"},
+ {d:"8 дек",g:"PIT - CHI",line:6.5,tot:8,h:"+++++",a:"-----",x:"--++-"},
+ {d:"8 дек",g:"CGY - NSH",line:5.5,tot:11,h:"+++++",a:"+++++",x:"-----"},
+ {d:"8 дек",g:"MIN - EDM",line:5.5,tot:6,h:"++-++",a:"+-+++",x:"---+-"},
+ {d:"8 дек",g:"STL - COL",line:6.5,tot:7,h:"--+-+",a:"-----",x:"-----"},
+ {d:"8 дек",g:"SJS - SEA",line:6.5,tot:9,h:"----+",a:"-++++",x:"--++-"},
+ {d:"9 дек",g:"NJD - DET",line:5.5,tot:8,h:"+--++",a:"+++++",x:"-----"},
+ {d:"9 дек",g:"DAL - TOR",line:5.5,tot:3,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"9 дек",g:"LAK - SJS",line:6.5,tot:9,h:"-++-+",a:"+----",x:"-----"},
+ {d:"10 дек",g:"BUF - EDM",line:6.5,tot:4,h:"---+-",a:"++-++",x:"----+"},
+ {d:"10 дек",g:"CBJ - MIN",line:5.5,tot:11,h:"+--++",a:"+----",x:"---++"},
+ {d:"10 дек",g:"FLA - PIT",line:6.5,tot:2,h:"+--+-",a:"+++++",x:"--+--"},
+ {d:"10 дек",g:"MTL - ANA",line:6.5,tot:7,h:"+-++-",a:"++---",x:"-++--"},
+ {d:"10 дек",g:"NYI - CGY",line:5.5,tot:5,h:"----+",a:"+----",x:"-----"},
+ {d:"10 дек",g:"OTT - VGK",line:5.5,tot:7,h:"+-++-",a:"+++++",x:"+++++"},
+ {d:"10 дек",g:"TBL - BOS",line:5.5,tot:6,h:"+++-+",a:"+++++",x:"+++-+"},
+ {d:"10 дек",g:"WPG - CHI",line:6.5,tot:7,h:"-+++-",a:"-+++-",x:"-----"},
+ {d:"10 дек",g:"UTA - STL",line:6.5,tot:4,h:"-----",a:"-++++",x:"-----"},
+ {d:"10 дек",g:"VAN - NSH",line:6.5,tot:6,h:"+-+-+",a:"--+-+",x:"--+-+"},
+ {d:"10 дек",g:"SEA - WSH",line:6.5,tot:9,h:"-++++",a:"--+-+",x:"-----"},
+ {d:"11 дек",g:"CAR - NYI",line:6.5,tot:5,h:"-----",a:"---++",x:"+----"},
+ {d:"11 дек",g:"DET - NYR",line:5.5,tot:9,h:"+++++",a:"+-+--",x:"-----"},
+ {d:"11 дек",g:"PHI - CGY",line:5.5,tot:4,h:"-----",a:"+++++",x:"-----"},
+ {d:"11 дек",g:"SJS - LAK",line:6.5,tot:7,h:"-+--+",a:"----+",x:"-+++-"},
+ {d:"12 дек",g:"BOS - NJD",line:6.5,tot:8,h:"--+--",a:"-+++-",x:"-----"},
+ {d:"12 дек",g:"CBJ - MTL",line:5.5,tot:7,h:"+----",a:"++---",x:"+--+-"},
+ {d:"12 дек",g:"MIN - WPG",line:6.5,tot:4,h:"-+--+",a:"-----",x:"-++++"},
+ {d:"12 дек",g:"TBL - PIT",line:6.5,tot:3,h:"-----",a:"++++-",x:"--+--"},
+ {d:"12 дек",g:"BUF - ANA",line:6.5,tot:5,h:"-----",a:"+++++",x:"---+-"},
+ {d:"12 дек",g:"CHI - UTA",line:6.5,tot:8,h:"-+-++",a:"-----",x:"-----"},
+ {d:"12 дек",g:"DET - FLA",line:5.5,tot:9,h:"+---+",a:"+++++",x:"----+"},
+ {d:"12 дек",g:"OTT - EDM",line:5.5,tot:1,h:"++-+-",a:"+++++",x:"+----"},
+ {d:"12 дек",g:"TOR - VGK",line:6.5,tot:7,h:"+----",a:"-----",x:"+++++"},
+ {d:"12 дек",g:"DAL - STL",line:5.5,tot:12,h:"-++++",a:"+----",x:"-++++"},
+ {d:"12 дек",g:"COL - WSH",line:6.5,tot:2,h:"+++++",a:"++--+",x:"-+++-"},
+ {d:"12 дек",g:"LAK - VAN",line:6.5,tot:5,h:"-++--",a:"-++++",x:"-----"},
+ {d:"12 дек",g:"SEA - NSH",line:6.5,tot:5,h:"-+++-",a:"-----",x:"-----"},
+ {d:"13 дек",g:"CAR - BOS",line:6.5,tot:5,h:"----+",a:"-----",x:"----+"},
+ {d:"13 дек",g:"NYR - CBJ",line:5.5,tot:3,h:"-++++",a:"+----",x:"+++++"},
+ {d:"13 дек",g:"TOR - ANA",line:6.5,tot:7,h:"++-+-",a:"+----",x:"+++++"},
+ {d:"13 дек",g:"STL - TBL",line:6.5,tot:9,h:"-++++",a:"-----",x:"-+-++"},
+ {d:"14 дек",g:"OTT - BUF",line:5.5,tot:7,h:"++-+-",a:"++-+-",x:"-----"},
+ {d:"14 дек",g:"PHI - FLA",line:5.5,tot:7,h:"-+--+",a:"+++++",x:"+++++"},
+ {d:"14 дек",g:"MTL - EDM",line:6.5,tot:5,h:"+-+-+",a:"+---+",x:"-----"},
+ {d:"14 дек",g:"COL - UTA",line:6.5,tot:5,h:"-----",a:"+-++-",x:"-----"},
+ {d:"14 дек",g:"SJS - VAN",line:6.5,tot:7,h:"-++++",a:"-----",x:"---++"},
+ {d:"15 дек",g:"BOS - FLA",line:6.5,tot:7,h:"-+++-",a:"++++-",x:"-----"},
+ {d:"15 дек",g:"BUF - CGY",line:6.5,tot:7,h:"-++--",a:"-+-++",x:"-++++"},
+ {d:"15 дек",g:"CBJ - CAR",line:6.5,tot:10,h:"---+-",a:"-+-+-",x:"--+++"},
+ {d:"15 дек",g:"NJD - NYR",line:6.5,tot:5,h:"-----",a:"-----",x:"--+-+"},
+ {d:"15 дек",g:"PIT - TBL",line:6.5,tot:8,h:"+++++",a:"-++++",x:"-----"},
+ {d:"15 дек",g:"DET - LAK",line:5.5,tot:3,h:"+++++",a:"---+-",x:"+---+"},
+ {d:"15 дек",g:"MIN - TOR",line:6.5,tot:5,h:"-----",a:"+----",x:"-----"},
+ {d:"15 дек",g:"NSH - SEA",line:6.5,tot:10,h:"--+-+",a:"-++++",x:"++-++"},
+ {d:"15 дек",g:"STL - WPG",line:6.5,tot:3,h:"-++++",a:"----+",x:"-----"},
+ {d:"15 дек",g:"UTA - NYI",line:6.5,tot:5,h:"-+-++",a:"-----",x:"-----"},
+ {d:"15 дек",g:"DAL - WSH",line:6.5,tot:4,h:"-----",a:"--+--",x:"-++-+"},
+ {d:"16 дек",g:"PHI - NYR",line:5.5,tot:6,h:"-+-++",a:"+-+-+",x:"-----"},
+ {d:"16 дек",g:"ANA - VAN",line:6.5,tot:6,h:"+++--",a:"+-+-+",x:"-++++"},
+ {d:"16 дек",g:"COL - NYI",line:6.5,tot:8,h:"-++++",a:"-----",x:"-----"},
+ {d:"16 дек",g:"VGK - SJS",line:6.5,tot:7,h:"++-++",a:"++++-",x:"++++-"},
+ {d:"17 дек",g:"TBL - CGY",line:6.5,tot:7,h:"-----",a:"--+++",x:"---+-"},
+ {d:"17 дек",g:"BOS - STL",line:6.5,tot:8,h:"-+++-",a:"---+-",x:"--+--"},
+ {d:"17 дек",g:"CBJ - SEA",line:6.5,tot:7,h:"--+--",a:"---++",x:"+++++"},
+ {d:"17 дек",g:"PIT - LAK",line:6.5,tot:5,h:"+++++",a:"-----",x:"-----"},
+ {d:"17 дек",g:"WSH - DET",line:6.5,tot:5,h:"-----",a:"--+-+",x:"-+-+-"},
+ {d:"17 дек",g:"NJD - TOR",line:6.5,tot:3,h:"-----",a:"+++++",x:"-+-++"},
+ {d:"17 дек",g:"EDM - DAL",line:5.5,tot:6,h:"+++++",a:"+++++",x:"-++++"},
+ {d:"17 дек",g:"UTA - CAR",line:6.5,tot:1,h:"-++--",a:"-+-++",x:"-----"},
+ {d:"18 дек",g:"OTT - CHI",line:5.5,tot:6,h:"+-++-",a:"+++++",x:"++---"},
+ {d:"18 дек",g:"NYR - NSH",line:6.5,tot:6,h:"-----",a:"-+---",x:"-----"},
+ {d:"18 дек",g:"PHI - DET",line:5.5,tot:7,h:"-++++",a:"+++--",x:"+++-+"},
+ {d:"18 дек",g:"PIT - SEA",line:6.5,tot:9,h:"+++++",a:"-----",x:"-----"},
+ {d:"18 дек",g:"BUF - MTL",line:6.5,tot:7,h:"--+-+",a:"-----",x:"-----"},
+ {d:"18 дек",g:"MIN - ANA",line:6.5,tot:5,h:"-----",a:"+----",x:"----+"},
+ {d:"18 дек",g:"COL - CAR",line:6.5,tot:7,h:"--+-+",a:"--+-+",x:"+-++-"},
+ {d:"18 дек",g:"VGK - NYI",line:6.5,tot:5,h:"+++++",a:"-++++",x:"-++++"},
+ {d:"19 дек",g:"NJD - BOS",line:6.5,tot:7,h:"-++++",a:"-++-+",x:"-++++"},
+ {d:"19 дек",g:"FLA - CGY",line:5.5,tot:5,h:"++++-",a:"+++-+",x:"+++++"},
+ {d:"19 дек",g:"EDM - UTA",line:6.5,tot:5,h:"+----",a:"--+-+",x:"-+---"},
+ {d:"19 дек",g:"MIN - MTL",line:5.5,tot:7,h:"+----",a:"+++++",x:"+--++"},
+ {d:"19 дек",g:"CBJ - LAK",line:5.5,tot:11,h:"+++++",a:"-+-++",x:"-++++"},
+ {d:"19 дек",g:"TOR - TBL",line:6.5,tot:6,h:"+-+--",a:"++++-",x:"+++--"},
+ {d:"19 дек",g:"WSH - STL",line:6.5,tot:7,h:"-----",a:"--++-",x:"++++-"},
+ {d:"19 дек",g:"WPG - DAL",line:5.5,tot:6,h:"+++++",a:"+-+--",x:"+++++"},
+ {d:"19 дек",g:"VAN - SJS",line:6.5,tot:3,h:"++-++",a:"+++++",x:"-----"},
+ {d:"20 дек",g:"CHI - OTT",line:5.5,tot:7,h:"+++++",a:"---+-",x:"--++-"},
+ {d:"20 дек",g:"BOS - PHI",line:6.5,tot:5,h:"-+++-",a:"-++-+",x:"-----"},
+ {d:"20 дек",g:"DET - TBL",line:5.5,tot:5,h:"++--+",a:"++-+-",x:"-----"},
+ {d:"20 дек",g:"WPG - DAL",line:5.5,tot:8,h:"+++--",a:"++++-",x:"+++++"},
+ {d:"20 дек",g:"BUF - LAK",line:6.5,tot:7,h:"-----",a:"-----",x:"-----"},
+ {d:"20 дек",g:"EDM - ANA",line:6.5,tot:5,h:"+++-+",a:"+-+-+",x:"-++++"},
+ {d:"20 дек",g:"NJD - NSH",line:6.5,tot:5,h:"-++--",a:"----+",x:"-++-+"},
+ {d:"20 дек",g:"NYI - NYR",line:5.5,tot:7,h:"-+---",a:"+++--",x:"--+-+"},
+ {d:"20 дек",g:"COL - SEA",line:6.5,tot:9,h:"-+-+-",a:"-+++-",x:"-----"},
+ {d:"21 дек",g:"TOR - WSH",line:6.5,tot:3,h:"+++--",a:"-+---",x:"-----"},
+ {d:"21 дек",g:"FLA - STL",line:6.5,tot:12,h:"-+++-",a:"--++-",x:"-++++"},
+ {d:"21 дек",g:"PHI - CBJ",line:5.5,tot:7,h:"---+-",a:"+----",x:"+++++"},
+ {d:"21 дек",g:"VAN - UTA",line:6.5,tot:6,h:"++---",a:"-++-+",x:"-++++"},
+ {d:"21 дек",g:"VGK - CAR",line:6.5,tot:5,h:"+++++",a:"--+++",x:"-----"},
+ {d:"22 дек",g:"NYR - NJD",line:6.5,tot:5,h:"-+---",a:"-----",x:"--+--"},
+ {d:"22 дек",g:"NYI - BOS",line:6.5,tot:7,h:"-+-+-",a:"+----",x:"-----"},
+ {d:"22 дек",g:"DET - TOR",line:5.5,tot:9,h:"+----",a:"+---+",x:"+--+-"},
+ {d:"22 дек",g:"PIT - BUF",line:6.5,tot:7,h:"+++++",a:"++-+-",x:"-----"},
+ {d:"22 дек",g:"CBJ - MTL",line:5.5,tot:7,h:"+++++",a:"+++-+",x:"++++-"},
+ {d:"22 дек",g:"TBL - STL",line:6.5,tot:3,h:"-----",a:"--+--",x:"-+-++"},
+ {d:"22 дек",g:"MIN - LAK",line:5.5,tot:12,h:"+-++-",a:"----+",x:"--+++"},
+ {d:"22 дек",g:"NSH - WPG",line:6.5,tot:5,h:"---+-",a:"-++++",x:"-++++"},
+ {d:"22 дек",g:"DAL - CGY",line:5.5,tot:7,h:"-++-+",a:"++-++",x:"+++-+"},
+ {d:"22 дек",g:"ANA - VGK",line:6.5,tot:4,h:"+----",a:"-+++-",x:"-----"},
+ {d:"22 дек",g:"SEA - SJS",line:6.5,tot:7,h:"--+-+",a:"+---+",x:"-----"},
+ {d:"26 дек",g:"FLA - TBL",line:5.5,h:"+-++-",a:"+-+++",x:"++++-"},
+ {d:"26 дек",g:"BOS - NYI",line:6.5,h:"---++",a:"---+-",x:"---+-"},
+ {d:"26 дек",g:"BUF - NJD",line:6.5,h:"-++++",a:"-----",x:"-----"},
+ {d:"26 дек",g:"CAR - PIT",line:6.5,h:"----+",a:"+++++",x:"-+++-"},
+ {d:"26 дек",g:"MIN - WPG",line:6.5,h:"-+++-",a:"-++++",x:"--+-+"},
+ {d:"26 дек",g:"MTL - TOR",line:6.5,h:"---++",a:"+----",x:"---+-"},
+ {d:"26 дек",g:"NSH - DET",line:5.5,h:"+---+",a:"++++-",x:"--+-+"},
+ {d:"26 дек",g:"WSH - CBJ",line:6.5,h:"-++++",a:"---+-",x:"-----"},
+ {d:"26 дек",g:"CGY - VAN",line:6.5,h:"-----",a:"-+---",x:"-----"},
+ {d:"26 дек",g:"LAK - UTA",line:6.5,h:"-+++-",a:"-++++",x:"-+---"},
+ {d:"26 дек",g:"SJS - VGK",line:6.5,h:"+++++",a:"----+",x:"-----"}
+];
+
+const DAYS = [
+{d:"26 дек", games:[
+ {g:"NSH - DET", grp:"2-1", side:"ТМ", line:5.5, note:"За", why:"ожидаются Сарос и Постава, у DET под вопросом Кьярот"},
+ {g:"FLA - TBL", grp:"3-0", side:"ТБ", line:5.5, note:"Против", why:"ожидаются Василевский и Маркстрём, Гурд вне игры"},
+ {g:"BOS - NYI", grp:"3-0", side:"ТМ", line:6.5, note:"Нейтрально", why:"у NYI Варламов, выбыл Хорват; у BOS нет Линдхольмов и Задорова"},
+ {g:"MTL - TOR", grp:"3-0", side:"ТМ", line:6.5, note:"Нейтрально", why:"у TOR Столарз, у MTL Фаулер или Добеш"},
+ {g:"CGY - VAN", grp:"3-0", side:"ТМ", line:6.5, note:"Против", why:"Вольф и Мериляйнен пропускают ~3.5; у VAN нет Петтерссона"}
+]},
+{d:"22 дек", games:[
+ {g:"MIN - LAK", grp:"2-1", side:"ТБ", line:5.5, tot:12, res:"W"},
+ {g:"ANA - VGK", grp:"2-1", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"CBJ - MTL", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"DAL - CGY", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"NYR - NJD", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"NYI - BOS", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"DET - TOR", grp:"3-0", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"SEA - SJS", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"21 дек", games:[
+ {g:"FLA - STL", grp:"2-1", side:"ТБ", line:6.5, tot:12, res:"W"}
+]},
+{d:"20 дек", games:[
+ {g:"NYI - NYR", grp:"2-1", side:"ТМ", line:5.5, tot:7, res:"L"},
+ {g:"COL - SEA", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"WPG - DAL", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"EDM - ANA", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"BUF - LAK", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"19 дек", games:[
+ {g:"WPG - DAL", grp:"2-1", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"NJD - BOS", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"FLA - CGY", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"CBJ - LAK", grp:"3-0", side:"ТБ", line:5.5, tot:11, res:"W"},
+ {g:"EDM - UTA", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"18 дек", games:[
+ {g:"PHI - DET", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"VGK - NYI", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"NYR - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"BUF - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"MIN - ANA", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"17 дек", games:[
+ {g:"TBL - CGY", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"UTA - CAR", grp:"2-1", side:"ТМ", line:6.5, tot:1, res:"W"},
+ {g:"EDM - DAL", grp:"3-0", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"WSH - DET", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"16 дек", games:[
+ {g:"ANA - VAN", grp:"3-0", side:"ТБ", line:6.5, tot:6, res:"L"},
+ {g:"VGK - SJS", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"}
+]},
+{d:"15 дек", games:[
+ {g:"NJD - NYR", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"MIN - TOR", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"14 дек", games:[
+ {g:"COL - UTA", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"13 дек", games:[
+ {g:"NYR - CBJ", grp:"2-1", side:"ТБ", line:5.5, tot:3, res:"L"},
+ {g:"TOR - ANA", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"STL - TBL", grp:"2-1", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"CAR - BOS", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"12 дек", games:[
+ {g:"DAL - STL", grp:"2-1", side:"ТБ", line:5.5, tot:12, res:"W"},
+ {g:"BOS - NJD", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"TBL - PIT", grp:"2-1", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"BUF - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"DET - FLA", grp:"2-1", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"LAK - VAN", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"COL - WSH", grp:"3-0", side:"ТБ", line:6.5, tot:2, res:"L"},
+ {g:"CBJ - MTL", grp:"3-0", side:"ТМ", line:5.5, tot:7, res:"L"}
+]},
+{d:"11 дек", games:[
+ {g:"PHI - CGY", grp:"2-1", side:"ТМ", line:5.5, tot:4, res:"W"},
+ {g:"CAR - NYI", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"10 дек", games:[
+ {g:"BUF - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"FLA - PIT", grp:"2-1", side:"ТМ", line:6.5, tot:2, res:"W"},
+ {g:"UTA - STL", grp:"2-1", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"OTT - VGK", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"TBL - BOS", grp:"3-0", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"NYI - CGY", grp:"3-0", side:"ТМ", line:5.5, tot:5, res:"W"}
+]},
+{d:"9 дек", games:[
+ {g:"DAL - TOR", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"}
+]},
+{d:"8 дек", games:[
+ {g:"MTL - VGK", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"OTT - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"SJS - SEA", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"FLA - BOS", grp:"3-0", side:"ТБ", line:5.5, tot:10, res:"W"},
+ {g:"WPG - PHI", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"STL - COL", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"7 дек", games:[
+ {g:"TBL - CBJ", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"NYR - NJD", grp:"3-0", side:"ТМ", line:6.5, tot:11, res:"L"}
+]},
+{d:"6 дек", games:[
+ {g:"PIT - SJS", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"STL - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"}
+]},
+{d:"5 дек", games:[
+ {g:"OTT - TBL", grp:"2-1", side:"ТБ", line:5.5, tot:4, res:"L"},
+ {g:"CGY - WSH", grp:"2-1", side:"ТМ", line:6.5, tot:13, res:"L"},
+ {g:"CAR - TOR", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"VAN - DAL", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"VGK - WPG", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"NSH - CBJ", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"NYR - COL", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"4 дек", games:[
+ {g:"STL - CHI", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"}
+]},
+{d:"3 дек", games:[
+ {g:"VGK - UTA", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"DET - COL", grp:"2-1", side:"ТМ", line:5.5, tot:4, res:"W"},
+ {g:"NYR - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:13, res:"L"},
+ {g:"CAR - CBJ", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"CGY - BUF", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"EDM - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"}
+]},
+{d:"2 дек", games:[
+ {g:"UTA - WPG", grp:"3-0", side:"ТБ", line:6.5, tot:11, res:"W"},
+ {g:"STL - PIT", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"1 дек", games:[
+ {g:"WSH - VAN", grp:"2-1", side:"ТБ", line:6.5, tot:3, res:"L"},
+ {g:"LAK - VGK", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"NJD - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"NYI - FLA", grp:"3-0", side:"ТМ", line:5.5, tot:9, res:"L"}
+]},
+{d:"30 ноя", games:[
+ {g:"NSH - OTT", grp:"2-1", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"PIT - CBJ", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"NYR - CAR", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"TOR - PHI", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"29 ноя", games:[
+ {g:"CHI - MIN", grp:"3-0", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"BOS - VAN", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"28 ноя", games:[
+ {g:"DET - NSH", grp:"2-1", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"NJD - WPG", grp:"2-1", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"NYR - CGY", grp:"2-1", side:"ТМ", line:5.5, tot:1, res:"W"},
+ {g:"LAK - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"PIT - TOR", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"VGK - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"STL - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"27 ноя", games:[
+ {g:"NJD - CGY", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"SJS - VGK", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"NSH - UTA", grp:"2-1", side:"ТМ", line:6.5, tot:11, res:"L"},
+ {g:"STL - DAL", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"TBL - OTT", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"EDM - SEA", grp:"3-0", side:"ТБ", line:6.5, tot:6, res:"L"},
+ {g:"BOS - TOR", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"CHI - NYR", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"NYI - WPG", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"25 ноя", games:[
+ {g:"FLA - OTT", grp:"2-1", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"BOS - WPG", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"ANA - SJS", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"BUF - NYR", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"DAL - NSH", grp:"3-0", side:"ТМ", line:5.5, tot:4, res:"W"},
+ {g:"MIN - UTA", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"COL - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"SEA - CHI", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"24 ноя", games:[
+ {g:"EDM - VGK", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"}
+]},
+{d:"23 ноя", games:[
+ {g:"NJD - CBJ", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"WPG - UTA", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"OTT - CGY", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"},
+ {g:"SEA - ANA", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"22 ноя", games:[
+ {g:"STL - EDM", grp:"2-1", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"DAL - PIT", grp:"2-1", side:"ТМ", line:6.5, tot:1, res:"W"},
+ {g:"TBL - BUF", grp:"3-0", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"NYR - CAR", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"21 ноя", games:[
+ {g:"CAR - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:11, res:"L"},
+ {g:"BOS - WSH", grp:"2-1", side:"ТМ", line:6.5, tot:12, res:"L"},
+ {g:"TOR - CBJ", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"NSH - PIT", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"WPG - VGK", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"VAN - MIN", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"19 ноя", games:[
+ {g:"TBL - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"CGY - MIN", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"SEA - VAN", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"OTT - PHI", grp:"3-0", side:"ТБ", line:5.5, tot:11, res:"W"},
+ {g:"TOR - LAK", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"CHI - CBJ", grp:"3-0", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"VGK - DAL", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"PIT - STL", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"18 ноя", games:[
+ {g:"NJD - MTL", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"UTA - COL", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"17 ноя", games:[
+ {g:"PHI - BUF", grp:"2-1", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"VGK - DAL", grp:"2-1", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"STL - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:14, res:"L"},
+ {g:"CHI - TOR", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"MIN - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:10, res:"L"}
+]},
+{d:"16 ноя", games:[
+ {g:"UTA - VAN", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"NYR - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"15 ноя", games:[
+ {g:"PHI - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"SJS - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"}
+]},
+{d:"14 ноя", games:[
+ {g:"ANA - NYI", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"CAR - SEA", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"DAL - BUF", grp:"2-1", side:"ТМ", line:6.5, tot:2, res:"W"},
+ {g:"MTL - COL", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"PIT - OTT", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"UTA - SJS", grp:"3-0", side:"ТБ", line:6.5, tot:11, res:"W"}
+]},
+{d:"13 ноя", games:[
+ {g:"VGK - NSH", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"}
+]},
+{d:"12 ноя", games:[
+ {g:"SEA - CAR", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"CBJ - TBL", grp:"2-1", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"LAK - NYI", grp:"2-1", side:"ТМ", line:5.5, tot:7, res:"L"},
+ {g:"OTT - COL", grp:"3-0", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"FLA - DET", grp:"3-0", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"NJD - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"CHI - BUF", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"11 ноя", games:[
+ {g:"VGK - UTA", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"ANA - NSH", grp:"2-1", side:"ТБ", line:6.5, tot:6, res:"L"},
+ {g:"BUF - TBL", grp:"3-0", side:"ТМ", line:6.5, tot:11, res:"L"}
+]},
+{d:"10 ноя", games:[
+ {g:"WPG - NJD", grp:"2-1", side:"ТБ", line:6.5, tot:6, res:"L"},
+ {g:"TOR - COL", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"CBJ - FLA", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"OTT - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"LAK - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"}
+]},
+{d:"9 ноя", games:[
+ {g:"EDM - NYR", grp:"3-0", side:"ТБ", line:6.5, tot:4, res:"L"}
+]},
+{d:"8 ноя", games:[
+ {g:"WPG - TBL", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"CGY - PHI", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"}
+]},
+{d:"7 ноя", games:[
+ {g:"SEA - NYR", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"NSH - STL", grp:"3-0", side:"ТБ", line:5.5, tot:4, res:"L"},
+ {g:"OTT - UTA", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"COL - DET", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"6 ноя", games:[
+ {g:"CGY - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"MIN - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"5 ноя", games:[
+ {g:"MTL - UTA", grp:"2-1", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"TBL - CHI", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"DET - VGK", grp:"2-1", side:"ТМ", line:5.5, tot:3, res:"W"},
+ {g:"NJD - STL", grp:"2-1", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"PIT - BOS", grp:"3-0", side:"ТМ", line:6.5, tot:8, res:"L"}
+]},
+{d:"4 ноя", games:[
+ {g:"LAK - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"FLA - CHI", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"}
+]},
+{d:"3 ноя", games:[
+ {g:"WSH - DAL", grp:"2-1", side:"ТБ", line:5.5, tot:11, res:"W"},
+ {g:"VAN - ANA", grp:"2-1", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"PHI - MIN", grp:"2-1", side:"ТМ", line:5.5, tot:6, res:"L"},
+ {g:"TOR - UTA", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"NYR - STL", grp:"3-0", side:"ТМ", line:5.5, tot:4, res:"W"},
+ {g:"TBL - DET", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"}
+]},
+{d:"2 ноя", games:[
+ {g:"BOS - VGK", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"CHI - COL", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"SJS - CGY", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"}
+]},
+{d:"1 ноя", games:[
+ {g:"NYR - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"CAR - WPG", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"31 окт", games:[
+ {g:"BOS - CHI", grp:"2-1", side:"ТБ", line:5.5, tot:9, res:"W"},
+ {g:"MTL - PIT", grp:"2-1", side:"ТМ", line:6.5, tot:9, res:"L"},
+ {g:"DET - STL", grp:"3-0", side:"ТБ", line:5.5, tot:9, res:"W"},
+ {g:"LAK - BUF", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"NYI - EDM", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"},
+ {g:"SJS - OTT", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"}
+]},
+{d:"30 окт", games:[
+ {g:"VGK - NJD", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"CGY - SEA", grp:"3-0", side:"ТМ", line:6.5, tot:8, res:"L"}
+]},
+{d:"29 окт", games:[
+ {g:"DAL - MTL", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"LAK - OTT", grp:"2-1", side:"ТБ", line:5.5, tot:11, res:"W"},
+ {g:"CAR - CBJ", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"SJS - VAN", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"DET - CHI", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"STL - BOS", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"}
+]},
+{d:"28 окт", games:[
+ {g:"COL - NJD", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"WSH - PHI", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"27 окт", games:[
+ {g:"DAL - NJD", grp:"2-1", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"ANA - VAN", grp:"2-1", side:"ТБ", line:6.5, tot:11, res:"W"},
+ {g:"CAR - BOS", grp:"2-1", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"CHI - LAK", grp:"3-0", side:"ТМ", line:5.5, tot:3, res:"W"}
+]},
+{d:"26 окт", games:[
+ {g:"NYR - LAK", grp:"2-1", side:"ТБ", line:5.5, tot:9, res:"W"},
+ {g:"CGY - TOR", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"25 окт", games:[
+ {g:"CHI - FLA", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"DAL - NYI", grp:"2-1", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"VAN - MIN", grp:"3-0", side:"ТБ", line:6.5, tot:6, res:"L"}
+]},
+{d:"24 окт", games:[
+ {g:"BOS - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:10, res:"L"},
+ {g:"OTT - NYR", grp:"3-0", side:"ТБ", line:5.5, tot:11, res:"W"},
+ {g:"NJD - LAK", grp:"3-0", side:"ТМ", line:5.5, tot:4, res:"W"},
+ {g:"STL - CAR", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"22 окт", games:[
+ {g:"TOR - NYR", grp:"2-1", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"STL - VGK", grp:"2-1", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"EDM - CAR", grp:"2-1", side:"ТБ", line:6.5, tot:11, res:"W"},
+ {g:"NJD - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"OTT - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"SEA - UTA", grp:"3-0", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"NYI - LAK", grp:"3-0", side:"ТМ", line:5.5, tot:5, res:"W"}
+]},
+{d:"21 окт", games:[
+ {g:"BUF - PHI", grp:"3-0", side:"ТБ", line:5.5, tot:4, res:"L"}
+]},
+{d:"20 окт", games:[
+ {g:"NYI - ANA", grp:"2-1", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"DAL - BOS", grp:"2-1", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"STL - WPG", grp:"2-1", side:"ТМ", line:5.5, tot:3, res:"W"},
+ {g:"EDM - MIN", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"19 окт", games:[
+ {g:"NYR - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"18 окт", games:[
+ {g:"MIN - CBJ", grp:"3-0", side:"ТМ", line:6.5, tot:3, res:"W"},
+ {g:"CGY - CAR", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"17 окт", games:[
+ {g:"VGK - PIT", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"MTL - BUF", grp:"2-1", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"LAK - BOS", grp:"2-1", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"CHI - DAL", grp:"3-0", side:"ТБ", line:5.5, tot:4, res:"L"},
+ {g:"WSH - NJD", grp:"3-0", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"DET - SJS", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"TOR - NYI", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"16 окт", games:[
+ {g:"ANA - BOS", grp:"3-0", side:"ТБ", line:6.5, tot:6, res:"L"}
+]},
+{d:"15 окт", games:[
+ {g:"NJD - NYR", grp:"2-1", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"CHI - WPG", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"EDM - UTA", grp:"2-1", side:"ТБ", line:6.5, tot:6, res:"L"},
+ {g:"VGK - CGY", grp:"2-1", side:"ТБ", line:6.5, tot:8, res:"W"},
+ {g:"MIN - STL", grp:"2-1", side:"ТМ", line:5.5, tot:9, res:"L"},
+ {g:"TOR - BUF", grp:"3-0", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"DET - PHI", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"},
+ {g:"NSH - SJS", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"14 окт", games:[
+ {g:"COL - DAL", grp:"2-1", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"WSH - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"}
+]},
+{d:"13 окт", games:[
+ {g:"CAR - WSH", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"LAK - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"NSH - VGK", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"SJS - BOS", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"}
+]},
+{d:"11 окт", games:[
+ {g:"WSH - SEA", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"NYR - VAN", grp:"3-0", side:"ТМ", line:5.5, tot:8, res:"L"}
+]},
+{d:"10 окт", games:[
+ {g:"BOS - PHI", grp:"2-1", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"CHI - CAR", grp:"2-1", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"OTT - NSH", grp:"2-1", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"NJD - VAN", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"FLA - MIN", grp:"2-1", side:"ТМ", line:5.5, tot:5, res:"W"},
+ {g:"CGY - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"SJS - EDM", grp:"3-0", side:"ТБ", line:6.5, tot:4, res:"L"},
+ {g:"STL - CBJ", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"VGK - LAK", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"}
+]},
+{d:"9 окт", games:[
+ {g:"WPG - ANA", grp:"2-1", side:"ТМ", line:6.5, tot:6, res:"W"},
+ {g:"DET - SEA", grp:"3-0", side:"ТБ", line:5.5, tot:9, res:"W"}
+]},
+{d:"8 окт", games:[
+ {g:"NYI - CHI", grp:"2-1", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"VGK - TOR", grp:"2-1", side:"ТБ", line:6.5, tot:7, res:"W"},
+ {g:"CAR - VAN", grp:"3-0", side:"ТБ", line:6.5, tot:9, res:"W"},
+ {g:"MTL - NSH", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"7 окт", games:[
+ {g:"WSH - PIT", grp:"2-1", side:"ТМ", line:6.5, tot:8, res:"L"},
+ {g:"WPG - COL", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"6 окт", games:[
+ {g:"DET - OTT", grp:"2-1", side:"ТМ", line:5.5, tot:8, res:"L"},
+ {g:"NJD - UTA", grp:"2-1", side:"ТМ", line:5.5, tot:8, res:"L"},
+ {g:"CHI - STL", grp:"3-0", side:"ТБ", line:5.5, tot:6, res:"W"},
+ {g:"SEA - VGK", grp:"3-0", side:"ТБ", line:5.5, tot:8, res:"W"},
+ {g:"LAK - FLA", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"},
+ {g:"MTL - CAR", grp:"3-0", side:"ТМ", line:6.5, tot:10, res:"L"}
+]},
+{d:"5 окт", games:[
+ {g:"PIT - WPG", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"DAL - SJS", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+{d:"4 окт", games:[
+ {g:"DET - WPG", grp:"3-0", side:"ТБ", line:5.5, tot:5, res:"L"},
+ {g:"ANA - FLA", grp:"3-0", side:"ТБ", line:6.5, tot:5, res:"L"}
+]},
+{d:"3 окт", games:[
+ {g:"CBJ - UTA", grp:"2-1", side:"ТБ", line:6.5, tot:5, res:"L"},
+ {g:"PIT - MTL", grp:"2-1", side:"ТМ", line:6.5, tot:11, res:"L"},
+ {g:"MIN - BOS", grp:"2-1", side:"ТМ", line:6.5, tot:5, res:"W"},
+ {g:"NSH - DAL", grp:"2-1", side:"ТМ", line:5.5, tot:3, res:"W"},
+ {g:"BUF - CHI", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"},
+ {g:"TBL - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:4, res:"W"}
+]},
+{d:"2 окт", games:[
+ {g:"DET - NYR", grp:"3-0", side:"ТМ", line:5.5, tot:2, res:"W"},
+ {g:"CAR - WSH", grp:"3-0", side:"ТМ", line:6.5, tot:7, res:"L"}
+]},
+{d:"1 окт", games:[
+ {g:"SJS - FLA", grp:"2-1", side:"ТМ", line:6.5, tot:7, so:false, res:"L"},
+ {g:"VAN - EDM", grp:"2-1", side:"ТМ", line:6.5, tot:16, res:"L"},
+ {g:"CGY - SEA", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"CBJ - BUF", grp:"3-0", side:"ТМ", line:6.5, tot:9, res:"L"}
+]},
+{d:"30 сент", games:[
+ {g:"PHI - PIT", grp:"3-0", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"COL - LAK", grp:"3-0", side:"ТМ", line:6.5, tot:12, res:"L"}
+]},
+{d:"29 сент", games:[
+ {g:"VGK - CHI", grp:"2-1", side:"ТБ", line:5.5, tot:7, res:"W"},
+ {g:"BOS - NYR", grp:"3-0", side:"ТБ", line:5.5, tot:3, res:"L"},
+ {g:"TOR - MTL", grp:"3-0", side:"ТМ", line:6.5, tot:5, res:"W"}
+]},
+];
+
+const all=[]; DAYS.forEach(d=>d.games.forEach(g=>all.push({...g,day:d.d})));
+const done=all.filter(g=>g.res);
+const agg=r=>{const w=r.filter(x=>x.res==="W").length,l=r.filter(x=>x.res==="L").length;
+ return{n:w+l,w,l,pct:(w+l)?Math.round(w/(w+l)*100):null}};
+const wrc=p=>(p===null||p===undefined||isNaN(p))?"":p>50?"pos":p<50?"neg":"neu";
+const cls=p=>p===null?"neu":(p>=50?"pos":"neg");
+const T=agg(done);
+
+document.getElementById("asof").textContent=DAYS.length?DAYS[0].d.toUpperCase():"СТАРТ СЕЗОНА";
+
+const g30=agg(done.filter(x=>x.grp==="3-0")), g21=agg(done.filter(x=>x.grp==="2-1"));
+const kp=(k,r)=>`<div class="kpi"><div class="k">${k}</div><div class="v ${wrc(r.pct)}">${r.pct===null?"—":r.pct+"%"}</div><div class="s">${r.w}–${r.l}</div></div>`;
+const gs=(grp,side)=>agg(done.filter(x=>x.grp===grp&&x.side===side));
+document.getElementById("kpis").innerHTML=
+ kp("Всего",T)+
+ `<div class="kpi"><div class="k">Дней</div><div class="v">${DAYS.length}</div><div class="s">${T.n} вердиктов</div></div>`+
+ kp("2-1 ТБ",gs("2-1","ТБ"))+kp("2-1 ТМ",gs("2-1","ТМ"))+kp("3-0 ТБ",gs("3-0","ТБ"))+kp("3-0 ТМ",gs("3-0","ТМ"));
+
+// ---- последовательности: старые дни первыми, счётчиков нет ----
+const chrono=DAYS.slice().reverse();
+const marks=r=>r.length
+ ? `<span class="seq">`+r.map(x=>x.res==="W"?'<span class="w">+</span>':'<span class="l">−</span>').join("")+`</span>`
+ : `<span class="seq none">—</span>`;
+
+const byPos={first:[],second:[],last:[]};
+chrono.forEach(d=>{
+ const g=d.games.filter(x=>x.res);
+ if(!g.length) return;
+ byPos.first.push(g[0]);
+ if(g[1]) byPos.second.push(g[1]);
+ byPos.last.push(g[g.length-1]);
+});
+document.getElementById("posstat").innerHTML=
+ [["1-я",byPos.first],["2-я",byPos.second],["посл.",byPos.last]]
+ .map(([lab,r])=>{const a=agg(r);return `<tr><td>${lab}</td><td class="c">${a.n}</td><td class="c">${a.w}–${a.l}</td><td class="c pct ${wrc(a.pct)}">${a.pct===null?"—":a.pct+"%"}</td></tr>`}).join("");
+document.getElementById("seqpos").innerHTML=
+ [["1-я",byPos.first],["2-я",byPos.second],["посл.",byPos.last]]
+ .map(([lab,r])=>`<tr><td class="nlab">${lab}</td><td><div class="seqwrap">${marks(r)}</div></td></tr>`).join("");
+
+const SEQCATS=[["2-1","ТБ"],["2-1","ТМ"],["3-0","ТБ"],["3-0","ТМ"]];
+document.getElementById("seqcat").innerHTML=SEQCATS.map(([grp,side])=>{
+ const r=[]; chrono.forEach(d=>d.games.slice().reverse().forEach(x=>{if(x.res&&x.grp===grp&&x.side===side) r.push(x)}));
+ return `<tr><td class="nlab">${grp} · ${side}</td><td><div class="seqwrap">${marks(r)}</div></td></tr>`}).join("");
+const scs=["sc1","sc2"].map(i=>document.getElementById(i));const toEnd=()=>scs.forEach(s=>{s.scrollLeft=s.scrollWidth});toEnd();
+window.addEventListener("load",toEnd);
+
+const CATS=[["2-1","ТБ"],["2-1","ТМ"],["3-0","ТБ"],["3-0","ТМ"]];
+document.getElementById("cats").innerHTML=CATS.map(([grp,side])=>{
+ const a=agg(done.filter(x=>x.grp===grp&&x.side===side));
+ return `<tr><td>${grp} · ${side}</td><td class="c">${a.n}</td><td class="c">${a.w}–${a.l}</td><td class="c pct ${wrc(a.pct)}">${a.pct===null?"—":a.pct+"%"}</td></tr>`}).join("")+
+ `<tr><td><b>Итого</b></td><td class="c">${T.n}</td><td class="c">${T.w}–${T.l}</td><td class="c pct ${wrc(T.pct)}">${T.pct===null?"—":T.pct+"%"}</td></tr>`;
+
+document.getElementById("days").innerHTML=DAYS.length?DAYS.map(d=>{
+ const rows=all.filter(x=>x.day===d.d&&x.res);
+ if(!rows.length) return `<tr><td>${d.d}</td><td class="c" colspan="3" style="color:var(--muted)">ожидание</td></tr>`;
+ const f=r=>{const a=agg(r);return a.n?`<span class="pct ${wrc(a.w/a.n*100)}">${a.w}/${a.n}</span>`:"—"};
+ return `<tr><td>${d.d}</td><td class="c">${f(rows.filter(x=>x.grp==="3-0"))}</td><td class="c">${f(rows.filter(x=>x.grp==="2-1"))}</td><td class="c">${f(rows)}</td></tr>`}).join("")
+ :`<tr><td class="c" colspan="4" style="color:var(--muted)">данных пока нет</td></tr>`;
+
+document.getElementById("log").innerHTML=DAYS.length?DAYS.map(d=>
+ `<div class="daysep">${d.d}</div>`+
+ d.games.slice().sort((a,b)=>a.grp.localeCompare(b.grp)||a.side.localeCompare(b.side)).map(x=>{
+  const r=x.res==="W"?'<div class="res w">W</div>':x.res==="L"?'<div class="res l">L</div>':'<div class="res" style="color:var(--lamp)">·</div>';
+  const tot=x.tot==null?"—":(x.tot+(x.so?' <span class="so">Б</span>':""));
+  return `<div class="row"><div class="grp">${x.grp}</div><div>${x.g}</div><div class="side">${x.side} ${x.line}</div><div class="tot">${tot}</div>${r}${x.note?`<div class="note n-${x.note==='За'?'za':x.note==='Против'?'pr':'ne'}"><b>${x.note}</b> · ${x.why||""}</div>`:""}</div>`}).join("")).join("")
+ :`<div class="empty">Сезон 2026/27 ещё не начался. Первый день ложится сюда сверху.</div>`;
+
+// высота блока "По дням" = шапка + ровно 5 строк, остальное прокруткой
+(function(){
+ const box=document.getElementById("daysbox");
+ if(!box) return;
+ const fit=()=>{
+  const head=box.querySelector("thead"), rows=box.querySelectorAll("tbody tr");
+  if(!head||rows.length<=5){box.style.maxHeight="none";return;}
+  let h=head.getBoundingClientRect().height;
+  for(let i=0;i<5;i++) h+=rows[i].getBoundingClientRect().height;
+  box.style.maxHeight=Math.round(h)+"px";
+ };
+ fit();
+ window.addEventListener("resize",fit);
+})();
+
+// блок "Вердикты" = ровно 3 дня в окне, остальное прокруткой
+(function(){
+ const box=document.getElementById("logbox");
+ if(!box) return;
+ const fit=()=>{
+  box.style.maxHeight="none";
+  const seps=box.querySelectorAll(".daysep");
+  if(seps.length<=3) return;
+  const top=box.getBoundingClientRect().top;
+  box.style.maxHeight=Math.round(seps[3].getBoundingClientRect().top-top-10)+"px";
+ };
+ fit();
+ window.addEventListener("resize",fit);
+})();
+
+(function(){
+ const NAMES=[["h","Дома"],["a","Гости"],["x","Очные"]],CR=["1 · сумма","2 · проход","3 · после ±","4 · после своей","5 · рифма","Σ · вердикт"];
+ const vd=r=>{const p=(r.match(/\+/g)||[]).length;return p>=3?"+":"-"};
+ // вердиктный матч: 3-0, либо 2-1 где сошлись дома и очные
+ const isV=m=>{const v=[vd(m.h),vd(m.a),vd(m.x)],p=v.filter(z=>z==="+").length;if(p===3||p===0)return true;const sd=p===2?"+":"-";return v[0]===sd&&v[2]===sd};
+ const done=MARKS.filter(m=>m.tot!=null&&m.tot!==m.line&&isV(m)).map(m=>Object.assign({o:m.tot>m.line?"+":"-"},m));
+ let html="";
+ NAMES.forEach(([k,nm])=>{
+  const tr=CR.map((c,i)=>{
+   let n=0,w=0,plus=0;
+   done.forEach(m=>{const mk=i<5?m[k][i]:vd(m[k]);n++;if(mk===m.o)w++;if(mk==="+")plus++});
+   const pc=n?w/n*100:null;
+   return `<tr${i===5?' class="tot"':''}><td>${c}</td><td class="c">${n}</td><td class="c">${w}</td><td class="c pct ${wrc(pc)}">${pc===null?"—":Math.round(pc)+"%"}</td><td class="c" style="color:var(--muted)">${n?Math.round(plus/n*100)+"% +":"—"}</td></tr>`}).join("");
+  html+=`<div class="daysep" style="margin-top:10px">${nm}</div><table><thead><tr><th>Критерий</th><th class="c">Игр</th><th class="c">Попал</th><th class="c">%</th><th class="c">Голос</th></tr></thead><tbody>${tr}</tbody></table>`;
+ });
+ document.getElementById("hit").innerHTML=html;
+})();
+</script>
+</body></html>
