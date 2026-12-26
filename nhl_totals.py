@@ -16,6 +16,16 @@ nhl_totals.py — 10:00 UTC.
 для гостей вглубь не лезем — только для хозяев, чьи игры нужны и очным.
 
 Тотал — по финальному счёту, с ОТ и буллитами.
+
+Вердикты строк считает сам скрипт — пять критериев, большинство:
+  1 суммы знаков; 2 проход через текущую длину серии;
+  3 серия после противоположной серии той же длины (строго);
+  4 серия после прошлой серии того же знака (точно, затем >=);
+  5 свободная рифма (хвост от 2 знаков, копия без наложения на хвост).
+Нет прецедента или ничья внутри критерия — продолжаем текущую серию.
+«Поезд ушёл»: серии короче текущей длины не считаются.
+Матч: 3-0 — проход; 2-1 — только если согласны дома и очные.
+Результат сохраняется в data/nhl/verdicts/ГГГГ-ММ-ДД.json для агента.
 Env: TG_TOKEN, TG_CHAT_ID
 """
 
@@ -259,6 +269,124 @@ def row_h2h(home_code, away_code, line):
     return marks(g[-H2H_DEPTH:], line)
 
 
+# ---------- вердикт строки: пять критериев ----------
+
+def opp(s):
+    return "-" if s == "+" else "+"
+
+
+def runs_of(syms):
+    """[(знак, длина), ...] слева направо."""
+    out = []
+    for s in syms:
+        if out and out[-1][0] == s:
+            out[-1][1] += 1
+        else:
+            out.append([s, 1])
+    return [(s, n) for s, n in out]
+
+
+def decide(further, stopped, cur):
+    """Дальше > остановились — продолжаем; иначе ломаем; ничья — продолжаем."""
+    if further == stopped:
+        return cur
+    return cur if further > stopped else opp(cur)
+
+
+def crit_sums(syms, cur):
+    p, m = syms.count("+"), syms.count("-")
+    if p == m:
+        return cur
+    return "+" if p > m else "-"
+
+
+def crit_pass(runs, cur, L):
+    """2: прошлые серии текущего знака, дошедшие до L — пошли ли дальше."""
+    past = [n for s, n in runs[:-1] if s == cur and n >= L]
+    return decide(sum(1 for n in past if n > L), sum(1 for n in past if n == L), cur)
+
+
+def follow_votes(lengths, cur, L):
+    usable = [m for m in lengths if m >= L]          # поезд ушёл
+    return decide(sum(1 for m in usable if m > L), sum(1 for m in usable if m == L), cur)
+
+
+def crit_after_opp(runs, cur, L):
+    """3: что шло после противоположной серии РОВНО той же длины."""
+    if len(runs) < 2:
+        return cur
+    P = runs[-2][1]
+    last = len(runs) - 2                              # индекс последней законченной серии
+    nxt = [runs[i + 1][1] for i in range(0, last)
+           if runs[i][0] != cur and runs[i][1] == P and i + 1 <= last]
+    return follow_votes(nxt, cur, L)
+
+
+def crit_after_same(runs, cur, L):
+    """4: что шло после прошлой серии того же знака (точно, затем >=)."""
+    if len(runs) < 3:
+        return cur
+    Q = runs[-3][1]
+    last = len(runs) - 2
+    def collect(ok):
+        return [runs[i + 2][1] for i in range(0, last)
+                if runs[i][0] == cur and ok(runs[i][1]) and i + 2 <= last]
+    exact = [m for m in collect(lambda n: n == Q) if m >= L]
+    if exact:
+        return follow_votes(exact, cur, L)
+    return follow_votes(collect(lambda n: n >= Q), cur, L)
+
+
+def crit_rhyme(syms, cur):
+    """5: самый длинный хвост (от 2 знаков) с копией в первых N-L знаках."""
+    N = len(syms)
+    for L5 in range(N // 2, 1, -1):
+        tail = syms[N - L5:]
+        # копия syms[j:j+L5] целиком в первых N-L5 знаках, за ней есть знак
+        follow = [syms[j + L5] for j in range(0, N - 2 * L5 + 1)
+                  if syms[j:j + L5] == tail]
+        if follow:
+            p, m = follow.count("+"), follow.count("-")
+            if p == m:
+                return cur
+            return "+" if p > m else "-"
+    return cur
+
+
+def row_verdict(syms):
+    """(пять отметок, вердикт) или (None, None) для пустой строки."""
+    if not syms:
+        return None, None
+    runs = runs_of(syms)
+    cur, L = runs[-1]
+    c = [crit_sums(syms, cur), crit_pass(runs, cur, L), crit_after_opp(runs, cur, L),
+         crit_after_same(runs, cur, L), crit_rhyme(syms, cur)]
+    v = "+" if c.count("+") >= 3 else "-"
+    return "".join(c), v
+
+
+def match_verdict(vh, va, vq):
+    """Голосование трёх строк. Возвращает (счёт, сторона, проходит)."""
+    vs = [vh, va, vq]
+    if None in vs:
+        return None, None, False
+    p = vs.count("+")
+    side = "ТБ" if p >= 2 else "ТМ"
+    if p in (0, 3):
+        return "3-0", side, True
+    return "2-1", side, vh == vq
+
+
+def save_verdicts(now, games):
+    d = os.path.join("data", "nhl", "verdicts")
+    os.makedirs(d, exist_ok=True)
+    path = os.path.join(d, "%s.json" % now.strftime("%Y-%m-%d"))
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump({"generated_utc": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+                   "sport": "nhl", "games": games}, f, ensure_ascii=False, indent=1)
+    print("saved %s" % path)
+
+
 def main():
     now = datetime.now(timezone.utc)
     lines = {}
@@ -308,7 +436,7 @@ def main():
         tg_send(head + "\nматчей с линией .5 в окне нет")
         return
 
-    blocks = []
+    blocks, table, saved = [], [], []
     for i, (t, home, away, line) in enumerate(items, 1):
         hc, ac = code_of(home), code_of(away)
         b = ["\n%2d. %s - %s  %s   тотал %g" % (i, home, away, t.strftime("%H:%M"), line)]
@@ -318,17 +446,32 @@ def main():
             blocks.append("\n".join(b))
             continue
 
-        s, raw = row_home(hc, line)
-        b.append("    %s дома (%d)" % (hc, len(raw)))
-        b.append("      " + (s or "нет игр"))
-        s, raw = row_away(ac, line)
-        b.append("    %s гости (%d)" % (ac, len(raw)))
-        b.append("      " + (s or "нет игр"))
-        s, raw = row_h2h(hc, ac, line)
-        b.append("    очные дом (%d)" % len(raw))
-        b.append("      " + (s or "нет игр"))
+        rows = {}
+        for key, label, (s, raw) in (
+                ("home", "%s дома" % hc, row_home(hc, line)),
+                ("away", "%s гости" % ac, row_away(ac, line)),
+                ("h2h", "очные дом", row_h2h(hc, ac, line))):
+            cr, v = row_verdict(raw)
+            rows[key] = {"seq": "".join(raw), "n": len(raw), "crit": cr, "verdict": v}
+            b.append("    %s (%d)   %s" % (label, len(raw), ("%s/%s" % (cr, v)) if cr else "—"))
+            b.append("      " + (s or "нет игр"))
+
+        score, side, ok = match_verdict(rows["home"]["verdict"], rows["away"]["verdict"],
+                                        rows["h2h"]["verdict"])
+        itog = "нет данных" if not score else "%s %s%s" % (score, side, "" if ok else " мимо")
+        b.append("    итог: " + itog)
         blocks.append("\n".join(b))
 
+        cell = lambda r: ("%s/%s" % (r["crit"], r["verdict"])) if r["crit"] else "—"
+        table.append("%s - %s (%g)  %s | %s | %s | %s" % (
+            hc, ac, line, cell(rows["home"]), cell(rows["away"]), cell(rows["h2h"]), itog))
+        saved.append({"home": home, "away": away, "home_code": hc, "away_code": ac,
+                      "start_utc": t.strftime("%Y-%m-%dT%H:%M:%SZ"), "line": line,
+                      "rows": rows, "vote": score, "side": side, "qualified": ok})
+
+    save_verdicts(now, saved)
+    if table:
+        blocks.append("\n\U0001F4CB Вердикты (дома | гости | очные | итог)\n" + "\n".join(table))
     tg_send(head + "\n".join(blocks))
     print("totals: %d game(s)" % len(items))
 
