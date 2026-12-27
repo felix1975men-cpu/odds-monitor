@@ -1,0 +1,892 @@
+<title>NBA Totals Method</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one narrow column. KPI by bucket, position stats, day table, two sequence strips, then the verdict list grouped by day. */
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--dark:1}}
+:root{
+  --bg:#f6f1ea; --panel:#ffffff; --panel2:#fbf6ee; --line:#e3d8c8; --fg:#1d1b2e; --mute:#6c6a80;
+  --accent:#e8590c; --blue:#3b5bdb; --glow:#ffe3c7;
+  --win:#12a150; --even:#c98a00; --loss:#d6336c; --grey:#a29fb4;
+  --f-display:'Barlow Condensed','Arial Narrow',sans-serif;
+  --f-body:'IBM Plex Sans',system-ui,sans-serif;
+  --f-mono:'IBM Plex Sans',system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0a0f24; --panel:#121a3a; --panel2:#0e1530; --line:#27336b; --fg:#f1eefc; --mute:#9aa3d0;
+  --accent:#ff8a3d; --blue:#7c9cff; --glow:#1b2a6b;
+  --win:#3ee88a; --even:#ffd43b; --loss:#ff6b9a; --grey:#6b74a8; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a0f24; --panel:#121a3a; --panel2:#0e1530; --line:#27336b; --fg:#f1eefc; --mute:#9aa3d0;
+  --accent:#ff8a3d; --blue:#7c9cff; --glow:#1b2a6b;
+  --win:#3ee88a; --even:#ffd43b; --loss:#ff6b9a; --grey:#6b74a8; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:radial-gradient(120% 60% at 50% -10%,var(--glow),transparent 70%) no-repeat,var(--bg);color:var(--fg);font-family:var(--f-body);font-size:14px;line-height:1.4;
+  padding-block:16px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:560px;margin:0 auto;display:flex;flex-direction:column;gap:18px}
+h1{font-family:var(--f-display);font-weight:700;font-size:30px;letter-spacing:.02em;margin:0;text-transform:uppercase;text-wrap:balance}
+h1 span{color:var(--accent)}
+.sub{color:var(--mute);font-size:12px;margin-top:2px}
+h2{font-family:var(--f-display);font-weight:600;font-size:17px;letter-spacing:.06em;text-transform:uppercase;color:var(--fg);margin:0 0 8px;padding-left:10px;border-left:4px solid var(--accent)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.kpi{background:linear-gradient(160deg,var(--panel),var(--panel2));border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:6px;padding:8px 10px;min-width:0}
+.kpi b{display:block;font-family:var(--f-mono);font-size:19px;font-weight:500;font-variant-numeric:tabular-nums}
+.kpi b small{font-size:12px;color:var(--mute);font-weight:400;margin-left:6px}
+.kpi i{font-style:normal;font-size:11px;color:var(--blue);text-transform:uppercase;letter-spacing:.06em}
+.tbl{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{padding:7px 8px;text-align:right;white-space:nowrap;font-size:12.5px}
+th:first-child,td:first-child{text-align:left}
+th{font-family:var(--f-display);font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);background:var(--panel2);position:sticky;top:0;z-index:1;border-bottom:1px solid var(--line)}
+td{border-top:1px solid var(--line);font-family:var(--f-mono)}
+td:first-child{font-family:var(--f-body)}
+.g{color:var(--win)} .y{color:var(--even)} .r{color:var(--loss)} .n{color:var(--mute)}
+.scrollbox{overflow-y:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.scrollbox .tbl{border:0;border-radius:0;overflow:visible}
+/* sequence strips: border-spacing, not collapse, so the sticky row label survives horizontal scroll */
+.seq{overflow-x:auto;background:var(--panel);border:1px solid var(--line);border-radius:6px}
+.seq table{border-collapse:separate;border-spacing:0;width:100%}
+.seq td,.seq th{border-top:0;padding:6px 0;text-align:center}
+.seq td.lab,.seq th.lab{position:sticky;left:0;z-index:2;background:var(--panel);text-align:left;padding:6px 7px 6px 8px;border-right:1px solid var(--line);width:1%;font-family:var(--f-body);white-space:nowrap}
+.seq tr+tr td{border-top:1px solid var(--line)}
+.seq td.m{font-family:var(--f-mono);font-size:14px;font-weight:500;width:1%;min-width:15px;padding:6px 1px}
+.seq td.fill{width:auto;padding:0}
+.seq .lab{color:var(--fg)}
+.day{border-top:1px solid var(--line)}
+.day:first-child{border-top:0}
+.dl{position:sticky;top:0;z-index:1;background:var(--panel);padding:8px 11px;border-bottom:1px solid var(--line);font-family:var(--f-display);font-weight:700;font-size:17px;letter-spacing:.04em}
+.dl small{font-family:var(--f-mono);font-size:12px;font-weight:400;color:var(--mute);margin-left:8px}
+.v{padding:10px 11px;border-bottom:1px solid var(--line)}
+.v:last-child{border-bottom:0}
+.vh{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.vh .t{font-weight:600;font-size:15px;min-width:0;overflow-wrap:anywhere}
+.cat{font-family:var(--f-display);font-weight:700;font-size:16px;color:var(--accent);white-space:nowrap}
+.vm{font-family:var(--f-mono);font-size:12px;color:var(--mute);margin:3px 0 6px;display:flex;flex-wrap:wrap;gap:2px 12px}
+.rw{display:grid;grid-template-columns:62px 1fr auto;gap:8px;align-items:center;font-family:var(--f-mono);font-size:13px;padding:2px 0}
+.rw .l{font-family:var(--f-body);font-size:12px;color:var(--mute)}
+.rw .c{letter-spacing:.14em}
+.out{margin-top:6px;font-family:var(--f-mono);font-size:12px}
+.dl2{padding:14px 11px 6px;font-family:var(--f-display);font-weight:700;font-size:14px;letter-spacing:.12em;color:var(--blue)}
+.vc{display:grid;grid-template-columns:auto 1fr auto 36px 16px;gap:10px;align-items:center;margin:0 6px 6px;padding:8px 10px;background:var(--panel2);border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:6px}
+.vc .bd{background:var(--accent);color:#1a1020;border-radius:4px;padding:1px 7px;font-family:var(--f-display);font-weight:700;font-size:14px}
+.vc .mt{font-weight:600;font-size:14px}
+.vc .ln{font-family:var(--f-mono);font-size:12px;color:var(--mute);white-space:nowrap}
+.vc .tt{font-family:var(--f-mono);font-size:14px;text-align:right}
+.vc .rs{font-family:var(--f-mono);font-size:14px}
+.nts{display:flex;flex-direction:column;gap:10px}
+.nt{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;padding:12px}
+.nt .tg{display:inline-block;background:var(--panel2);border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:2px 8px;font-family:var(--f-display);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.nt p{margin:8px 0 0;font-size:13px;line-height:1.5}
+.nt p.mute{margin:0 0 10px;color:var(--mute)}
+.nt ol{margin:0;padding-left:22px}
+.nt li{margin:0 0 10px;line-height:1.5}
+.nt li b{color:var(--accent)}
+/* compact scale */
+body{font-size:12.5px}
+h1{font-size:25px}
+.sub{font-size:11px}
+h2{font-size:15px}
+.kpi{padding:7px 9px}
+.kpi b{font-size:16px}
+.kpi i{font-size:10px}
+th,td{font-size:11.5px;padding:6px 7px}
+th{font-size:11px}
+.dl2{font-size:12.5px;padding:12px 10px 5px}
+.vc{padding:7px 9px}
+.vc .bd{font-size:12px;padding:1px 6px}
+.vc .mt{font-size:12.5px}
+.vc .ln{font-size:11px}
+.vc .tt{font-size:12.5px}
+.vc .rs{font-size:12.5px}
+.nt{padding:10px}
+.nt .tg{font-size:11px}
+.nt p{font-size:12px}
+.nt li{font-size:12px}
+.note{font-size:10.5px}
+.skipq{opacity:.55}
+.empty{border:1px dashed var(--line);border-radius:6px;padding:18px 14px;color:var(--mute);text-align:center}
+.note{font-size:11px;color:var(--mute)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+body{font-variant-numeric:tabular-nums}
+.cap{font-size:11px;color:var(--mute);margin:0 0 6px;line-height:1.4}
+.daysep{padding:8px 4px 4px;font-family:var(--f-display);font-weight:700;font-size:12.5px;letter-spacing:.12em;color:var(--blue);text-transform:uppercase}
+td.hc,th.hc{text-align:center}
+tr.tot td{background:var(--panel2)!important;font-weight:800}
+.pct{font-weight:700}.pct.pos{color:var(--win)}.pct.neg{color:var(--loss)}.pct.neu{color:var(--even)}
+</style>
+
+<div class="wrap">
+  <div>
+    <h1>NBA <span>Totals Method</span></h1>
+    <div class="sub" id="asof"></div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+  <div><h2>Проходимость знаков</h2><div class="cap">Как часто знак каждого критерия совпал с фактом (тотал выше линии = +). Только по вердиктным матчам, прошедшим отбор.</div><div class="cap">1 сумма · 2 проход серии · 3 после противоположной · 4 после своей · 5 рифма · Σ вердикт строки</div><div id="hit"></div></div>
+  <div><h2>Позиция дня</h2><div class="tbl"><table id="posT"></table></div></div>
+  <div><h2>По дням</h2><div class="scrollbox" id="dayBox"><div class="tbl"><table id="dayT"></table></div></div></div>
+  <div><h2>Позиция дня · серии</h2><div class="seq" id="seqPos"></div></div>
+  <div><h2>По категориям · серии</h2><div class="seq" id="seqCat"></div></div>
+  <div><h2>Вердикты</h2><div class="scrollbox" id="vBox"><div id="verdicts"></div></div></div>
+  <div><h2>Заметки</h2><div class="nts"><div class="nt"><span class="tg">Отбор</span><p>3-0 — все три строки согласны. 2-1 — засчитывается ТОЛЬКО когда совпали строка хозяев и строка очных: строка гостей не учитывает фактор площадки и в паре не годится.</p></div><div class="nt"><span class="tg">Линия</span><p>Плюсы и минусы в истории ставятся против сегодняшней линии, задним числом по всем прошлым играм. Только .5: берётся линия, которая стоит минимум на двух книгах (самая частая). Нет такой — матч пропускается.</p></div><div class="nt"><span class="tg">Глубина</span><p>Дома и в гостях — по 60 игр с добором из прошлых сезонов (до 10 сезонов назад): 41 домашняя игра за сезон одной глубины не даёт. Очные — только на площадке сегодняшних хозяев, сколько есть, потолок 60. Предсезонные матчи не считаются, плей-ин и плей-офф считаются.</p></div><div class="nt"><span class="tg">Овертайм</span><p>Тотал считается по финальному счёту, включая овертайм.</p></div><div class="nt"><span class="tg">Вся выборка</span><p>В статистику идут ВСЕ вердикты дня, прошедшие отбор, а не только тот, на который ставишь. Иначе процент меряет память, а не метод.</p></div><div class="nt"><span class="tg">Отдельно от трекера</span><p>Это не часть полного покрытия. Там свой банк, свои правила и все матчи подряд; здесь — отбор и одна ставка в день. Смешивать нельзя, иначе обе картины смажутся.</p></div></div></div>
+  <div><h2>Пять критериев</h2><div class="nt crit"><p class="mute">Строка: старые знаки слева, свежие справа. Хвост — текущая серия, её знак и длина L. Общее правило «поезд ушёл»: прошлые серии короче L в счёт не идут. Вердикт строки — большинство из пяти голосов, ничьей быть не может.</p><ol><li><b>Суммы.</b> Чего в строке больше — плюсов или минусов. Поровну — голос по текущему знаку.</li><li><b>Проход длины.</b> Прошлые серии текущего знака длиной не меньше L: чаще шли дальше или вставали ровно на L? Дальше — продолжение, вставали — слом. Поровну или нет прецедента — продолжение.</li><li><b>После противоположной серии.</b> Серия перед хвостом имеет длину M. Найти прошлые серии противоположного знака ровно длиной M и посмотреть, какой длины была следующая за ними серия текущего знака. Дальше L — продолжение, ровно L — слом.</li><li><b>После такой же серии.</b> Предыдущая серия текущего знака имеет длину N. Найти прошлые серии текущего знака ровно длиной N (если таких нет — длиной не меньше N) и посмотреть, какой длины была следующая серия того же знака. Счёт тот же.</li><li><b>Рифма.</b> Самый длинный хвостовой блок не короче двух знаков, у которого есть более ранняя копия, целиком помещающаяся в строку и не пересекающаяся с самим хвостом. Голос — знак, шедший сразу за копией. Копий несколько — большинство. Копии нет — по текущему знаку.</li></ol></div></div>
+  <div class="note">Учитываются только вердикты, прошедшие отбор: 3-0 любой стороны и 2-1, где согласны «дома» и «очные». Порядок карточек в дне: 2-1 ТБ, 2-1 ТМ, 3-0 ТБ, 3-0 ТМ. День с одним вердиктом считается и в «1-я», и в «последняя». В сериях по категориям внутри дня метки читаются снизу вверх, в серии позиций дня сверху вниз. Только процент попаданий, без банка.</div>
+</div>
+
+<script>
+/* ==== DATA ====
+ DAYS: [{d:'YYYY-MM-DD', v:[{home, away, line:224.5, cat:'2-1 ТБ'|'2-1 ТМ'|'3-0 ТБ'|'3-0 ТМ', q:true|false,
+   h:{c:'+-+++', v:'+'}, a:{c:'...', v:'-'}, x:{c:'...', v:'+'},   // дома / гости / очные: пять критериев и вердикт строки (+ тотал-больше, - тотал-меньше)
+   total:null|number, res:'pending'|'win'|'loss'}]}]
+ Внутри дня вердикты хранятся в порядке 2-1 ТБ, 2-1 ТМ, 3-0 ТБ, 3-0 ТМ. */
+const DAYS = [
+  {d:'2026-10-20', v:[
+    {home:'New York Knicks', away:'Philadelphia 76ers', line:231.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-++-+',v:'+'}, x:{c:'-----',v:'-'}, total:206, res:'win'},
+    {home:'San Antonio Spurs', away:'Oklahoma City Thunder', line:231.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'----+',v:'-'}, total:220, res:'win'},
+    {home:'Detroit Pistons', away:'Boston Celtics', line:222.5, cat:'2-1 ТМ', q:false, h:{c:'-+-++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'---+-',v:'-'}, total:234, res:'loss'}
+  ]},
+  {d:'2026-10-21', v:[
+    {home:'Orlando Magic', away:'Atlanta Hawks', line:235.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'++--+',v:'+'}, x:{c:'-----',v:'-'}, total:257, res:'loss'},
+    {home:'Toronto Raptors', away:'Chicago Bulls', line:236.5, cat:'2-1 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'+++-+',v:'+'}, x:{c:'-----',v:'-'}, total:227, res:'win'},
+    {home:'Miami Heat', away:'Minnesota Timberwolves', line:243.5, cat:'3-0 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'-----',v:'-'}, total:237, res:'win'},
+    {home:'Memphis Grizzlies', away:'Utah Jazz', line:240.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'---++',v:'-'}, total:226, res:'win'},
+    {home:'New Orleans Pelicans', away:'Indiana Pacers', line:239.5, cat:'3-0 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:243, res:'loss'},
+    {home:'Los Angeles Lakers', away:'Golden State Warriors', line:234.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:232, res:'win'}
+  ]},
+  {d:'2026-10-22', v:[
+    {home:'Philadelphia 76ers', away:'Cleveland Cavaliers', line:235.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'---+-',v:'-'}, total:220, res:'win'}
+  ]},
+  {d:'2026-10-23', v:[
+    {home:'Sacramento Kings', away:'Portland Trail Blazers', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:248, res:'win'},
+    {home:'Boston Celtics', away:'New York Knicks', line:223.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'---++',v:'-'}, total:210, res:'win'},
+    {home:'Washington Wizards', away:'Toronto Raptors', line:236.5, cat:'3-0 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'--++-',v:'-'}, total:214, res:'win'},
+    {home:'Utah Jazz', away:'New Orleans Pelicans', line:241.5, cat:'3-0 ТМ', q:true, h:{c:'+-+--',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'-----',v:'-'}, total:239, res:'win'},
+    {home:'Golden State Warriors', away:'Memphis Grizzlies', line:235.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'----+',v:'-'}, total:219, res:'win'}
+  ]},
+  {d:'2026-10-24', v:[
+    {home:'Dallas Mavericks', away:'San Antonio Spurs', line:230.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-+++-',v:'+'}, total:228, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Brooklyn Nets', line:232.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--++-',v:'-'}, x:{c:'-----',v:'-'}, total:246, res:'loss'},
+    {home:'Philadelphia 76ers', away:'Milwaukee Bucks', line:233.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'-----',v:'-'}, total:243, res:'loss'},
+    {home:'Chicago Bulls', away:'Washington Wizards', line:243.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:244, res:'loss'},
+    {home:'Atlanta Hawks', away:'Houston Rockets', line:230.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'---+-',v:'-'}, x:{c:'-+--+',v:'-'}, total:235, res:'loss'}
+  ]},
+  {d:'2026-10-25', v:[
+    {home:'Sacramento Kings', away:'Memphis Grizzlies', line:236.5, cat:'2-1 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:235, res:'loss'},
+    {home:'Brooklyn Nets', away:'Indiana Pacers', line:231.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--+++',v:'+'}, x:{c:'-----',v:'-'}, total:245, res:'loss'},
+    {home:'Philadelphia 76ers', away:'Detroit Pistons', line:227.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'--++-',v:'-'}, x:{c:'----+',v:'-'}, total:199, res:'win'}
+  ]},
+  {d:'2026-10-26', v:[
+    {home:'Cleveland Cavaliers', away:'Minnesota Timberwolves', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'-+++-',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'+-++-',v:'+'}, total:252, res:'win'},
+    {home:'Miami Heat', away:'Dallas Mavericks', line:236.5, cat:'2-1 ТБ', q:true, h:{c:'-+++-',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:222, res:'loss'},
+    {home:'Utah Jazz', away:'Memphis Grizzlies', line:238.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'-++++',v:'+'}, total:215, res:'loss'},
+    {home:'Denver Nuggets', away:'Golden State Warriors', line:233.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:248, res:'win'},
+    {home:'Boston Celtics', away:'Chicago Bulls', line:233.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++--',v:'+'}, x:{c:'----+',v:'-'}, total:233, res:'win'},
+    {home:'Charlotte Hornets', away:'Washington Wizards', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'-+++-',v:'+'}, a:{c:'+++--',v:'+'}, x:{c:'+++++',v:'+'}, total:213, res:'loss'},
+    {home:'Houston Rockets', away:'Atlanta Hawks', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'--+++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'++-++',v:'+'}, total:230, res:'win'}
+  ]},
+  {d:'2026-10-27', v:[
+    {home:'Boston Celtics', away:'Brooklyn Nets', line:221.5, cat:'2-1 ТБ', q:true, h:{c:'--+++',v:'+'}, a:{c:'--+--',v:'-'}, x:{c:'+++++',v:'+'}, total:249, res:'win'},
+    {home:'Los Angeles Lakers', away:'Portland Trail Blazers', line:236.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'----+',v:'-'}, total:265, res:'loss'}
+  ]},
+  {d:'2026-10-28', v:[
+    {home:'Toronto Raptors', away:'Orlando Magic', line:223.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:228, res:'win'},
+    {home:'Utah Jazz', away:'San Antonio Spurs', line:233.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:228, res:'loss'},
+    {home:'Milwaukee Bucks', away:'Houston Rockets', line:227.5, cat:'3-0 ТБ', q:true, h:{c:'+--++',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'+++++',v:'+'}, total:232, res:'win'},
+    {home:'Atlanta Hawks', away:'Miami Heat', line:241.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'-----',v:'-'}, total:246, res:'loss'},
+    {home:'Indiana Pacers', away:'Philadelphia 76ers', line:236.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:223, res:'win'},
+    {home:'Dallas Mavericks', away:'Oklahoma City Thunder', line:229.5, cat:'3-0 ТМ', q:true, h:{c:'++---',v:'-'}, a:{c:'-++--',v:'-'}, x:{c:'-----',v:'-'}, total:216, res:'win'}
+  ]},
+  {d:'2026-10-29', v:[
+    {home:'Atlanta Hawks', away:'Cleveland Cavaliers', line:238.5, cat:'3-0 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'---++',v:'-'}, total:225, res:'win'},
+    {home:'New Orleans Pelicans', away:'Sacramento Kings', line:237.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'---+-',v:'-'}, x:{c:'-----',v:'-'}, total:252, res:'loss'}
+  ]},
+  {d:'2026-10-30', v:[
+    {home:'Phoenix Suns', away:'Denver Nuggets', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'-+++-',v:'+'}, a:{c:'+---+',v:'-'}, x:{c:'--+++',v:'+'}, total:247, res:'win'},
+    {home:'Toronto Raptors', away:'Orlando Magic', line:225.5, cat:'2-1 ТМ', q:true, h:{c:'+-+--',v:'-'}, a:{c:'-++++',v:'+'}, x:{c:'--++-',v:'-'}, total:235, res:'loss'},
+    {home:'Brooklyn Nets', away:'Detroit Pistons', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-++++',v:'+'}, total:204, res:'loss'},
+    {home:'Miami Heat', away:'Indiana Pacers', line:237.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'--+++',v:'+'}, x:{c:'-++++',v:'+'}, total:270, res:'win'},
+    {home:'Golden State Warriors', away:'Los Angeles Lakers', line:234.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:207, res:'win'}
+  ]},
+  {d:'2026-10-31', v:[
+    {home:'Utah Jazz', away:'Portland Trail Blazers', line:231.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'--+--',v:'-'}, x:{c:'-++++',v:'+'}, total:202, res:'loss'},
+    {home:'Charlotte Hornets', away:'Philadelphia 76ers', line:215.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:213, res:'loss'},
+    {home:'Memphis Grizzlies', away:'Sacramento Kings', line:232.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'-++++',v:'+'}, total:241, res:'win'},
+    {home:'New Orleans Pelicans', away:'Atlanta Hawks', line:240.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:220, res:'win'}
+  ]},
+  {d:'2026-11-01', v:[
+    {home:'Orlando Magic', away:'Boston Celtics', line:222.5, cat:'3-0 ТМ', q:true, h:{c:'++---',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'-----',v:'-'}, total:205, res:'win'}
+  ]},
+  {d:'2026-11-02', v:[
+    {home:'Charlotte Hornets', away:'Detroit Pistons', line:210.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+---+',v:'-'}, x:{c:'+-++-',v:'+'}, total:215, res:'win'},
+    {home:'Minnesota Timberwolves', away:'Milwaukee Bucks', line:233.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-++++',v:'+'}, x:{c:'-----',v:'-'}, total:212, res:'win'},
+    {home:'Los Angeles Clippers', away:'Toronto Raptors', line:219.5, cat:'2-1 ТМ', q:true, h:{c:'+----',v:'-'}, a:{c:'+++--',v:'+'}, x:{c:'-----',v:'-'}, total:243, res:'loss'},
+    {home:'Denver Nuggets', away:'Portland Trail Blazers', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'-+++-',v:'+'}, total:228, res:'loss'},
+    {home:'New York Knicks', away:'Brooklyn Nets', line:221.5, cat:'3-0 ТМ', q:true, h:{c:'-+--+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:193, res:'win'},
+    {home:'Philadelphia 76ers', away:'Chicago Bulls', line:239.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'--++-',v:'-'}, total:233, res:'win'},
+    {home:'Dallas Mavericks', away:'Sacramento Kings', line:234.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'---+-',v:'-'}, total:215, res:'win'}
+  ]},
+  {d:'2026-11-04', v:[
+    {home:'Washington Wizards', away:'Atlanta Hawks', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+---+',v:'-'}, x:{c:'+++++',v:'+'}, total:225, res:'loss'},
+    {home:'Sacramento Kings', away:'Los Angeles Lakers', line:234.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-+++-',v:'+'}, total:219, res:'loss'},
+    {home:'Houston Rockets', away:'Minnesota Timberwolves', line:220.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'+-+--',v:'-'}, total:224, res:'loss'},
+    {home:'San Antonio Spurs', away:'Dallas Mavericks', line:227.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++-+',v:'+'}, x:{c:'+--+-',v:'-'}, total:223, res:'win'},
+    {home:'Detroit Pistons', away:'Philadelphia 76ers', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++-+',v:'+'}, total:218, res:'win'},
+    {home:'Oklahoma City Thunder', away:'Cleveland Cavaliers', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:240, res:'win'},
+    {home:'Denver Nuggets', away:'Toronto Raptors', line:230.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'+++++',v:'+'}, total:237, res:'win'},
+    {home:'Phoenix Suns', away:'Portland Trail Blazers', line:227.5, cat:'3-0 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'-----',v:'-'}, total:251, res:'loss'}
+  ]},
+  {d:'2026-11-05', v:[
+    {home:'Golden State Warriors', away:'Miami Heat', line:235.5, cat:'2-1 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-++++',v:'+'}, x:{c:'--++-',v:'-'}, total:220, res:'win'}
+  ]},
+  {d:'2026-11-06', v:[
+    {home:'Charlotte Hornets', away:'Boston Celtics', line:210.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:199, res:'loss'},
+    {home:'New Orleans Pelicans', away:'Minnesota Timberwolves', line:230.5, cat:'2-1 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'-++--',v:'-'}, x:{c:'+++-+',v:'+'}, total:224, res:'loss'},
+    {home:'Atlanta Hawks', away:'Washington Wizards', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'++--+',v:'+'}, x:{c:'++-++',v:'+'}, total:271, res:'win'},
+    {home:'Memphis Grizzlies', away:'Oklahoma City Thunder', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+--++',v:'+'}, total:225, res:'loss'},
+    {home:'Milwaukee Bucks', away:'Toronto Raptors', line:231.5, cat:'3-0 ТМ', q:true, h:{c:'+-+--',v:'-'}, a:{c:'--+--',v:'-'}, x:{c:'-----',v:'-'}, total:228, res:'win'}
+  ]},
+  {d:'2026-11-07', v:[
+    {home:'Phoenix Suns', away:'Houston Rockets', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:201, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'New York Knicks', line:224.5, cat:'3-0 ТМ', q:true, h:{c:'++---',v:'-'}, a:{c:'-++--',v:'-'}, x:{c:'-----',v:'-'}, total:206, res:'win'}
+  ]},
+  {d:'2026-11-08', v:[
+    {home:'Chicago Bulls', away:'Philadelphia 76ers', line:238.5, cat:'3-0 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'-----',v:'-'}, total:248, res:'loss'},
+    {home:'Detroit Pistons', away:'Los Angeles Lakers', line:222.5, cat:'2-1 ТБ', q:true, h:{c:'-+-++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:237, res:'win'}
+  ]},
+  {d:'2026-11-09', v:[
+    {home:'Detroit Pistons', away:'Washington Wizards', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:233, res:'win'},
+    {home:'Atlanta Hawks', away:'Los Angeles Lakers', line:236.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:238, res:'loss'},
+    {home:'Toronto Raptors', away:'Memphis Grizzlies', line:230.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'-----',v:'-'}, total:220, res:'win'},
+    {home:'Phoenix Suns', away:'San Antonio Spurs', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:218, res:'win'}
+  ]},
+  {d:'2026-11-10', v:[
+    {home:'Sacramento Kings', away:'Orlando Magic', line:222.5, cat:'2-1 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'-+-+-',v:'-'}, x:{c:'+++++',v:'+'}, total:207, res:'loss'},
+    {home:'Phoenix Suns', away:'Los Angeles Clippers', line:226.5, cat:'2-1 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'+--++',v:'+'}, x:{c:'-----',v:'-'}, total:243, res:'loss'},
+    {home:'Utah Jazz', away:'Miami Heat', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'--++-',v:'-'}, total:224, res:'win'}
+  ]},
+  {d:'2026-11-11', v:[
+    {home:'Utah Jazz', away:'Orlando Magic', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:231, res:'win'},
+    {home:'Memphis Grizzlies', away:'Denver Nuggets', line:228.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'-++++',v:'+'}, total:241, res:'win'},
+    {home:'New Orleans Pelicans', away:'Brooklyn Nets', line:228.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'+++++',v:'+'}, total:256, res:'win'},
+    {home:'Indiana Pacers', away:'Washington Wizards', line:225.5, cat:'2-1 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'++-++',v:'+'}, x:{c:'----+',v:'-'}, total:215, res:'win'}
+  ]},
+  {d:'2026-11-12', v:[
+    {home:'Philadelphia 76ers', away:'Toronto Raptors', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:235, res:'win'},
+    {home:'Phoenix Suns', away:'Charlotte Hornets', line:213.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++--+',v:'+'}, total:197, res:'loss'}
+  ]},
+  {d:'2026-11-13', v:[
+    {home:'Indiana Pacers', away:'New York Knicks', line:219.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'+-+--',v:'-'}, x:{c:'-----',v:'-'}, total:210, res:'win'},
+    {home:'New Orleans Pelicans', away:'Memphis Grizzlies', line:235.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'-----',v:'-'}, total:253, res:'loss'},
+    {home:'Houston Rockets', away:'Utah Jazz', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:243, res:'win'},
+    {home:'San Antonio Spurs', away:'Golden State Warriors', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-+-++',v:'+'}, total:208, res:'loss'},
+    {home:'Sacramento Kings', away:'Portland Trail Blazers', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+-+++',v:'+'}, x:{c:'-++++',v:'+'}, total:227, res:'loss'},
+    {home:'Los Angeles Clippers', away:'Oklahoma City Thunder', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+-++-',v:'+'}, total:225, res:'win'}
+  ]},
+  {d:'2026-11-14', v:[
+    {home:'Memphis Grizzlies', away:'Brooklyn Nets', line:226.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'--+++',v:'+'}, total:239, res:'win'},
+    {home:'Miami Heat', away:'Detroit Pistons', line:228.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:254, res:'win'},
+    {home:'New Orleans Pelicans', away:'Denver Nuggets', line:234.5, cat:'2-1 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:224, res:'win'},
+    {home:'Minnesota Timberwolves', away:'Chicago Bulls', line:236.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++-+',v:'+'}, x:{c:'-+--+',v:'-'}, total:223, res:'win'}
+  ]},
+  {d:'2026-11-15', v:[
+    {home:'Philadelphia 76ers', away:'Indiana Pacers', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'--+++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'++--+',v:'+'}, total:255, res:'win'},
+    {home:'Phoenix Suns', away:'Los Angeles Lakers', line:226.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+-+--',v:'-'}, x:{c:'++---',v:'-'}, total:254, res:'loss'},
+    {home:'Los Angeles Clippers', away:'Charlotte Hornets', line:215.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:218, res:'win'},
+    {home:'Utah Jazz', away:'San Antonio Spurs', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'++++-',v:'+'}, total:212, res:'loss'},
+    {home:'Toronto Raptors', away:'New York Knicks', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+-+++',v:'+'}, x:{c:'++-++',v:'+'}, total:220, res:'win'},
+    {home:'Washington Wizards', away:'Houston Rockets', line:222.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:266, res:'win'},
+    {home:'Sacramento Kings', away:'Oklahoma City Thunder', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+-++-',v:'+'}, x:{c:'++++-',v:'+'}, total:228, res:'win'}
+  ]},
+  {d:'2026-11-16', v:[
+    {home:'Minnesota Timberwolves', away:'Portland Trail Blazers', line:228.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'-++-+',v:'+'}, x:{c:'-++--',v:'-'}, total:204, res:'win'},
+    {home:'Boston Celtics', away:'Orlando Magic', line:211.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:220, res:'win'},
+    {home:'Denver Nuggets', away:'Phoenix Suns', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+-+++',v:'+'}, x:{c:'-++++',v:'+'}, total:222, res:'loss'},
+    {home:'Brooklyn Nets', away:'Philadelphia 76ers', line:225.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--+--',v:'-'}, x:{c:'-----',v:'-'}, total:258, res:'loss'}
+  ]},
+  {d:'2026-11-17', v:[
+    {home:'Toronto Raptors', away:'New York Knicks', line:216.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+-+--',v:'-'}, x:{c:'+++++',v:'+'}, total:213, res:'loss'},
+    {home:'Los Angeles Lakers', away:'Charlotte Hornets', line:218.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:232, res:'win'},
+    {home:'Minnesota Timberwolves', away:'Portland Trail Blazers', line:226.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'++---',v:'-'}, x:{c:'-----',v:'-'}, total:211, res:'win'}
+  ]},
+  {d:'2026-11-18', v:[
+    {home:'New Orleans Pelicans', away:'Detroit Pistons', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'+--++',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'--+++',v:'+'}, total:231, res:'win'},
+    {home:'Dallas Mavericks', away:'Golden State Warriors', line:222.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+--+-',v:'-'}, x:{c:'+++++',v:'+'}, total:210, res:'loss'},
+    {home:'Toronto Raptors', away:'Washington Wizards', line:226.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'++++-',v:'+'}, x:{c:'-++--',v:'-'}, total:202, res:'win'},
+    {home:'Cleveland Cavaliers', away:'Memphis Grizzlies', line:235.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'--+++',v:'+'}, total:245, res:'win'},
+    {home:'Los Angeles Lakers', away:'Utah Jazz', line:230.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-++++',v:'+'}, total:206, res:'loss'},
+    {home:'Brooklyn Nets', away:'Chicago Bulls', line:238.5, cat:'3-0 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'+-+--',v:'-'}, x:{c:'-----',v:'-'}, total:244, res:'loss'},
+    {home:'Sacramento Kings', away:'Phoenix Suns', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'+----',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'-----',v:'-'}, total:235, res:'loss'}
+  ]},
+  {d:'2026-11-19', v:[
+    {home:'San Antonio Spurs', away:'Los Angeles Clippers', line:226.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'+-+--',v:'-'}, x:{c:'--+--',v:'-'}, total:236, res:'loss'}
+  ]},
+  {d:'2026-11-20', v:[
+    {home:'Denver Nuggets', away:'Houston Rockets', line:225.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'++-++',v:'+'}, total:257, res:'win'},
+    {home:'Cleveland Cavaliers', away:'Indiana Pacers', line:234.5, cat:'2-1 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'-++++',v:'+'}, x:{c:'-----',v:'-'}, total:247, res:'loss'},
+    {home:'Oklahoma City Thunder', away:'New Orleans Pelicans', line:228.5, cat:'2-1 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:246, res:'loss'},
+    {home:'Atlanta Hawks', away:'Charlotte Hornets', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++--',v:'+'}, x:{c:'+++++',v:'+'}, total:208, res:'loss'},
+    {home:'Utah Jazz', away:'Phoenix Suns', line:227.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:212, res:'loss'}
+  ]},
+  {d:'2026-11-21', v:[
+    {home:'Philadelphia 76ers', away:'Milwaukee Bucks', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'--+-+',v:'-'}, x:{c:'+++++',v:'+'}, total:261, res:'win'},
+    {home:'San Antonio Spurs', away:'New Orleans Pelicans', line:227.5, cat:'2-1 ТМ', q:true, h:{c:'-+---',v:'-'}, a:{c:'+++--',v:'+'}, x:{c:'---+-',v:'-'}, total:205, res:'win'},
+    {home:'New York Knicks', away:'Portland Trail Blazers', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'-++++',v:'+'}, total:193, res:'loss'},
+    {home:'Sacramento Kings', away:'Boston Celtics', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'+++++',v:'+'}, total:193, res:'loss'}
+  ]},
+  {d:'2026-11-22', v:[
+    {home:'Atlanta Hawks', away:'Detroit Pistons', line:225.5, cat:'2-1 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'-+-+-',v:'-'}, x:{c:'+++++',v:'+'}, total:204, res:'loss'},
+    {home:'Utah Jazz', away:'Dallas Mavericks', line:225.5, cat:'2-1 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'++---',v:'-'}, x:{c:'-++++',v:'+'}, total:230, res:'win'},
+    {home:'Washington Wizards', away:'Orlando Magic', line:221.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++---',v:'-'}, x:{c:'+++++',v:'+'}, total:212, res:'loss'},
+    {home:'New York Knicks', away:'Indiana Pacers', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:219, res:'win'},
+    {home:'Miami Heat', away:'Oklahoma City Thunder', line:231.5, cat:'3-0 ТМ', q:true, h:{c:'+--+-',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'--++-',v:'-'}, total:236, res:'loss'}
+  ]},
+  {d:'2026-11-23', v:[
+    {home:'Houston Rockets', away:'Los Angeles Clippers', line:225.5, cat:'2-1 ТМ', q:true, h:{c:'--++-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:220, res:'win'},
+    {home:'Charlotte Hornets', away:'Memphis Grizzlies', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'+++++',v:'+'}, total:228, res:'win'},
+    {home:'Indiana Pacers', away:'Oklahoma City Thunder', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:245, res:'win'},
+    {home:'Toronto Raptors', away:'Milwaukee Bucks', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'--+++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:227, res:'win'},
+    {home:'Sacramento Kings', away:'San Antonio Spurs', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+-+++',v:'+'}, x:{c:'+++++',v:'+'}, total:230, res:'win'},
+    {home:'Chicago Bulls', away:'Cleveland Cavaliers', line:240.5, cat:'3-0 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:230, res:'win'}
+  ]},
+  {d:'2026-11-24', v:[
+    {home:'Washington Wizards', away:'Boston Celtics', line:217.5, cat:'2-1 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'-+---',v:'-'}, x:{c:'++++-',v:'+'}, total:247, res:'win'},
+    {home:'Denver Nuggets', away:'Dallas Mavericks', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'+++++',v:'+'}, total:221, res:'loss'},
+    {home:'Orlando Magic', away:'Detroit Pistons', line:213.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:190, res:'loss'}
+  ]},
+  {d:'2026-11-25', v:[
+    {home:'Portland Trail Blazers', away:'San Antonio Spurs', line:225.5, cat:'2-1 ТБ', q:true, h:{c:'+-++-',v:'+'}, a:{c:'+--+-',v:'-'}, x:{c:'+++++',v:'+'}, total:227, res:'win'},
+    {home:'Houston Rockets', away:'Phoenix Suns', line:223.5, cat:'2-1 ТМ', q:true, h:{c:'--+--',v:'-'}, a:{c:'++-+-',v:'+'}, x:{c:'-+--+',v:'-'}, total:220, res:'win'},
+    {home:'Charlotte Hornets', away:'Chicago Bulls', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++++-',v:'+'}, total:212, res:'loss'}
+  ]},
+  {d:'2026-11-27', v:[
+    {home:'Boston Celtics', away:'Atlanta Hawks', line:222.5, cat:'2-1 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'++---',v:'-'}, total:173, res:'win'},
+    {home:'Detroit Pistons', away:'Milwaukee Bucks', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+-++-',v:'+'}, x:{c:'++++-',v:'+'}, total:211, res:'loss'},
+    {home:'Indiana Pacers', away:'Philadelphia 76ers', line:230.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'-+++-',v:'+'}, x:{c:'--+++',v:'+'}, total:198, res:'loss'},
+    {home:'Portland Trail Blazers', away:'Golden State Warriors', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:210, res:'loss'},
+    {home:'San Antonio Spurs', away:'Los Angeles Lakers', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'--+++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'++-++',v:'+'}, total:195, res:'loss'},
+    {home:'Utah Jazz', away:'Denver Nuggets', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-+++-',v:'+'}, total:227, res:'loss'}
+  ]},
+  {d:'2026-11-28', v:[
+    {home:'Washington Wizards', away:'Orlando Magic', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++--+',v:'+'}, total:207, res:'loss'},
+    {home:'Chicago Bulls', away:'Indiana Pacers', line:234.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-+---',v:'-'}, x:{c:'-----',v:'-'}, total:215, res:'win'}
+  ]},
+  {d:'2026-11-29', v:[
+    {home:'Memphis Grizzlies', away:'Los Angeles Lakers', line:228.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'---++',v:'-'}, x:{c:'-++++',v:'+'}, total:198, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Miami Heat', line:239.5, cat:'2-1 ТМ', q:true, h:{c:'--++-',v:'-'}, a:{c:'-+-++',v:'+'}, x:{c:'--++-',v:'-'}, total:243, res:'loss'},
+    {home:'Portland Trail Blazers', away:'New Orleans Pelicans', line:229.5, cat:'2-1 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:221, res:'win'},
+    {home:'Detroit Pistons', away:'Orlando Magic', line:208.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'+++--',v:'+'}, total:209, res:'win'},
+    {home:'New York Knicks', away:'Atlanta Hawks', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-++-+',v:'+'}, total:240, res:'win'},
+    {home:'Toronto Raptors', away:'Denver Nuggets', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'+-+-+',v:'+'}, x:{c:'+++++',v:'+'}, total:223, res:'loss'},
+    {home:'Golden State Warriors', away:'Los Angeles Clippers', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:208, res:'loss'},
+    {home:'Sacramento Kings', away:'Minnesota Timberwolves', line:220.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:214, res:'loss'}
+  ]},
+  {d:'2026-11-30', v:[
+    {home:'Charlotte Hornets', away:'Washington Wizards', line:214.5, cat:'2-1 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'++-++',v:'+'}, total:218, res:'win'},
+    {home:'Sacramento Kings', away:'New Orleans Pelicans', line:228.5, cat:'2-1 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+---+',v:'-'}, x:{c:'+++++',v:'+'}, total:218, res:'loss'},
+    {home:'Detroit Pistons', away:'Denver Nuggets', line:217.5, cat:'2-1 ТМ', q:true, h:{c:'+----',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'+--+-',v:'-'}, total:211, res:'win'},
+    {home:'Brooklyn Nets', away:'Oklahoma City Thunder', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:210, res:'loss'},
+    {home:'Houston Rockets', away:'Los Angeles Lakers', line:222.5, cat:'3-0 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'+----',v:'-'}, total:215, res:'win'}
+  ]},
+  {d:'2026-12-01', v:[
+    {home:'Cleveland Cavaliers', away:'Indiana Pacers', line:237.5, cat:'2-1 ТБ', q:true, h:{c:'-+++-',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'--+++',v:'+'}, total:231, res:'loss'},
+    {home:'Miami Heat', away:'Atlanta Hawks', line:235.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'-++++',v:'+'}, total:205, res:'loss'},
+    {home:'Portland Trail Blazers', away:'Minnesota Timberwolves', line:219.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++-+',v:'+'}, total:217, res:'loss'},
+    {home:'Houston Rockets', away:'Toronto Raptors', line:217.5, cat:'2-1 ТМ', q:true, h:{c:'---+-',v:'-'}, a:{c:'+-+++',v:'+'}, x:{c:'+----',v:'-'}, total:233, res:'loss'},
+    {home:'Golden State Warriors', away:'Utah Jazz', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++--+',v:'+'}, x:{c:'++++-',v:'+'}, total:224, res:'win'}
+  ]},
+  {d:'2026-12-02', v:[
+    {home:'Milwaukee Bucks', away:'New York Knicks', line:219.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'++++-',v:'+'}, total:217, res:'loss'},
+    {home:'Boston Celtics', away:'Charlotte Hornets', line:206.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:204, res:'loss'},
+    {home:'Atlanta Hawks', away:'Indiana Pacers', line:229.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:246, res:'win'},
+    {home:'Dallas Mavericks', away:'Orlando Magic', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:200, res:'loss'},
+    {home:'San Antonio Spurs', away:'Toronto Raptors', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:229, res:'win'},
+    {home:'Los Angeles Clippers', away:'Minnesota Timberwolves', line:216.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:246, res:'win'}
+  ]},
+  {d:'2026-12-03', v:[
+    {home:'Miami Heat', away:'Washington Wizards', line:230.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:246, res:'win'},
+    {home:'Chicago Bulls', away:'Cleveland Cavaliers', line:237.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:220, res:'win'}
+  ]},
+  {d:'2026-12-04', v:[
+    {home:'Atlanta Hawks', away:'Philadelphia 76ers', line:227.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'+++++',v:'+'}, total:205, res:'loss'},
+    {home:'Dallas Mavericks', away:'San Antonio Spurs', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'-++++',v:'+'}, total:251, res:'win'}
+  ]},
+  {d:'2026-12-05', v:[
+    {home:'Detroit Pistons', away:'Boston Celtics', line:206.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:220, res:'win'},
+    {home:'Portland Trail Blazers', away:'Memphis Grizzlies', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:190, res:'loss'}
+  ]},
+  {d:'2026-12-06', v:[
+    {home:'Minnesota Timberwolves', away:'Los Angeles Clippers', line:221.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+---+',v:'-'}, x:{c:'+++--',v:'+'}, total:209, res:'loss'},
+    {home:'Houston Rockets', away:'Phoenix Suns', line:220.5, cat:'2-1 ТМ', q:true, h:{c:'--++-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'----+',v:'-'}, total:231, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Orlando Magic', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'-++-+',v:'+'}, total:223, res:'win'},
+    {home:'New York Knicks', away:'Washington Wizards', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:227, res:'win'}
+  ]},
+  {d:'2026-12-07', v:[
+    {home:'Toronto Raptors', away:'Charlotte Hornets', line:210.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'++-++',v:'+'}, total:228, res:'win'}
+  ]},
+  {d:'2026-12-08', v:[
+    {home:'Memphis Grizzlies', away:'San Antonio Spurs', line:220.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++--',v:'+'}, total:200, res:'loss'}
+  ]},
+  {d:'2026-12-10', v:[
+    {home:'Washington Wizards', away:'Indiana Pacers', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'--+--',v:'-'}, x:{c:'+++++',v:'+'}, total:211, res:'loss'},
+    {home:'Miami Heat', away:'Cleveland Cavaliers', line:235.5, cat:'2-1 ТБ', q:true, h:{c:'+-+++',v:'+'}, a:{c:'-+-+-',v:'-'}, x:{c:'-++++',v:'+'}, total:228, res:'loss'},
+    {home:'Dallas Mavericks', away:'Portland Trail Blazers', line:226.5, cat:'2-1 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+-+--',v:'-'}, x:{c:'+-++-',v:'+'}, total:224, res:'loss'},
+    {home:'Los Angeles Clippers', away:'Houston Rockets', line:221.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:240, res:'win'},
+    {home:'Sacramento Kings', away:'Minnesota Timberwolves', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++-++',v:'+'}, total:215, res:'loss'}
+  ]},
+  {d:'2026-12-12', v:[
+    {home:'Portland Trail Blazers', away:'Atlanta Hawks', line:227.5, cat:'2-1 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'++++-',v:'+'}, x:{c:'-----',v:'-'}, total:235, res:'loss'},
+    {home:'Washington Wizards', away:'Charlotte Hornets', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++-++',v:'+'}, total:186, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Golden State Warriors', line:233.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'--+--',v:'-'}, x:{c:'--+--',v:'-'}, total:222, res:'win'}
+  ]},
+  {d:'2026-12-13', v:[
+    {home:'Brooklyn Nets', away:'Boston Celtics', line:212.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'+++--',v:'+'}, total:220, res:'win'},
+    {home:'Indiana Pacers', away:'Detroit Pistons', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'+++++',v:'+'}, total:230, res:'win'},
+    {home:'Chicago Bulls', away:'Houston Rockets', line:226.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:222, res:'loss'}
+  ]},
+  {d:'2026-12-14', v:[
+    {home:'Memphis Grizzlies', away:'Golden State Warriors', line:223.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++---',v:'-'}, x:{c:'++++-',v:'+'}, total:264, res:'win'},
+    {home:'Chicago Bulls', away:'Miami Heat', line:234.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:245, res:'loss'},
+    {home:'Los Angeles Lakers', away:'New Orleans Pelicans', line:228.5, cat:'2-1 ТМ', q:true, h:{c:'+--+-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'-----',v:'-'}, total:214, res:'win'},
+    {home:'Phoenix Suns', away:'Atlanta Hawks', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:230, res:'win'},
+    {home:'Utah Jazz', away:'Minnesota Timberwolves', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+-++-',v:'+'}, total:234, res:'win'},
+    {home:'Dallas Mavericks', away:'Milwaukee Bucks', line:231.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--++-',v:'-'}, x:{c:'-----',v:'-'}, total:223, res:'win'}
+  ]},
+  {d:'2026-12-16', v:[
+    {home:'Detroit Pistons', away:'Phoenix Suns', line:216.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+--+-',v:'-'}, x:{c:'++-++',v:'+'}, total:228, res:'win'},
+    {home:'Oklahoma City Thunder', away:'Sacramento Kings', line:227.5, cat:'2-1 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'+++-+',v:'+'}, x:{c:'-----',v:'-'}, total:215, res:'win'},
+    {home:'Minnesota Timberwolves', away:'Los Angeles Lakers', line:225.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+-+++',v:'+'}, x:{c:'--++-',v:'-'}, total:239, res:'loss'},
+    {home:'Boston Celtics', away:'Washington Wizards', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:233, res:'win'},
+    {home:'Charlotte Hornets', away:'Los Angeles Clippers', line:213.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:195, res:'loss'},
+    {home:'Indiana Pacers', away:'Golden State Warriors', line:232.5, cat:'3-0 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:235, res:'loss'}
+  ]},
+  {d:'2026-12-17', v:[
+    {home:'Denver Nuggets', away:'Atlanta Hawks', line:233.5, cat:'3-0 ТМ', q:true, h:{c:'-+---',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:237, res:'loss'}
+  ]},
+  {d:'2026-12-18', v:[
+    {home:'Detroit Pistons', away:'Cleveland Cavaliers', line:222.5, cat:'2-1 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'+++++',v:'+'}, x:{c:'---++',v:'-'}, total:227, res:'loss'},
+    {home:'Brooklyn Nets', away:'Orlando Magic', line:215.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:198, res:'loss'},
+    {home:'Miami Heat', away:'Los Angeles Clippers', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'+----',v:'-'}, a:{c:'----+',v:'-'}, x:{c:'--+--',v:'-'}, total:223, res:'win'}
+  ]},
+  {d:'2026-12-19', v:[
+    {home:'Atlanta Hawks', away:'Orlando Magic', line:217.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++---',v:'-'}, x:{c:'+++++',v:'+'}, total:190, res:'loss'}
+  ]},
+  {d:'2026-12-20', v:[
+    {home:'Brooklyn Nets', away:'Washington Wizards', line:223.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+--+-',v:'-'}, x:{c:'-++++',v:'+'}, total:207, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Utah Jazz', line:238.5, cat:'2-1 ТМ', q:true, h:{c:'---++',v:'-'}, a:{c:'-++++',v:'+'}, x:{c:'-----',v:'-'}, total:234, res:'win'},
+    {home:'Toronto Raptors', away:'Houston Rockets', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+++--',v:'+'}, x:{c:'+++++',v:'+'}, total:214, res:'loss'},
+    {home:'Memphis Grizzlies', away:'Phoenix Suns', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+-+++',v:'+'}, total:201, res:'loss'},
+    {home:'New Orleans Pelicans', away:'San Antonio Spurs', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++--',v:'+'}, x:{c:'-++++',v:'+'}, total:205, res:'loss'},
+    {home:'Boston Celtics', away:'Detroit Pistons', line:212.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:233, res:'win'},
+    {home:'Milwaukee Bucks', away:'Golden State Warriors', line:232.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'--+-+',v:'-'}, x:{c:'---++',v:'-'}, total:217, res:'win'}
+  ]},
+  {d:'2026-12-21', v:[
+    {home:'Los Angeles Clippers', away:'Denver Nuggets', line:229.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+++--',v:'+'}, x:{c:'-----',v:'-'}, total:214, res:'win'},
+    {home:'Charlotte Hornets', away:'Philadelphia 76ers', line:212.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:203, res:'loss'},
+    {home:'Orlando Magic', away:'Sacramento Kings', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:239, res:'win'},
+    {home:'New Orleans Pelicans', away:'Memphis Grizzlies', line:227.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'--+++',v:'+'}, total:192, res:'loss'}
+  ]},
+  {d:'2026-12-22', v:[
+    {home:'Oklahoma City Thunder', away:'Detroit Pistons', line:218.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+-+--',v:'-'}, x:{c:'+++++',v:'+'}, total:244, res:'win'},
+    {home:'Golden State Warriors', away:'Dallas Mavericks', line:227.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+-+--',v:'-'}, x:{c:'+-++-',v:'+'}, total:246, res:'win'},
+    {home:'Washington Wizards', away:'Toronto Raptors', line:220.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'+----',v:'-'}, total:211, res:'win'}
+  ]},
+  {d:'2026-12-23', v:[
+    {home:'Atlanta Hawks', away:'Detroit Pistons', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++-++',v:'+'}, total:231, res:'win'},
+    {home:'Orlando Magic', away:'Charlotte Hornets', line:207.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:243, res:'win'},
+    {home:'Washington Wizards', away:'Cleveland Cavaliers', line:227.5, cat:'3-0 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+--++',v:'+'}, x:{c:'-++++',v:'+'}, total:237, res:'win'},
+    {home:'Milwaukee Bucks', away:'Minnesota Timberwolves', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+-++-',v:'+'}, x:{c:'+--++',v:'+'}, total:200, res:'loss'},
+    {home:'Phoenix Suns', away:'Indiana Pacers', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'-++-+',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'-++++',v:'+'}, total:193, res:'loss'}
+  ]},
+  {d:'2026-12-25', v:[
+    {home:'Boston Celtics', away:'Miami Heat', line:227.5, cat:'2-1 ТМ', q:true, h:{c:'--+-+',v:'-'}, a:{c:'+++-+',v:'+'}, x:{c:'----+',v:'-'}, total:216, res:'win'},
+    {home:'Los Angeles Lakers', away:'Philadelphia 76ers', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:230, res:'win'},
+    {home:'Minnesota Timberwolves', away:'Oklahoma City Thunder', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'-++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'--+++',v:'+'}, total:221, res:'loss'}
+  ]},
+  {d:'2026-12-26', v:[
+    {home:'Utah Jazz', away:'Indiana Pacers', line:232.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'--+--',v:'-'}, x:{c:'-++++',v:'+'}, total:232, res:'loss'},
+    {home:'Washington Wizards', away:'Portland Trail Blazers', line:223.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++--+',v:'+'}, x:{c:'+++++',v:'+'}, total:236, res:'win'},
+    {home:'Atlanta Hawks', away:'Charlotte Hornets', line:215.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++--+',v:'+'}, total:218, res:'win'},
+    {home:'Orlando Magic', away:'Toronto Raptors', line:215.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++-++',v:'+'}, x:{c:'-++++',v:'+'}, total:178, res:'loss'},
+    {home:'Dallas Mavericks', away:'Phoenix Suns', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:226, res:'win'}
+  ]},
+  {d:'2026-12-27', v:[
+    {home:'Cleveland Cavaliers', away:'Washington Wizards', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'-+++-',v:'+'}, total:null, res:'pending'},
+    {home:'San Antonio Spurs', away:'Atlanta Hawks', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Golden State Warriors', away:'Minnesota Timberwolves', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Los Angeles Clippers', away:'Philadelphia 76ers', line:220.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+--++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Los Angeles Lakers', away:'Memphis Grizzlies', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'}
+  ]}
+];
+
+const ORDER = ['2-1 ТБ','2-1 ТМ','3-0 ТБ','3-0 ТМ'];
+const POS = ['1-я','2-я','последняя'];
+const $ = id => document.getElementById(id);
+const esc = s => String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const pctCls = p => p==null?'n':(p===50?'y':(p>50?'g':'r'));
+const pctTxt = p => p==null?'—':p.toFixed(1)+'%';
+const AB={'Atlanta Hawks':'ATL','Boston Celtics':'BOS','Brooklyn Nets':'BKN','Charlotte Hornets':'CHA','Chicago Bulls':'CHI','Cleveland Cavaliers':'CLE','Dallas Mavericks':'DAL','Denver Nuggets':'DEN','Detroit Pistons':'DET','Golden State Warriors':'GSW','Houston Rockets':'HOU','Indiana Pacers':'IND','Los Angeles Clippers':'LAC','LA Clippers':'LAC','Los Angeles Lakers':'LAL','Memphis Grizzlies':'MEM','Miami Heat':'MIA','Milwaukee Bucks':'MIL','Minnesota Timberwolves':'MIN','New Orleans Pelicans':'NOP','New York Knicks':'NYK','Oklahoma City Thunder':'OKC','Orlando Magic':'ORL','Philadelphia 76ers':'PHI','Phoenix Suns':'PHX','Portland Trail Blazers':'POR','Sacramento Kings':'SAC','San Antonio Spurs':'SAS','Toronto Raptors':'TOR','Utah Jazz':'UTA','Washington Wizards':'WSH'};
+const ab = n => esc(AB[n]||n);
+const MON=['ЯНВ','ФЕВ','МАР','АПР','МАЙ','ИЮН','ИЮЛ','АВГ','СЕН','ОКТ','НОЯ','ДЕК'];
+const dlab = s => { const m=String(s).split('-'); return m.length===3?(+m[2])+' '+MON[+m[1]-1]:esc(s); };
+const sign = c => c==='+'?'+':'−';
+const mark = r => '<td class="m '+(r==='win'?'g':'r')+'">'+(r==='win'?'+':'−')+'</td>';
+
+function sortedDay(d){
+  return d.v.filter(x=>x.q).sort((a,b)=>ORDER.indexOf(a.cat)-ORDER.indexOf(b.cat));
+}
+function settled(list){return list.filter(x=>x.res==='win'||x.res==='loss');}
+function hit(list){
+  const s=settled(list),w=s.filter(x=>x.res==='win').length;
+  return {n:s.length,w:w,l:s.length-w,p:s.length?Math.round(w/s.length*1000)/10:null};
+}
+/* позиция: 1-я = верхняя карточка, последняя = нижняя, 2-я = вторая; единственный вердикт идёт и в 1-ю, и в последнюю */
+function posOf(day){
+  const L=sortedDay(day),o={'1-я':null,'2-я':null,'последняя':null};
+  if(!L.length) return o;
+  o['1-я']=L[0];
+  if(L.length>1) o['2-я']=L[1];
+  o['последняя']=L[L.length-1];
+  return o;
+}
+
+function render(){
+  const days=[...DAYS].sort((a,b)=>a.d<b.d?-1:1);
+  const last=days.length?days[days.length-1].d:null;
+  $('asof').textContent=last?('Последний игровой день: '+last):'Регулярка стартует 20 октября';
+  const allQ=days.flatMap(d=>d.v.filter(x=>x.q));
+
+  const tot=hit(allQ),nDays=days.filter(d=>settled(d.v.filter(x=>x.q)).length).length;
+  $('kpis').innerHTML='<div class="kpi"><i>Всего</i><b class="'+pctCls(tot.p)+'">'+pctTxt(tot.p)+'<small>'+tot.w+'–'+tot.l+'</small></b></div>'
+    +'<div class="kpi"><i>Дней</i><b>'+nDays+'<small>'+tot.n+' вердиктов</small></b></div>'
+    +ORDER.map(c=>{
+    const h=hit(allQ.filter(x=>x.cat===c));
+    return '<div class="kpi"><i>'+c+'</i><b class="'+pctCls(h.p)+'">'+pctTxt(h.p)+'<small>'+h.w+'–'+h.l+'</small></b></div>';
+  }).join('');
+
+  let ph='<tr><th>Позиция</th><th>Игр</th><th>W–L</th><th>%</th></tr>';
+  POS.forEach(p=>{
+    const list=days.map(d=>posOf(d)[p]).filter(Boolean),h=hit(list);
+    ph+='<tr><td>'+(p==='последняя'?'посл.':p)+'</td><td>'+h.n+'</td><td>'+h.w+'–'+h.l+'</td><td class="'+pctCls(h.p)+'">'+pctTxt(h.p)+'</td></tr>';
+  });
+  $('posT').innerHTML=ph;
+
+  let dh='<tr><th>Дата</th><th>Вердиктов</th><th>W–L</th><th>%</th></tr>';
+  if(!days.length) dh+='<tr><td colspan="4" class="n" style="text-align:center;font-family:var(--f-body)">Пока пусто</td></tr>';
+  [...days].reverse().forEach(d=>{
+    const q=d.v.filter(x=>x.q),h=hit(q);
+    dh+='<tr><td>'+esc(d.d)+'</td><td>'+q.length+'</td><td>'+h.w+'–'+h.l+'</td><td class="'+pctCls(h.p)+'">'+pctTxt(h.p)+'</td></tr>';
+  });
+  $('dayT').innerHTML=dh;
+
+  /* серии позиций: дни слева направо, внутри дня одна метка на позицию */
+  const seqTable=(rows,labels,cols)=>{
+    if(!cols){return '<div class="empty" style="border:0">Серии появятся после первых сыгранных вердиктов.</div>';}
+    const W=Math.max(1,...rows.map(r=>r.length));
+    return '<table>'+rows.map((r,i)=>'<tr><td class="lab">'+(labels[i]==='последняя'?'посл.':labels[i])+'</td>'+r.map(m=>mark(m)).join('')+'<td class="m"></td>'.repeat(W-r.length)+'<td class="fill"></td></tr>').join('')+'</table>';
+  };
+  const posRows=POS.map(p=>days.map(d=>posOf(d)[p]).filter(x=>x&&(x.res==='win'||x.res==='loss')).map(x=>x.res));
+  $('seqPos').innerHTML=seqTable(posRows,POS,posRows.some(r=>r.length));
+  /* серии категорий: внутри дня снизу вверх */
+  const catRows=ORDER.map(c=>days.flatMap(d=>sortedDay(d).filter(x=>x.cat===c&&(x.res==='win'||x.res==='loss')).reverse().map(x=>x.res)));
+  $('seqCat').innerHTML=seqTable(catRows,ORDER,catRows.some(r=>r.length));
+  ['seqPos','seqCat'].forEach(id=>{const e=$(id);e.scrollLeft=e.scrollWidth;});
+
+  const vb=$('verdicts');
+  const vdays=days.filter(d=>d.v.some(x=>x.q));
+  if(!vdays.length){
+    vb.innerHTML='<div class="empty" style="border:0">Здесь появятся вердикты, прошедшие отбор.</div>';
+  }else{
+    vb.innerHTML=[...vdays].reverse().map(d=>{
+      const list=d.v.filter(x=>x.q).sort((a,b)=>ORDER.indexOf(a.cat)-ORDER.indexOf(b.cat));
+      return '<div class="vday"><div class="dl2">'+dlab(d.d)+'</div>'+list.map(x=>{
+        const side=x.cat.indexOf('ТБ')>-1?'ТБ':'ТМ';
+        const rc=x.res==='win'?'g':x.res==='loss'?'r':'n';
+        const rt=x.res==='win'?'W':x.res==='loss'?'L':'';
+        return '<div class="vc"><span class="bd">'+esc(x.cat.slice(0,3))+'</span><span class="mt">'+ab(x.home)+' - '+ab(x.away)+'</span><span class="ln">'+side+' '+x.line+'</span><span class="tt">'+(x.total!=null?x.total:'')+'</span><b class="rs '+rc+'">'+rt+'</b></div>';
+      }).join('')+'</div>';
+    }).join('');
+  }
+  sizeWindows();
+}
+
+/* Окна прокрутки: высота считается по реальным строкам после отрисовки. */
+function sizeWindows(){
+  const dayBox=$('dayBox'),t=$('dayT');
+  dayBox.style.maxHeight='';
+  if(t.rows.length>6){let h=0;for(let i=0;i<6;i++)h+=t.rows[i].getBoundingClientRect().height;dayBox.style.maxHeight=Math.ceil(h)+'px';}
+  const vBox=$('vBox'),days=vBox.querySelectorAll('.vday');
+  vBox.style.maxHeight='';
+  if(days.length>3){let h=0;for(let i=0;i<3;i++)h+=days[i].getBoundingClientRect().height;vBox.style.maxHeight=Math.ceil(h)+'px';}
+}
+window.addEventListener('resize',sizeWindows);
+render();
+const MARKS=[
+ {d:"20 окт",g:"NYK - PHI",line:231.5,tot:206,h:"-----",a:"-++-+",x:"-----"},
+ {d:"20 окт",g:"SAS - OKC",line:231.5,tot:220,h:"-----",a:"-----",x:"----+"},
+ {d:"21 окт",g:"ORL - ATL",line:235.5,tot:257,h:"-----",a:"++--+",x:"-----"},
+ {d:"21 окт",g:"TOR - CHI",line:236.5,tot:227,h:"-+-+-",a:"+++-+",x:"-----"},
+ {d:"21 окт",g:"MIA - MIN",line:243.5,tot:237,h:"---+-",a:"--+-+",x:"-----"},
+ {d:"21 окт",g:"MEM - UTA",line:240.5,tot:226,h:"----+",a:"-----",x:"---++"},
+ {d:"21 окт",g:"NOP - IND",line:239.5,tot:243,h:"--+--",a:"-----",x:"-----"},
+ {d:"21 окт",g:"LAL - GSW",line:234.5,tot:232,h:"-----",a:"-----",x:"-----"},
+ {d:"22 окт",g:"PHI - CLE",line:235.5,tot:220,h:"--+-+",a:"----+",x:"---+-"},
+ {d:"23 окт",g:"BOS - NYK",line:223.5,tot:210,h:"-----",a:"-----",x:"---++"},
+ {d:"23 окт",g:"WSH - TOR",line:236.5,tot:214,h:"--+--",a:"-----",x:"--++-"},
+ {d:"23 окт",g:"UTA - NOP",line:241.5,tot:239,h:"+-+--",a:"--+-+",x:"-----"},
+ {d:"23 окт",g:"GSW - MEM",line:235.5,tot:219,h:"-----",a:"--+-+",x:"----+"},
+ {d:"23 окт",g:"SAC - POR",line:232.5,tot:248,h:"+++++",a:"-----",x:"-++++"},
+ {d:"24 окт",g:"CLE - BKN",line:232.5,tot:246,h:"-----",a:"--++-",x:"-----"},
+ {d:"24 окт",g:"PHI - MIL",line:233.5,tot:243,h:"----+",a:"--+-+",x:"-----"},
+ {d:"24 окт",g:"CHI - WSH",line:243.5,tot:244,h:"-----",a:"-----",x:"-----"},
+ {d:"24 окт",g:"DAL - SAS",line:230.5,tot:228,h:"+++++",a:"-----",x:"-+++-"},
+ {d:"24 окт",g:"ATL - HOU",line:230.5,tot:235,h:"+---+",a:"---+-",x:"-+--+"},
+ {d:"25 окт",g:"BKN - IND",line:231.5,tot:245,h:"-----",a:"--+++",x:"-----"},
+ {d:"25 окт",g:"PHI - DET",line:227.5,tot:199,h:"----+",a:"--++-",x:"----+"},
+ {d:"25 окт",g:"SAC - MEM",line:236.5,tot:235,h:"-++++",a:"-----",x:"-++++"},
+ {d:"26 окт",g:"CLE - MIN",line:232.5,tot:252,h:"-+++-",a:"----+",x:"+-++-"},
+ {d:"26 окт",g:"MIA - DAL",line:236.5,tot:222,h:"-+++-",a:"-----",x:"-++++"},
+ {d:"26 окт",g:"DEN - GSW",line:233.5,tot:248,h:"+++++",a:"-----",x:"-++++"},
+ {d:"26 окт",g:"UTA - MEM",line:238.5,tot:215,h:"++++-",a:"----+",x:"-++++"},
+ {d:"26 окт",g:"BOS - CHI",line:233.5,tot:233,h:"-----",a:"+++--",x:"----+"},
+ {d:"26 окт",g:"CHA - WSH",line:229.5,tot:213,h:"-+++-",a:"+++--",x:"+++++"},
+ {d:"26 окт",g:"HOU - ATL",line:229.5,tot:230,h:"--+++",a:"+++-+",x:"++-++"},
+ {d:"27 окт",g:"BOS - BKN",line:221.5,tot:249,h:"--+++",a:"--+--",x:"+++++"},
+ {d:"27 окт",g:"LAL - POR",line:236.5,tot:265,h:"--+-+",a:"--+-+",x:"----+"},
+ {d:"28 окт",g:"TOR - ORL",line:223.5,tot:228,h:"+++++",a:"-----",x:"-++++"},
+ {d:"28 окт",g:"UTA - SAS",line:233.5,tot:228,h:"++-++",a:"-----",x:"-++++"},
+ {d:"28 окт",g:"MIL - HOU",line:227.5,tot:232,h:"+--++",a:"-++++",x:"+++++"},
+ {d:"28 окт",g:"ATL - MIA",line:241.5,tot:246,h:"-----",a:"----+",x:"-----"},
+ {d:"28 окт",g:"IND - PHI",line:236.5,tot:223,h:"----+",a:"-----",x:"-----"},
+ {d:"28 окт",g:"DAL - OKC",line:229.5,tot:216,h:"++---",a:"-++--",x:"-----"},
+ {d:"29 окт",g:"ATL - CLE",line:238.5,tot:225,h:"--+--",a:"----+",x:"---++"},
+ {d:"29 окт",g:"NOP - SAC",line:237.5,tot:252,h:"-----",a:"---+-",x:"-----"},
+ {d:"30 окт",g:"PHX - DEN",line:229.5,tot:247,h:"-+++-",a:"+---+",x:"--+++"},
+ {d:"30 окт",g:"TOR - ORL",line:225.5,tot:235,h:"+-+--",a:"-++++",x:"--++-"},
+ {d:"30 окт",g:"BKN - DET",line:222.5,tot:204,h:"+++++",a:"+++++",x:"-++++"},
+ {d:"30 окт",g:"MIA - IND",line:237.5,tot:270,h:"-++++",a:"--+++",x:"-++++"},
+ {d:"30 окт",g:"GSW - LAL",line:234.5,tot:207,h:"--+-+",a:"-----",x:"-----"},
+ {d:"31 окт",g:"UTA - POR",line:231.5,tot:202,h:"++-++",a:"--+--",x:"-++++"},
+ {d:"31 окт",g:"CHA - PHI",line:215.5,tot:213,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"31 окт",g:"MEM - SAC",line:232.5,tot:241,h:"++-++",a:"-++++",x:"-++++"},
+ {d:"31 окт",g:"NOP - ATL",line:240.5,tot:220,h:"--+-+",a:"-----",x:"-----"},
+ {d:"1 ноя",g:"ORL - BOS",line:222.5,tot:205,h:"++---",a:"--+-+",x:"-----"},
+ {d:"2 ноя",g:"CHA - DET",line:210.5,tot:215,h:"+++++",a:"+---+",x:"+-++-"},
+ {d:"2 ноя",g:"MIN - MIL",line:233.5,tot:212,h:"-----",a:"-++++",x:"-----"},
+ {d:"2 ноя",g:"LAC - TOR",line:219.5,tot:243,h:"+----",a:"+++--",x:"-----"},
+ {d:"2 ноя",g:"DEN - POR",line:229.5,tot:228,h:"+-+-+",a:"-++++",x:"-+++-"},
+ {d:"2 ноя",g:"NY - BKN",line:221.5,tot:193,h:"-+--+",a:"-----",x:"-----"},
+ {d:"2 ноя",g:"PHI - CHI",line:239.5,tot:233,h:"-----",a:"-----",x:"--++-"},
+ {d:"2 ноя",g:"DAL - SAC",line:234.5,tot:215,h:"-----",a:"-----",x:"---+-"},
+ {d:"4 ноя",g:"WSH - ATL",line:232.5,tot:225,h:"+-+-+",a:"+---+",x:"+++++"},
+ {d:"4 ноя",g:"SAC - LAL",line:234.5,tot:219,h:"+++++",a:"-----",x:"-+++-"},
+ {d:"4 ноя",g:"HOU - MIN",line:220.5,tot:224,h:"-----",a:"+++++",x:"+-+--"},
+ {d:"4 ноя",g:"SA - DAL",line:227.5,tot:223,h:"-----",a:"+++-+",x:"+--+-"},
+ {d:"4 ноя",g:"DET - PHI",line:217.5,tot:218,h:"+++++",a:"+++++",x:"+++-+"},
+ {d:"4 ноя",g:"OKC - CLE",line:228.5,tot:240,h:"-++++",a:"+++-+",x:"+++++"},
+ {d:"4 ноя",g:"DEN - TOR",line:230.5,tot:237,h:"++++-",a:"-++++",x:"+++++"},
+ {d:"4 ноя",g:"PHX - POR",line:227.5,tot:251,h:"--+--",a:"+----",x:"-----"},
+ {d:"5 ноя",g:"GSW - MIA",line:235.5,tot:220,h:"--+-+",a:"-++++",x:"--++-"},
+ {d:"6 ноя",g:"CHA - BOS",line:210.5,tot:199,h:"+++++",a:"+----",x:"+++++"},
+ {d:"6 ноя",g:"NO - MIN",line:230.5,tot:224,h:"+-+-+",a:"-++--",x:"+++-+"},
+ {d:"6 ноя",g:"ATL - WSH",line:229.5,tot:271,h:"+++-+",a:"++--+",x:"++-++"},
+ {d:"6 ноя",g:"MEM - OKC",line:225.5,tot:225,h:"+++++",a:"+++++",x:"+--++"},
+ {d:"6 ноя",g:"MIL - TOR",line:231.5,tot:228,h:"+-+--",a:"--+--",x:"-----"},
+ {d:"7 ноя",g:"PHX - HOU",line:221.5,tot:201,h:"++-++",a:"+++-+",x:"+++++"},
+ {d:"7 ноя",g:"CLE - NY",line:224.5,tot:206,h:"++---",a:"-++--",x:"-----"},
+ {d:"8 ноя",g:"CHI - PHI",line:238.5,tot:248,h:"---+-",a:"----+",x:"-----"},
+ {d:"8 ноя",g:"DET - LAL",line:222.5,tot:237,h:"-+-++",a:"+----",x:"+++++"},
+ {d:"9 ноя",g:"DET - WSH",line:218.5,tot:233,h:"+++--",a:"++-+-",x:"+++++"},
+ {d:"9 ноя",g:"ATL - LAL",line:236.5,tot:238,h:"-----",a:"-----",x:"-----"},
+ {d:"9 ноя",g:"TOR - MEM",line:230.5,tot:220,h:"--+-+",a:"--+-+",x:"-----"},
+ {d:"9 ноя",g:"PHX - SA",line:228.5,tot:218,h:"-----",a:"-----",x:"-----"},
+ {d:"10 ноя",g:"SAC - ORL",line:222.5,tot:207,h:"+++--",a:"-+-+-",x:"+++++"},
+ {d:"10 ноя",g:"PHX - LAC",line:226.5,tot:243,h:"---+-",a:"+--++",x:"-----"},
+ {d:"10 ноя",g:"UTAH - MIA",line:228.5,tot:224,h:"+---+",a:"+----",x:"--++-"},
+ {d:"11 ноя",g:"UTAH - ORL",line:217.5,tot:231,h:"+++++",a:"++-++",x:"-++++"},
+ {d:"11 ноя",g:"MEM - DEN",line:228.5,tot:241,h:"+++++",a:"+----",x:"-++++"},
+ {d:"11 ноя",g:"NO - BKN",line:228.5,tot:256,h:"++++-",a:"----+",x:"+++++"},
+ {d:"11 ноя",g:"IND - WSH",line:225.5,tot:215,h:"+---+",a:"++-++",x:"----+"},
+ {d:"12 ноя",g:"PHI - TOR",line:221.5,tot:235,h:"++-+-",a:"+++++",x:"+++++"},
+ {d:"12 ноя",g:"PHX - CHA",line:213.5,tot:197,h:"+++++",a:"+++++",x:"++--+"},
+ {d:"13 ноя",g:"IND - NY",line:219.5,tot:210,h:"+---+",a:"+-+--",x:"-----"},
+ {d:"13 ноя",g:"NO - MEM",line:235.5,tot:253,h:"-----",a:"----+",x:"-----"},
+ {d:"13 ноя",g:"HOU - UTAH",line:219.5,tot:243,h:"+-+-+",a:"+++++",x:"+++++"},
+ {d:"13 ноя",g:"SA - GS",line:219.5,tot:208,h:"+++++",a:"+++++",x:"-+-++"},
+ {d:"13 ноя",g:"SAC - POR",line:228.5,tot:227,h:"+-+-+",a:"+-+++",x:"-++++"},
+ {d:"13 ноя",g:"LAC - OKC",line:222.5,tot:225,h:"+-+-+",a:"+++++",x:"+-++-"},
+ {d:"14 ноя",g:"MEM - BKN",line:226.5,tot:239,h:"+++++",a:"-----",x:"--+++"},
+ {d:"14 ноя",g:"MIA - DET",line:228.5,tot:254,h:"+++++",a:"-----",x:"-++++"},
+ {d:"14 ноя",g:"NO - DEN",line:234.5,tot:224,h:"--+--",a:"+++++",x:"-----"},
+ {d:"14 ноя",g:"MIN - CHI",line:236.5,tot:223,h:"-----",a:"+++-+",x:"-+--+"},
+ {d:"15 ноя",g:"PHI - IND",line:224.5,tot:255,h:"--+++",a:"++++-",x:"++--+"},
+ {d:"15 ноя",g:"PHX - LAL",line:226.5,tot:254,h:"-----",a:"+-+--",x:"++---"},
+ {d:"15 ноя",g:"LAC - CHA",line:215.5,tot:218,h:"+++--",a:"+++-+",x:"+++++"},
+ {d:"15 ноя",g:"UTAH - SA",line:223.5,tot:212,h:"+++++",a:"++++-",x:"++++-"},
+ {d:"15 ноя",g:"TOR - NY",line:217.5,tot:220,h:"+++-+",a:"+-+++",x:"++-++"},
+ {d:"15 ноя",g:"WSH - HOU",line:222.5,tot:266,h:"+++++",a:"+----",x:"+++++"},
+ {d:"15 ноя",g:"SAC - OKC",line:222.5,tot:228,h:"++-+-",a:"+-++-",x:"++++-"},
+  {d:"16 ноя",g:"BOS - ORL",line:211.5,tot:220,h:"+++--",a:"+++++",x:"+++++"},
+  {d:"16 ноя",g:"BKN - PHI",line:225.5,tot:258,h:"-----",a:"--+--",x:"-----"},
+  {d:"16 ноя",g:"MIN - POR",line:228.5,tot:204,h:"-----",a:"-++-+",x:"-++--"},
+  {d:"16 ноя",g:"DEN - PHX",line:228.5,tot:222,h:"+++++",a:"+-+++",x:"-++++"},
+  {d:"17 ноя",g:"TOR - NY",line:216.5,tot:213,h:"+++++",a:"+-+--",x:"+++++"},
+  {d:"17 ноя",g:"MIN - POR",line:226.5,tot:211,h:"-----",a:"++---",x:"-----"},
+  {d:"17 ноя",g:"LAL - CHA",line:218.5,tot:232,h:"+++++",a:"+----",x:"+++++"},
+  {d:"18 ноя",g:"CLE - MEM",line:235.5,tot:245,h:"-++++",a:"-++++",x:"--+++"},
+  {d:"18 ноя",g:"BKN - CHI",line:238.5,tot:244,h:"--+--",a:"+-+--",x:"-----"},
+  {d:"18 ноя",g:"TOR - WSH",line:226.5,tot:202,h:"-----",a:"++++-",x:"-++--"},
+  {d:"18 ноя",g:"NO - DET",line:229.5,tot:231,h:"+--++",a:"----+",x:"--+++"},
+  {d:"18 ноя",g:"DAL - GS",line:222.5,tot:210,h:"+++++",a:"+--+-",x:"+++++"},
+  {d:"18 ноя",g:"LAL - UTAH",line:230.5,tot:206,h:"+++++",a:"+++++",x:"-++++"},
+  {d:"18 ноя",g:"SAC - PHX",line:228.5,tot:235,h:"+----",a:"+----",x:"-----"},
+  {d:"19 ноя",g:"SA - LAC",line:226.5,tot:236,h:"--+-+",a:"+-+--",x:"--+--"},
+  {d:"20 ноя",g:"ATL - CHA",line:219.5,tot:208,h:"+++++",a:"+++--",x:"+++++"},
+  {d:"20 ноя",g:"CLE - IND",line:234.5,tot:247,h:"-+-+-",a:"-++++",x:"-----"},
+  {d:"20 ноя",g:"OKC - NO",line:228.5,tot:246,h:"-+-+-",a:"+++++",x:"-----"},
+  {d:"20 ноя",g:"UTAH - PHX",line:227.5,tot:212,h:"++-+-",a:"++-++",x:"-++++"},
+  {d:"20 ноя",g:"DEN - HOU",line:225.5,tot:257,h:"++-++",a:"-----",x:"++-++"},
+  {d:"21 ноя",g:"PHI - MIL",line:229.5,tot:261,h:"-++++",a:"--+-+",x:"+++++"},
+  {d:"21 ноя",g:"NY - POR",line:217.5,tot:193,h:"+++++",a:"+++-+",x:"-++++"},
+  {d:"21 ноя",g:"SA - NO",line:227.5,tot:205,h:"-+---",a:"+++--",x:"---+-"},
+  {d:"21 ноя",g:"SAC - BOS",line:217.5,tot:193,h:"+++++",a:"-++++",x:"+++++"},
+  {d:"22 ноя",g:"ATL - DET",line:225.5,tot:204,h:"++-+-",a:"-+-+-",x:"+++++"},
+  {d:"22 ноя",g:"MIA - OKC",line:231.5,tot:236,h:"+--+-",a:"-----",x:"--++-"},
+  {d:"22 ноя",g:"UTAH - DAL",line:225.5,tot:230,h:"+++-+",a:"++---",x:"-++++"},
+  {d:"22 ноя",g:"WSH - ORL",line:221.5,tot:212,h:"+++++",a:"++---",x:"+++++"},
+  {d:"22 ноя",g:"NY - IND",line:216.5,tot:219,h:"++++-",a:"+++++",x:"+++++"},
+  {d:"23 ноя",g:"CHA - MEM",line:216.5,tot:228,h:"+++++",a:"++-++",x:"+++++"},
+  {d:"23 ноя",g:"IND - OKC",line:221.5,tot:245,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"23 ноя",g:"TOR - MIL",line:223.5,tot:227,h:"--+++",a:"+++++",x:"+++++"},
+  {d:"23 ноя",g:"CHI - CLE",line:240.5,tot:230,h:"---+-",a:"-----",x:"-----"},
+  {d:"23 ноя",g:"HOU - LAC",line:225.5,tot:220,h:"--++-",a:"+++++",x:"-----"},
+  {d:"23 ноя",g:"SAC - SA",line:224.5,tot:230,h:"++-+-",a:"+-+++",x:"+++++"},
+  {d:"24 ноя",g:"ORL - DET",line:213.5,tot:190,h:"+++--",a:"++-+-",x:"+++++"},
+  {d:"24 ноя",g:"WSH - BOS",line:217.5,tot:247,h:"++-+-",a:"-+---",x:"++++-"},
+  {d:"24 ноя",g:"DEN - DAL",line:232.5,tot:221,h:"+++++",a:"----+",x:"+++++"},
+  {d:"25 ноя",g:"CHA - CHI",line:222.5,tot:212,h:"+++++",a:"+++++",x:"++++-"},
+  {d:"25 ноя",g:"HOU - PHX",line:223.5,tot:220,h:"--+--",a:"++-+-",x:"-+--+"},
+  {d:"25 ноя",g:"POR - SA",line:225.5,tot:227,h:"+-++-",a:"+--+-",x:"+++++"},
+  {d:"27 ноя",g:"DET - MIL",line:219.5,tot:211,h:"+++-+",a:"+-++-",x:"++++-"},
+  {d:"27 ноя",g:"IND - PHI",line:230.5,tot:198,h:"++++-",a:"-+++-",x:"--+++"},
+  {d:"27 ноя",g:"BOS - ATL",line:222.5,tot:173,h:"---+-",a:"+++++",x:"++---"},
+  {d:"27 ноя",g:"POR - GS",line:221.5,tot:210,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"27 ноя",g:"SA - LAL",line:225.5,tot:195,h:"--+++",a:"+++-+",x:"++-++"},
+  {d:"27 ноя",g:"UTAH - DEN",line:229.5,tot:227,h:"+++++",a:"+++++",x:"-+++-"},
+  {d:"28 ноя",g:"WSH - ORL",line:219.5,tot:207,h:"+++++",a:"+++++",x:"++--+"},
+  {d:"28 ноя",g:"CHI - IND",line:234.5,tot:215,h:"--+-+",a:"-+---",x:"-----"},
+  {d:"29 ноя",g:"CLE - MIA",line:239.5,tot:243,h:"--++-",a:"-+-++",x:"--++-"},
+  {d:"29 ноя",g:"MEM - LAL",line:228.5,tot:198,h:"+++++",a:"---++",x:"-++++"},
+  {d:"29 ноя",g:"DET - ORL",line:208.5,tot:209,h:"+++++",a:"++-++",x:"+++--"},
+  {d:"29 ноя",g:"NY - ATL",line:217.5,tot:240,h:"++++-",a:"+++++",x:"-++-+"},
+  {d:"29 ноя",g:"POR - NO",line:229.5,tot:221,h:"----+",a:"+++++",x:"-----"},
+  {d:"29 ноя",g:"TOR - DEN",line:223.5,tot:223,h:"-++++",a:"+-+-+",x:"+++++"},
+  {d:"29 ноя",g:"GS - LAC",line:216.5,tot:208,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"29 ноя",g:"SAC - MIN",line:220.5,tot:214,h:"+++-+",a:"++-+-",x:"+++++"},
+  {d:"30 ноя",g:"CHA - WSH",line:214.5,tot:218,h:"+++--",a:"+----",x:"++-++"},
+  {d:"30 ноя",g:"DET - DEN",line:217.5,tot:211,h:"+----",a:"+++++",x:"+--+-"},
+  {d:"30 ноя",g:"BKN - OKC",line:225.5,tot:210,h:"++-+-",a:"+++++",x:"+++++"},
+  {d:"30 ноя",g:"HOU - LAL",line:222.5,tot:215,h:"---+-",a:"+----",x:"+----"},
+  {d:"30 ноя",g:"SAC - NO",line:228.5,tot:218,h:"+-+-+",a:"+---+",x:"+++++"},
+  {d:"1 дек",g:"CLE - IND",line:237.5,tot:231,h:"-+++-",a:"-----",x:"--+++"},
+  {d:"1 дек",g:"MIA - ATL",line:235.5,tot:205,h:"++++-",a:"-----",x:"-++++"},
+  {d:"1 дек",g:"HOU - TOR",line:217.5,tot:233,h:"---+-",a:"+-+++",x:"+----"},
+  {d:"1 дек",g:"GS - UTAH",line:216.5,tot:224,h:"+++++",a:"++--+",x:"++++-"},
+  {d:"1 дек",g:"POR - MIN",line:219.5,tot:217,h:"+++++",a:"+----",x:"+++-+"},
+  {d:"2 дек",g:"BOS - CHA",line:206.5,tot:204,h:"++-++",a:"+++++",x:"+++++"},
+  {d:"2 дек",g:"ATL - IND",line:229.5,tot:246,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"2 дек",g:"DAL - ORL",line:218.5,tot:200,h:"+++++",a:"++-++",x:"-++++"},
+  {d:"2 дек",g:"MIL - NY",line:219.5,tot:217,h:"+++++",a:"-----",x:"++++-"},
+  {d:"2 дек",g:"SA - TOR",line:216.5,tot:229,h:"+++-+",a:"+++++",x:"+++++"},
+  {d:"2 дек",g:"LAC - MIN",line:216.5,tot:246,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"3 дек",g:"MIA - WSH",line:230.5,tot:246,h:"++-++",a:"++-++",x:"-++++"},
+  {d:"3 дек",g:"CHI - CLE",line:237.5,tot:220,h:"--+-+",a:"-----",x:"-----"},
+  {d:"4 дек",g:"ATL - PHI",line:227.5,tot:205,h:"++-++",a:"-----",x:"+++++"},
+  {d:"4 дек",g:"DAL - SA",line:222.5,tot:251,h:"+++-+",a:"+++++",x:"-++++"},
+  {d:"5 дек",g:"DET - BOS",line:206.5,tot:220,h:"++-++",a:"+++++",x:"+++++"},
+  {d:"5 дек",g:"POR - MEM",line:224.5,tot:190,h:"+++++",a:"++-++",x:"-++++"},
+  {d:"6 дек",g:"HOU - PHX",line:220.5,tot:231,h:"--++-",a:"+++++",x:"----+"},
+  {d:"6 дек",g:"CLE - ORL",line:222.5,tot:223,h:"++-++",a:"-++++",x:"-++-+"},
+  {d:"6 дек",g:"NY - WSH",line:217.5,tot:227,h:"+++-+",a:"+++++",x:"+++++"},
+  {d:"6 дек",g:"MIN - LAC",line:221.5,tot:209,h:"+++++",a:"+---+",x:"+++--"},
+  {d:"7 дек",g:"TOR - CHA",line:210.5,tot:228,h:"+++++",a:"+++-+",x:"++-++"},
+  {d:"8 дек",g:"MEM - SA",line:220.5,tot:200,h:"+++++",a:"+++++",x:"+++--"},
+  {d:"10 дек",g:"WSH - IND",line:232.5,tot:211,h:"++--+",a:"--+--",x:"+++++"},
+  {d:"10 дек",g:"MIA - CLE",line:235.5,tot:228,h:"+-+++",a:"-+-+-",x:"-++++"},
+  {d:"10 дек",g:"DAL - POR",line:226.5,tot:224,h:"++-+-",a:"+-+--",x:"+-++-"},
+  {d:"10 дек",g:"SAC - MIN",line:217.5,tot:215,h:"+++++",a:"+++++",x:"++-++"},
+  {d:"10 дек",g:"LAC - HOU",line:221.5,tot:240,h:"+++++",a:"+----",x:"+++++"},
+,
+  {d:"12 дек",g:"WSH - CHA",line:217.5,tot:186,h:"++-++",a:"+++++",x:"++-++"},
+  {d:"12 дек",g:"CLE - GS",line:233.5,tot:222,h:"----+",a:"--+--",x:"--+--"},
+  {d:"12 дек",g:"POR - ATL",line:227.5,tot:235,h:"+---+",a:"++++-",x:"-----"},
+  {d:"13 дек",g:"BKN - BOS",line:212.5,tot:220,h:"+++++",a:"++-++",x:"+++--"},
+  {d:"13 дек",g:"IND - DET",line:218.5,tot:230,h:"+++++",a:"++-++",x:"+++++"},
+  {d:"13 дек",g:"CHI - HOU",line:226.5,tot:222,h:"+-+-+",a:"++-+-",x:"+++++"},
+  {d:"14 дек",g:"CHI - MIA",line:234.5,tot:245,h:"-----",a:"+++++",x:"-----"},
+  {d:"14 дек",g:"DAL - MIL",line:231.5,tot:223,h:"-----",a:"--++-",x:"-----"},
+  {d:"14 дек",g:"MEM - GS",line:223.5,tot:264,h:"+++++",a:"++---",x:"++++-"},
+  {d:"14 дек",g:"PHX - ATL",line:222.5,tot:230,h:"-++++",a:"+++++",x:"+++++"},
+  {d:"14 дек",g:"UTAH - MIN",line:224.5,tot:234,h:"+++++",a:"+++++",x:"+-++-"},
+  {d:"14 дек",g:"LAL - NO",line:228.5,tot:214,h:"+--+-",a:"+++++",x:"-----"},
+,
+  {d:"16 дек",g:"BOS - WSH",line:218.5,tot:233,h:"+++-+",a:"+++++",x:"+++++"},
+  {d:"16 дек",g:"CHA - LAC",line:213.5,tot:195,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"16 дек",g:"DET - PHX",line:216.5,tot:228,h:"++-++",a:"+--+-",x:"++-++"},
+  {d:"16 дек",g:"IND - GS",line:232.5,tot:235,h:"--+-+",a:"-----",x:"-----"},
+  {d:"16 дек",g:"OKC - SAC",line:227.5,tot:215,h:"--+-+",a:"+++-+",x:"-----"},
+  {d:"16 дек",g:"MIN - LAL",line:225.5,tot:239,h:"-----",a:"+-+++",x:"--++-"},
+  {d:"17 дек",g:"DEN - ATL",line:233.5,tot:237,h:"-+---",a:"-----",x:"-----"},
+  {d:"18 дек",g:"MIA - LAC",line:228.5,tot:223,h:"+----",a:"----+",x:"--+--"},
+  {d:"18 дек",g:"BKN - ORL",line:215.5,tot:198,h:"+++-+",a:"+++++",x:"+++++"},
+  {d:"18 дек",g:"DET - CLE",line:222.5,tot:227,h:"-+-+-",a:"+++++",x:"---++"},
+  {d:"19 дек",g:"ATL - ORL",line:217.5,tot:190,h:"+++++",a:"++---",x:"+++++"},
+  {d:"20 дек",g:"BKN - WSH",line:223.5,tot:207,h:"+++++",a:"+--+-",x:"-++++"},
+  {d:"20 дек",g:"TOR - HOU",line:223.5,tot:214,h:"++--+",a:"+++--",x:"+++++"},
+  {d:"20 дек",g:"MEM - PHX",line:221.5,tot:201,h:"+++++",a:"+++++",x:"+-+++"},
+  {d:"20 дек",g:"CLE - UTAH",line:238.5,tot:234,h:"---++",a:"-++++",x:"-----"},
+  {d:"20 дек",g:"NO - SA",line:225.5,tot:205,h:"+++++",a:"+++--",x:"-++++"},
+  {d:"20 дек",g:"BOS - DET",line:212.5,tot:233,h:"++++-",a:"+++++",x:"+++++"},
+  {d:"20 дек",g:"MIL - GS",line:232.5,tot:217,h:"-----",a:"--+-+",x:"---++"},
+  {d:"21 дек",g:"CHA - PHI",line:212.5,tot:203,h:"+++-+",a:"+++++",x:"+++++"},
+  {d:"21 дек",g:"ORL - SAC",line:218.5,tot:239,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"21 дек",g:"NO - MEM",line:227.5,tot:192,h:"+++++",a:"+++-+",x:"--+++"},
+  {d:"21 дек",g:"LAC - DEN",line:229.5,tot:214,h:"-----",a:"+++--",x:"-----"},
+  {d:"22 дек",g:"WSH - TOR",line:220.5,tot:211,h:"+---+",a:"+----",x:"+----"},
+  {d:"22 дек",g:"OKC - DET",line:218.5,tot:244,h:"++-++",a:"+-+--",x:"+++++"},
+  {d:"22 дек",g:"GS - DAL",line:227.5,tot:246,h:"+++++",a:"+-+--",x:"+-++-"},
+  {d:"23 дек",g:"ATL - DET",line:219.5,tot:231,h:"+++++",a:"+++++",x:"++-++"},
+  {d:"23 дек",g:"ORL - CHA",line:207.5,tot:243,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"23 дек",g:"WSH - CLE",line:227.5,tot:237,h:"++--+",a:"+--++",x:"-++++"},
+  {d:"23 дек",g:"MIL - MIN",line:228.5,tot:200,h:"++-+-",a:"+-++-",x:"+--++"},
+  {d:"23 дек",g:"PHX - IND",line:224.5,tot:193,h:"-++-+",a:"++++-",x:"-++++"},
+  {d:"25 дек",g:"BOS - MIA",line:227.5,tot:216,h:"--+-+",a:"+++-+",x:"----+"},
+  {d:"25 дек",g:"LAL - PHI",line:223.5,tot:230,h:"++-+-",a:"+++++",x:"+++++"},
+  {d:"25 дек",g:"MIN - OKC",line:225.5,tot:221,h:"-++++",a:"+++++",x:"--+++"},
+  {d:"26 дек",g:"WSH - POR",line:223.5,tot:236,h:"+++++",a:"++--+",x:"+++++"},
+  {d:"26 дек",g:"ATL - CHA",line:215.5,tot:218,h:"++++-",a:"+++++",x:"++--+"},
+  {d:"26 дек",g:"UTAH - IND",line:232.5,tot:232,h:"+++++",a:"--+--",x:"-++++"},
+  {d:"26 дек",g:"ORL - TOR",line:215.5,tot:178,h:"+++++",a:"++-++",x:"-++++"},
+  {d:"26 дек",g:"DAL - PHX",line:222.5,tot:226,h:"++-+-",a:"++-+-",x:"+++++"},
+  {d:"27 дек",g:"CLE - WSH",line:228.5,h:"+-+-+",a:"+++-+",x:"-+++-"},
+  {d:"27 дек",g:"SA - ATL",line:219.5,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"27 дек",g:"GS - MIN",line:225.5,h:"+++--",a:"++++-",x:"+++++"},
+  {d:"27 дек",g:"LAC - PHI",line:220.5,h:"++-+-",a:"+--++",x:"+++++"},
+  {d:"27 дек",g:"LAL - MEM",line:221.5,h:"+++++",a:"++++-",x:"+++++"}
+];
+const wrc=p=>(p===null||p===undefined||isNaN(p))?"":p>50?"pos":p<50?"neg":"neu";
+(function(){
+ const NAMES=[["h","Дома"],["a","Гости"],["x","Очные"]],
+ CR=["1 · сумма","2 · проход","3 · после ±","4 · после своей","5 · рифма","Σ · вердикт"];
+ const done=MARKS.filter(m=>m.tot!=null&&m.tot!==m.line).map(m=>Object.assign({o:m.tot>m.line?"+":"-"},m));
+ const vd=r=>((r.match(/\+/g)||[]).length>=3)?"+":"-";
+ let html="";
+ NAMES.forEach(([k,nm])=>{
+  const tr=CR.map((c,i)=>{
+   let n=0,w=0,plus=0;
+   done.forEach(m=>{const mk=i<5?m[k][i]:vd(m[k]);n++;if(mk===m.o)w++;if(mk==="+")plus++});
+   const pc=n?w/n*100:null;
+   return `<tr${i===5?' class="tot"':''}><td>${c}</td><td class="hc">${n}</td><td class="hc">${w}</td><td class="hc pct ${wrc(pc)}">${pc===null?"—":Math.round(pc)+"%"}</td><td class="hc" style="color:var(--mute)">${n?Math.round(plus/n*100)+"% +":"—"}</td></tr>`}).join("");
+  html+=`<div class="daysep">${nm}</div><div class="tbl"><table><thead><tr><th>Критерий</th><th class="hc">Игр</th><th class="hc">Попал</th><th class="hc">%</th><th class="hc">Голос</th></tr></thead><tbody>${tr}</tbody></table></div>`;
+ });
+ document.getElementById("hit").innerHTML=html;
+})();
+</script>
