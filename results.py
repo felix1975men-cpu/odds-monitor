@@ -60,7 +60,21 @@ def api_get(path, **params):
     sys.exit(1)
 
 
+def _save(text, name):
+    # копия сообщения в репозиторий, чтобы агент читал данные без Telegram
+    try:
+        sport = os.environ.get("SPORT", "x").lower()
+        d = os.path.join("data", sport, "msgs")
+        os.makedirs(d, exist_ok=True)
+        day = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        with open(os.path.join(d, "%s-%s.txt" % (day, name)), "a", encoding="utf-8") as f:
+            f.write(text + "\n\n")
+    except Exception as e:
+        print("save copy failed: %s" % e)
+
+
 def tg_send(text):
+    _save(text, "results")
     url = "https://api.telegram.org/bot%s/sendMessage" % os.environ["TG_TOKEN"]
     data = urllib.parse.urlencode({
         "chat_id": os.environ["TG_CHAT_ID"],
