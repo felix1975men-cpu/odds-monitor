@@ -17,6 +17,9 @@ on:
         required: false
         default: "20"
 
+permissions:
+  contents: write
+
 jobs:
   totals:
     runs-on: ubuntu-latest
@@ -33,3 +36,21 @@ jobs:
           WINDOW_HOURS: ${{ inputs.window || '96' }}
           PER_LINE:     ${{ inputs.per_line || '20' }}
         run: python nfl_totals.py
+
+      - name: Commit data
+        if: ${{ !cancelled() }}
+        run: |
+          git config user.name "odds-bot"
+          git config user.email "odds-bot@users.noreply.github.com"
+          git add -A data/nfl/msgs
+          if git diff --staged --quiet; then
+            echo "nothing to commit"
+            exit 0
+          fi
+          git commit -m "nfl totals msgs $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase --autostash && git push && exit 0
+            sleep $((i*5))
+          done
+          echo "push failed after retries" >&2
+          exit 1

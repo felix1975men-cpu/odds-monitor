@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NFL — три строки</title>
+<style>
+:root{
+  --bg:#080b12; --card:#121a2b; --card2:#0e1422; --line:#243450;
+  --txt:#e8e6e1; --dim:#8a9490; --faint:#5a6560;
+  --accent:#d98d3a; --win:#4ade80; --loss:#f87171; --even:#fbbf24;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--txt);
+  font-family:'DM Sans',system-ui,-apple-system,'Segoe UI',sans-serif;padding:0 0 40px}
+.wrap{max-width:920px;margin:0 auto;padding:20px 16px}
+.eyebrow{display:flex;justify-content:space-between;font-size:11px;
+  letter-spacing:.18em;color:var(--faint);text-transform:uppercase}
+.eyebrow b{color:var(--accent);font-weight:600}
+h1{font-size:34px;line-height:1.02;margin:8px 0 10px;letter-spacing:-.02em;font-weight:800}
+h1 span{color:var(--accent)}
+.lead{font-size:13px;color:var(--dim);line-height:1.5;margin:0 0 14px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 12px;border-top:3px solid var(--accent)}
+.kpi .k{font-size:11px;letter-spacing:.16em;color:#f0b96b;text-transform:uppercase}
+.kpi .v{display:block;background:none;border:0;border-radius:0;padding:0;white-space:nowrap;font-size:26px;font-weight:800;line-height:1.05;margin-top:4px;
+  font-variant-numeric:tabular-nums}
+.kpi .s{font-size:11px;color:var(--dim);margin-top:5px}
+.kpi .v small{font-size:14px;font-weight:600;color:var(--dim);margin-left:8px;letter-spacing:0}
+h2{font-size:17px;font-weight:800;margin:16px 0 8px;border-left:4px solid var(--accent);padding-left:9px}
+table{width:100%;border-collapse:collapse;font-size:12.5px}
+th{font-size:11px;letter-spacing:.12em;color:#f0b96b;text-transform:uppercase;
+  text-align:right;padding:8px 8px;font-weight:600;background:var(--card2);
+  position:sticky;top:0;z-index:2}
+th:first-child,td:first-child{text-align:left}
+td{padding:7px 8px;text-align:right;border-top:1px solid var(--line);
+  font-variant-numeric:tabular-nums}
+tr.tot td{font-weight:800;border-top:2px solid var(--line)}
+.tbl{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.scroll{max-height:290px;overflow-y:auto;border:1px solid var(--line);
+  border-radius:12px;background:var(--card)}
+.day{font-size:11px;letter-spacing:.18em;color:var(--faint);
+  text-transform:uppercase;margin:12px 0 6px}
+.v{display:flex;align-items:center;gap:10px;background:var(--card);
+  border:1px solid var(--line);border-radius:10px;padding:6px 10px;margin-bottom:5px}
+.tag{border:1px solid var(--accent);color:var(--accent);border-radius:7px;
+  font-size:10.5px;font-weight:700;padding:2px 6px;min-width:38px;text-align:center;
+  flex-shrink:0}
+.gm{flex:1;font-size:14px;font-weight:700;min-width:0;letter-spacing:-.01em;white-space:nowrap}
+.side{font-size:12px;color:var(--dim);text-align:right;line-height:1.2;flex-shrink:0}
+.fact{font-size:14px;font-weight:800;min-width:30px;text-align:right;flex-shrink:0}
+.res{font-size:14px;font-weight:800;min-width:16px;text-align:center;flex-shrink:0}
+.sub{font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--faint);font-weight:600;margin:14px 0 6px}
+.seq{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  overflow-x:auto;overflow-y:hidden;scrollbar-width:none}
+.seq::-webkit-scrollbar{display:none}
+.sr{display:flex;align-items:center;gap:10px;padding:8px 12px;
+  border-bottom:1px solid var(--line);width:max-content;min-width:100%}
+.sr:last-child{border-bottom:none}
+.sl{position:sticky;left:0;z-index:2;flex-shrink:0;width:92px;font-size:11.5px;
+  color:var(--dim);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;
+  background:var(--card);padding-right:10px}
+.st{display:flex;justify-content:flex-start;gap:6px}
+.m{font-size:14px;font-weight:700;line-height:1;flex-shrink:0;
+  width:10px;text-align:center}
+.m.w{color:var(--win)}
+.sqrow .m{width:9px;font-size:13px}
+.sqrow .m.l{font-size:10px;transform:scaleX(.8)}
+.m.l{color:var(--loss)}
+.st .none{font-size:11px;color:var(--faint)}
+ol.rules{margin:0;padding-left:22px}
+ol.rules li{margin-bottom:12px;font-size:14px;line-height:1.55;color:var(--dim)}
+ol.rules li b{color:var(--accent)}
+.note{background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:14px 16px;margin-bottom:10px}
+.note .lbl{border:1px solid var(--accent);color:var(--accent);border-radius:7px;
+  font-size:11px;font-weight:700;padding:3px 9px;letter-spacing:.1em;
+  display:inline-block;margin-bottom:9px}
+.note p{margin:0;font-size:14.5px;line-height:1.55;color:var(--txt)}
+.rows{padding:11px 15px;border-top:1px solid var(--line)}
+.rw{display:flex;gap:10px;align-items:baseline;padding:3px 0;flex-wrap:wrap}
+.rl{font-size:12px;color:var(--dim);min-width:112px}
+.sq{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;
+  font-weight:700;letter-spacing:1px}
+.pos{color:var(--win)} .neg{color:var(--loss)} .mut{color:var(--faint)}
+.eq{color:var(--even)}
+.hint{font-size:12px;color:var(--faint);text-align:center;margin-top:8px}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;
+  padding:26px 18px;text-align:center;color:var(--faint);font-size:13.5px;line-height:1.7}
+@media(max-width:420px){h1{font-size:30px}.kpi .v{font-size:24px}.kpi .v small{font-size:12px;margin-left:6px}.gm{font-size:13.5px}
+  .side{font-size:11.5px}.v{gap:7px;padding:6px 9px}}
+.tbl,.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+th,td{white-space:nowrap}
+@media(max-width:560px){table{font-size:12px}th{font-size:9px;letter-spacing:.03em;padding:8px 5px}td{padding:9px 5px}}
+.sq{margin-bottom:6px}
+.sqbox{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.sqlabs{flex-shrink:0;width:max-content;min-width:56px;border-right:1px solid var(--line);background:var(--card)}
+.sqlab{height:34px;display:flex;align-items:center;padding:0 10px 0 8px;font-size:10.5px;color:var(--dim);text-transform:uppercase;letter-spacing:.02em;white-space:nowrap;border-bottom:1px solid var(--line)}
+.sqlab:last-child,.sqrow:last-child{border-bottom:none}
+.sqscroll{flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.sqscroll::-webkit-scrollbar{display:none}
+.sqin{display:flex;flex-direction:column;width:max-content;min-width:100%}
+.sqrow{height:34px;display:flex;align-items:center;justify-content:flex-start;gap:3px;padding:0 8px 0 10px;border-bottom:1px solid var(--line)}
+.sbar{position:relative;height:8px;margin:8px 0 0;background:rgba(120,140,160,.18);border-radius:4px;touch-action:none}
+.sthumb{position:absolute;top:0;left:0;height:100%;min-width:24px;background:#4a7a96;border-radius:4px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+
+<script>
+// ============================================================
+//  ВЕРДИКТЫ. Хозяева первыми.
+//  t   — "3-0" | "2-1"
+//  s   — "ТБ" | "ТМ"
+//  ln  — линия тотала
+//  fact— фактический тотал матча, null пока не сыгран
+//  seq — три строки картины: дома / в гостях / очные (для раскрытия)
+// ============================================================
+const TOURS = [
+  { tour:1, label:"Тур 1", games:[
+    { d:"10.09", ab:"SEA - NE",  g:"Seahawks - Patriots",   t:"2-1", s:"ТБ", ln:44.5, fact:23, rows:"дома + · гости − · очные +" },
+    { d:"13.09", ab:"JAX - CLE", g:"Jaguars - Browns",      t:"2-1", s:"ТБ", ln:40.5, fact:44, rows:"дома + · гости − · очные +" },
+    { d:"13.09", ab:"HOU - BUF", g:"Texans - Bills",        t:"2-1", s:"ТМ", ln:44.5, fact:67, rows:"дома − · гости + · очные −" },
+    { d:"13.09", ab:"PIT - ATL", g:"Steelers - Falcons",    t:"2-1", s:"ТМ", ln:42.5, fact:33, rows:"дома − · гости + · очные −" },
+    { d:"13.09", ab:"MIN - GB",  g:"Vikings - Packers",     t:"2-1", s:"ТМ", ln:46.5, fact:61, rows:"2-1 ТМ (линия 45.5→46.5)" },
+    { d:"13.09", ab:"LV - MIA",  g:"Raiders - Dolphins",    t:"3-0", s:"ТБ", ln:40.5, fact:40, rows:"дома + · гости + · очные +" },
+    { d:"13.09", ab:"CAR - CHI", g:"Panthers - Bears",      t:"3-0", s:"ТМ", ln:46.5, fact:96, rows:"дома − · гости − · очные − (линия 47.5→46.5)" },
+    { d:"13.09", ab:"CIN - TB",  g:"Bengals - Buccaneers",  t:"3-0", s:"ТМ", ln:50.5, fact:60, rows:"дома − · гости − · очные −" },
+    { d:"13.09", ab:"PHI - WAS", g:"Eagles - Commanders",   t:"3-0", s:"ТМ", ln:44.5, fact:46, rows:"дома − · гости − · очные −" },
+    { d:"15.09", ab:"KC - DEN",  g:"Chiefs - Broncos",      t:"3-0", s:"ТМ", ln:43.5, fact:41, rows:"дома − · гости − · очные −" },
+  ]},
+
+  { tour:2, label:"Тур 2", games:[
+    { d:"18.09", ab:"BUF - DET", g:"Bills - Lions",         t:"3-0", s:"ТМ", ln:54.5, fact:72, rows:"дома − · гости − · очные − (линия 53.5→54.5)" },
+    { d:"20.09", ab:"HOU - CIN", g:"Texans - Bengals",      t:"2-1", s:"ТБ", ln:45.5, fact:26, rows:"дома + · гости − · очные +" },
+    { d:"20.09", ab:"ARI - SEA", g:"Cardinals - Seahawks",  t:"2-1", s:"ТБ", ln:40.5, fact:38, rows:"дома + · гости − · очные +" },
+    { d:"20.09", ab:"BAL - NO",  g:"Ravens - Saints",       t:"3-0", s:"ТБ", ln:46.5, fact:41, rows:"дома + · гости + · очные +" },
+    { d:"20.09", ab:"TB - CLE",  g:"Buccaneers - Browns",   t:"3-0", s:"ТБ", ln:41.5, fact:42, rows:"дома + · гости + · очные +" },
+    { d:"20.09", ab:"TEN - PHI", g:"Titans - Eagles",       t:"3-0", s:"ТБ", ln:39.5, fact:44, rows:"дома + · гости + · очные +" },
+    { d:"20.09", ab:"SF - MIA",  g:"49ers - Dolphins",      t:"3-0", s:"ТБ", ln:45.5, fact:48, rows:"дома + · гости + · очные +" },
+    { d:"20.09", ab:"ATL - CAR", g:"Falcons - Panthers",    t:"3-0", s:"ТМ", ln:43.5, fact:37, rows:"дома − · гости − · очные −" },
+    { d:"21.09", ab:"KC - IND",  g:"Chiefs - Colts",        t:"2-1", s:"ТМ", ln:46.5, fact:63, rows:"дома − · гости + · очные −" },
+  ]},
+
+  { tour:3, label:"Тур 3", games:[
+    { d:"25.09", ab:"GB - ATL",  g:"Packers - Falcons",     t:"2-1", s:"ТБ", ln:44.5, fact:49, rows:"дома + · гости − · очные +" },
+    { d:"27.09", ab:"DET - NYJ", g:"Lions - Jets",          t:"2-1", s:"ТБ", ln:48.5, fact:55, rows:"дома + · гости − · очные +" },
+    { d:"27.09", ab:"IND - HOU", g:"Colts - Texans",        t:"3-0", s:"ТБ", ln:42.5, fact:36, rows:"дома + · гости + · очные +" },
+    { d:"27.09", ab:"BUF - LAC", g:"Bills - Chargers",      t:"3-0", s:"ТМ", ln:50.5, fact:40, rows:"дома − · гости − · очные −" },
+    { d:"27.09", ab:"SF - ARI",  g:"49ers - Cardinals",     t:"3-0", s:"ТМ", ln:48.5, fact:66, rows:"дома − · гости − · очные −" },
+    { d:"27.09", ab:"DAL - BAL", g:"Cowboys - Ravens",      t:"3-0", s:"ТМ", ln:53.5, fact:65, rows:"дома − · гости − · очные −" },
+    { d:"28.09", ab:"DEN - LAR", g:"Broncos - Rams",        t:"2-1", s:"ТМ", ln:43.5, fact:56, rows:"дома − · гости + · очные −" },
+  ]},
+
+  { tour:4, label:"Тур 4", games:[
+    { d:"04.10", ab:"NYG - ARI", g:"Giants - Cardinals",    t:"2-1", s:"ТМ", ln:44.5, fact:60, rows:"дома − · гости + · очные −" },
+    { d:"04.10", ab:"BAL - TEN", g:"Ravens - Titans",       t:"3-0", s:"ТБ", ln:41.5, fact:42, rows:"дома + · гости + · очные +" },
+    { d:"04.10", ab:"PHI - LAR", g:"Eagles - Rams",         t:"3-0", s:"ТБ", ln:42.5, fact:44, rows:"дома + · гости + · очные +" },
+    { d:"04.10", ab:"MIN - MIA", g:"Vikings - Dolphins",    t:"3-0", s:"ТБ", ln:38.5, fact:25, rows:"дома + · гости + · очные +" },
+    { d:"04.10", ab:"BUF - NE",  g:"Bills - Patriots",      t:"3-0", s:"ТМ", ln:50.5, fact:55, rows:"дома − · гости − · очные −" },
+    { d:"04.10", ab:"CHI - NYJ", g:"Bears - Jets",          t:"3-0", s:"ТМ", ln:43.5, fact:35, rows:"дома − · гости − · очные −" },
+    { d:"04.10", ab:"HOU - DAL", g:"Texans - Cowboys",      t:"3-0", s:"ТМ", ln:48.5, fact:64, rows:"дома − · гости − · очные −" },
+    { d:"04.10", ab:"LV - KC",   g:"Raiders - Chiefs",      t:"3-0", s:"ТМ", ln:47.5, fact:57, rows:"дома − · гости − · очные −" },
+    { d:"04.10", ab:"SF - DEN",  g:"49ers - Broncos",       t:"3-0", s:"ТМ", ln:48.5, fact:38, rows:"дома − · гости − · очные −" },
+    { d:"05.10", ab:"CAR - DET", g:"Panthers - Lions",      t:"3-0", s:"ТМ", ln:51.5, fact:58, rows:"дома − · гости − · очные −" },
+  ]},
+
+  { tour:5, label:"Тур 5", games:[
+    { d:"09.10", ab:"DAL - TB",  g:"Cowboys - Buccaneers",  t:"2-1", s:"ТМ", ln:47.5, fact:40, rows:"дома − · гости + · очные −" },
+    { d:"11.10", ab:"MIA - CIN", g:"Dolphins - Bengals",    t:"2-1", s:"ТМ", ln:43.5, fact:55, rows:"дома − · гости + · очные − (линия 42.5→43.5)" },
+    { d:"11.10", ab:"NYJ - CLE", g:"Jets - Browns",         t:"3-0", s:"ТБ", ln:39.5, fact:29, rows:"дома + · гости + · очные +" },
+    { d:"11.10", ab:"WAS - NYG", g:"Commanders - Giants",   t:"2-1", s:"ТБ", ln:41.5, fact:54, rows:"дома + · гости − · очные + (линия 42.5→41.5)" },
+    { d:"11.10", ab:"ARI - DET", g:"Cardinals - Lions",     t:"3-0", s:"ТМ", ln:54.5, fact:66, rows:"дома − · гости − · очные −" },
+  ]},
+
+  { tour:6, label:"Тур 6", games:[
+    { d:"16.10", ab:"DEN - SEA", g:"Broncos - Seahawks",    t:"3-0", s:"ТБ", ln:40.5, fact:31, rows:"дома + · гости + · очные +" },
+    { d:"18.10", ab:"IND - TEN", g:"Colts - Titans", t:"2-1", s:"ТБ", ln:44.5, fact:46, rows:"дома + · гости − · очные +" },
+    { d:"18.10", ab:"NYG - NO", g:"Giants - Saints", t:"2-1", s:"ТБ", ln:46.5, fact:61, rows:"дома + · гости − · очные +" },
+    { d:"18.10", ab:"CLE - BAL", g:"Browns - Ravens", t:"2-1", s:"ТМ", ln:39.5, fact:23, rows:"дома − · гости + · очные −" },
+    { d:"18.10", ab:"JAX - HOU", g:"Jaguars - Texans", t:"3-0", s:"ТБ", ln:41.5, fact:65, rows:"дома + · гости + · очные +" },
+    { d:"18.10", ab:"TB - PIT", g:"Buccaneers - Steelers", t:"3-0", s:"ТБ", ln:38.5, fact:45, rows:"дома + · гости + · очные +" },
+    { d:"18.10", ab:"KC - LAC", g:"Chiefs - Chargers", t:"3-0", s:"ТБ", ln:41.5, fact:28, rows:"дома + · гости + · очные +" },
+    { d:"18.10", ab:"ATL - CHI", g:"Falcons - Bears", t:"3-0", s:"ТМ", ln:52.5, fact:54, rows:"дома − · гости − · очные −" },
+    { d:"18.10", ab:"LAR - ARI", g:"Rams - Cardinals", t:"3-0", s:"ТМ", ln:51.5, fact:34, rows:"дома − · гости − · очные −" },
+  ]},
+
+  { tour:7, label:"Тур 7", games:[
+    { d:"25.10", ab:"NYJ - MIA", g:"Jets - Dolphins", t:"2-1", s:"ТБ", ln:39.5, fact:53, rows:"дома + · гости − · очные +" },
+    { d:"25.10", ab:"ARI - DEN", g:"Cardinals - Broncos", t:"2-1", s:"ТБ", ln:43.5, fact:46, rows:"дома + · гости − · очные +" },
+    { d:"25.10", ab:"HOU - NYG", g:"Texans - Giants", t:"3-0", s:"ТБ", ln:42.5, fact:48, rows:"дома + · гости + · очные +" },
+    { d:"25.10", ab:"TEN - CLE", g:"Titans - Browns", t:"3-0", s:"ТБ", ln:36.5, fact:51, rows:"дома + · гости + · очные +" },
+    { d:"25.10", ab:"ATL - SF", g:"Falcons - 49ers", t:"3-0", s:"ТМ", ln:50.5, fact:49, rows:"дома − · гости − · очные −" },
+    { d:"25.10", ab:"BAL - CIN", g:"Ravens - Bengals", t:"3-0", s:"ТМ", ln:46.5, fact:48, rows:"дома − · гости − · очные −" },
+    { d:"25.10", ab:"SEA - KC", g:"Seahawks - Chiefs", t:"3-0", s:"ТБ", ln:42.5, fact:23, rows:"дома + · гости + · очные +" },
+    { d:"27.10", ab:"PHI - DAL", g:"Eagles - Cowboys", t:"3-0", s:"ТМ", ln:43.5, fact:59, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:8, label:"Тур 8", games:[
+    { d:"30.10", ab:"GB - CAR", g:"Packers - Panthers", t:"2-1", s:"ТМ", ln:47.5, fact:46, rows:"дома − · гости + · очные −" },
+    { d:"01.11", ab:"DEN - KC", g:"Broncos - Chiefs", t:"2-1", s:"ТБ", ln:40.5, fact:52, rows:"дома + · гости − · очные +" },
+    { d:"01.11", ab:"TB - ATL", g:"Buccaneers - Falcons", t:"3-0", s:"ТБ", ln:43.5, fact:16, rows:"дома + · гости + · очные +" },
+    { d:"01.11", ab:"WAS - PHI", g:"Commanders - Eagles", t:"3-0", s:"ТБ", ln:40.5, fact:37, rows:"дома + · гости + · очные +" },
+    { d:"01.11", ab:"CIN - TEN", g:"Bengals - Titans", t:"3-0", s:"ТМ", ln:46.5, fact:79, rows:"дома − · гости − · очные −" },
+    { d:"01.11", ab:"DAL - ARI", g:"Cowboys - Cardinals", t:"3-0", s:"ТМ", ln:54.5, fact:63, rows:"дома − · гости − · очные −" },
+    { d:"01.11", ab:"NYJ - LV", g:"Jets - Raiders", t:"3-0", s:"ТМ", ln:46.5, fact:71, rows:"дома − · гости − · очные −" },
+    { d:"03.11", ab:"SEA - CHI", g:"Seahawks - Bears", t:"3-0", s:"ТМ", ln:46.5, fact:51, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:9, label:"Тур 9", games:[
+    { d:"06.11", ab:"BAL - JAX", g:"Ravens - Jaguars", t:"2-1", s:"ТБ", ln:40.5, fact:43, rows:"дома + · гости − · очные +" },
+    { d:"08.11", ab:"KC - NYJ", g:"Chiefs - Jets", t:"3-0", s:"ТМ", ln:48.5, fact:47, rows:"дома − · гости − · очные −" },
+    { d:"08.11", ab:"NO - CLE", g:"Saints - Browns", t:"2-1", s:"ТМ", ln:42.5, fact:45, rows:"дома − · гости + · очные −" },
+    { d:"08.11", ab:"PHI - NYG", g:"Eagles - Giants", t:"3-0", s:"ТБ", ln:38.5, fact:30, rows:"дома + · гости + · очные +" },
+    { d:"08.11", ab:"WAS - LAR", g:"Commanders - Rams", t:"2-1", s:"ТМ", ln:47.5, fact:33, rows:"дома − · гости + · очные −" },
+    { d:"08.11", ab:"SF - LV", g:"49ers - Raiders", t:"3-0", s:"ТМ", ln:51.5, fact:55, rows:"дома − · гости − · очные −" },
+    { d:"08.11", ab:"NE - GB", g:"Patriots - Packers", t:"2-1", s:"ТБ", ln:44.5, fact:72, rows:"дома + · гости − · очные +" },
+    { d:"08.11", ab:"SEA - ARI", g:"Seahawks - Cardinals", t:"3-0", s:"ТБ", ln:39.5, fact:20, rows:"дома + · гости + · очные +" },
+    { d:"08.11", ab:"CHI - TB", g:"Bears - Buccaneers", t:"2-1", s:"ТМ", ln:47.5, fact:51, rows:"дома − · гости + · очные −" },
+    { d:"10.11", ab:"MIN - BUF", g:"Vikings - Bills", t:"2-1", s:"ТМ", ln:43.5, fact:29, rows:"дома − · гости + · очные −" },
+  ]},
+  { tour:10, label:"Тур 10", games:[
+    { d:"13.11", ab:"NYG - WAS", g:"Giants - Commanders", t:"3-0", s:"ТМ", ln:40.5, fact:45, rows:"дома − · гости − · очные −" },
+    { d:"15.11", ab:"GB - MIN", g:"Packers - Vikings", t:"2-1", s:"ТБ", ln:42.5, fact:40, rows:"дома + · гости − · очные +" },
+    { d:"15.11", ab:"IND - MIA", g:"Colts - Dolphins", t:"3-0", s:"ТБ", ln:37.5, fact:46, rows:"дома + · гости + · очные +" },
+    { d:"15.11", ab:"ARI - LAR", g:"Cardinals - Rams", t:"3-0", s:"ТБ", ln:38.5, fact:40, rows:"дома + · гости + · очные +" },
+    { d:"15.11", ab:"LV - SEA", g:"Raiders - Seahawks", t:"3-0", s:"ТБ", ln:40.5, fact:34, rows:"дома + · гости + · очные +" },
+    { d:"15.11", ab:"NYJ - BUF", g:"Jets - Bills", t:"3-0", s:"ТМ", ln:51.5, fact:43, rows:"дома − · гости − · очные −" },
+    { d:"15.11", ab:"TEN - JAX", g:"Titans - Jaguars", t:"3-0", s:"ТМ", ln:46.5, fact:63, rows:"дома − · гости − · очные −" },
+    { d:"17.11", ab:"BAL - LAC", g:"Ravens - Chargers", t:"2-1", s:"ТБ", ln:38.5, fact:43, rows:"дома + · гости − · очные +" },
+  ]},
+  { tour:11, label:"Тур 11", games:[
+    { d:"20.11", ab:"HOU - IND", g:"Texans - Colts", t:"3-0", s:"ТБ", ln:43.5, fact:29, rows:"дома + · гости + · очные +" },
+    { d:"22.11", ab:"BUF - MIA", g:"Bills - Dolphins", t:"2-1", s:"ТБ", ln:44.5, fact:35, rows:"дома + · гости − · очные +" },
+    { d:"22.11", ab:"LAC - NYJ", g:"Chargers - Jets", t:"2-1", s:"ТБ", ln:41.5, fact:51, rows:"дома + · гости − · очные +" },
+    { d:"22.11", ab:"DEN - LV", g:"Broncos - Raiders", t:"2-1", s:"ТМ", ln:41.5, fact:62, rows:"дома − · гости + · очные −" },
+    { d:"22.11", ab:"NYG - JAX", g:"Giants - Jaguars", t:"2-1", s:"ТМ", ln:45.5, fact:41, rows:"дома − · гости + · очные −" },
+    { d:"22.11", ab:"CAR - BAL", g:"Panthers - Ravens", t:"3-0", s:"ТБ", ln:43.5, fact:68, rows:"дома + · гости + · очные +" },
+    { d:"22.11", ab:"PHI - PIT", g:"Eagles - Steelers", t:"3-0", s:"ТБ", ln:37.5, fact:35, rows:"дома + · гости + · очные +" },
+    { d:"22.11", ab:"KC - ARI", g:"Chiefs - Cardinals", t:"3-0", s:"ТМ", ln:40.5, fact:41, rows:"дома − · гости − · очные −" },
+    { d:"22.11", ab:"CHI - NO", g:"Bears - Saints", t:"3-0", s:"ТМ", ln:48.5, fact:34, rows:"дома − · гости − · очные −" },
+    { d:"24.11", ab:"WAS - CIN", g:"Commanders - Bengals", t:"3-0", s:"ТМ", ln:54.5, fact:42, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:12, label:"Тур 12", games:[
+    { d:"26.11", ab:"LAR - GB", g:"Rams - Packers", t:"2-1", s:"ТМ", ln:43.5, fact:39, rows:"дома − · гости + · очные −" },
+    { d:"26.11", ab:"DAL - PHI", g:"Cowboys - Eagles", t:"2-1", s:"ТБ", ln:48.5, fact:77, rows:"дома + · гости − · очные +" },
+    { d:"26.11", ab:"DET - CHI", g:"Lions - Bears", t:"3-0", s:"ТМ", ln:55.5, fact:74, rows:"дома − · гости − · очные −" },
+    { d:"27.11", ab:"PIT - DEN", g:"Steelers - Broncos", t:"3-0", s:"ТБ", ln:37.5, fact:32, rows:"дома + · гости + · очные +" },
+    { d:"29.11", ab:"CIN - NO", g:"Bengals - Saints", t:"2-1", s:"ТБ", ln:47.5, fact:28, rows:"дома + · гости − · очные +" },
+    { d:"29.11", ab:"IND - NYG", g:"Colts - Giants", t:"2-1", s:"ТБ", ln:41.5, fact:64, rows:"дома + · гости − · очные +" },
+    { d:"29.11", ab:"JAX - TEN", g:"Jaguars - Titans", t:"2-1", s:"ТМ", ln:48.5, fact:57, rows:"дома − · гости + · очные −" },
+    { d:"29.11", ab:"ARI - WAS", g:"Cardinals - Commanders", t:"2-1", s:"ТМ", ln:41.5, fact:44, rows:"дома − · гости + · очные −" },
+    { d:"29.11", ab:"MIA - NYJ", g:"Dolphins - Jets", t:"3-0", s:"ТБ", ln:40.5, fact:35, rows:"дома + · гости + · очные +" },
+    { d:"29.11", ab:"LAC - NE", g:"Chargers - Patriots", t:"3-0", s:"ТБ", ln:35.5, fact:45, rows:"дома + · гости + · очные +" },
+    { d:"01.12", ab:"TB - CAR", g:"Buccaneers - Panthers", t:"2-1", s:"ТБ", ln:43.5, fact:58, rows:"дома + · гости − · очные +" },
+  ]},
+{ tour:13, label:"Тур 13", games:[
+    { d:"06.12", ab:"CLE - CIN", g:"Browns - Bengals", t:"2-1", s:"ТМ", ln:39.5, fact:37, rows:"дома − · гости + · очные −" },
+    { d:"06.12", ab:"NYG - SF", g:"Giants - 49ers", t:"2-1", s:"ТМ", ln:47.5, fact:56, rows:"дома − · гости + · очные −" },
+    { d:"06.12", ab:"PIT - HOU", g:"Steelers - Texans", t:"2-1", s:"ТМ", ln:36.5, fact:23, rows:"дома − · гости + · очные −" },
+    { d:"06.12", ab:"TB - LAC", g:"Buccaneers - Chargers", t:"3-0", s:"ТБ", ln:41.5, fact:32, rows:"дома + · гости + · очные +" },
+    { d:"06.12", ab:"ARI - PHI", g:"Cardinals - Eagles", t:"3-0", s:"ТБ", ln:37.5, fact:77, rows:"дома + · гости + · очные +" },
+    { d:"06.12", ab:"ATL - DET", g:"Falcons - Lions", t:"3-0", s:"ТМ", ln:53.5, fact:32, rows:"дома − · гости − · очные −" },
+    { d:"06.12", ab:"CHI - JAX", g:"Bears - Jaguars", t:"3-0", s:"ТМ", ln:42.5, fact:36, rows:"дома − · гости − · очные −" },
+    { d:"08.12", ab:"SEA - DAL", g:"Seahawks - Cowboys", t:"3-0", s:"ТМ", ln:51.5, fact:46, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:14, label:"Тур 14", games:[
+    { d:"13.12", ab:"CLE - ATL", g:"Browns - Falcons", t:"3-0", s:"ТБ", ln:36.5, fact:40, rows:"дома + · гости + · очные +" },
+    { d:"13.12", ab:"MIA - CHI", g:"Dolphins - Bears", t:"3-0", s:"ТБ", ln:39.5, fact:52, rows:"дома + · гости + · очные +" },
+    { d:"13.12", ab:"SEA - NYG", g:"Seahawks - Giants", t:"3-0", s:"ТБ", ln:39.5, fact:48, rows:"дома + · гости + · очные +" },
+    { d:"13.12", ab:"BAL - TB", g:"Ravens - Buccaneers", t:"3-0", s:"ТМ", ln:43.5, fact:65, rows:"дома − · гости − · очные −" },
+    { d:"13.12", ab:"WAS - HOU", g:"Commanders - Texans", t:"3-0", s:"ТМ", ln:45.5, fact:41, rows:"дома − · гости − · очные −" },
+    { d:"13.12", ab:"LV - LAC", g:"Raiders - Chargers", t:"3-0", s:"ТМ", ln:43.5, fact:59, rows:"дома − · гости − · очные −" },
+    { d:"13.12", ab:"GB - BUF", g:"Packers - Bills", t:"3-0", s:"ТМ", ln:50.5, fact:77, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:15, label:"Тур 15", games:[
+    { d:"20.12", ab:"TEN - IND", g:"Titans - Colts", t:"2-1", s:"ТБ", ln:46.5, fact:34, rows:"дома + · гости − · очные +" },
+    { d:"20.12", ab:"LV - DEN", g:"Raiders - Broncos", t:"2-1", s:"ТБ", ln:45.5, fact:61, rows:"дома + · гости − · очные +" },
+    { d:"20.12", ab:"MIN - DET", g:"Vikings - Lions", t:"2-1", s:"ТМ", ln:45.5, fact:51, rows:"дома − · гости + · очные −" },
+    { d:"20.12", ab:"GB - MIA", g:"Packers - Dolphins", t:"3-0", s:"ТБ", ln:43.5, fact:35, rows:"дома + · гости + · очные +" },
+    { d:"20.12", ab:"TB - NO", g:"Buccaneers - Saints", t:"3-0", s:"ТБ", ln:42.5, fact:52, rows:"дома + · гости + · очные +" },
+    { d:"20.12", ab:"BUF - CHI", g:"Bills - Bears", t:"3-0", s:"ТМ", ln:56.5, fact:62, rows:"дома − · гости − · очные −" },
+    { d:"20.12", ab:"WAS - ATL", g:"Commanders - Falcons", t:"3-0", s:"ТМ", ln:43.5, fact:43, rows:"дома − · гости − · очные −" },
+    { d:"20.12", ab:"LAR - DAL", g:"Rams - Cowboys", t:"3-0", s:"ТМ", ln:51.5, fact:53, rows:"дома − · гости − · очные −" },
+  ]},
+  { tour:16, label:"Тур 16", games:[
+    { d:"25.12", ab:"PHI - HOU", g:"Eagles - Texans", t:"3-0", s:"ТБ", ln:36.5, fact:30, rows:"дома + · гости + · очные +" },
+    { d:"26.12", ab:"SEA - LAR", g:"Seahawks - Rams", t:"3-0", s:"ТБ", ln:38.5, fact:33, rows:"дома + · гости + · очные +" },
+    { d:"27.12", ab:"MIA - LAC", g:"Dolphins - Chargers", t:"2-1", s:"ТБ", ln:42.5, fact:null, rows:"дома + · гости − · очные +" },
+    { d:"27.12", ab:"ATL - TB", g:"Falcons - Buccaneers", t:"3-0", s:"ТБ", ln:40.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"27.12", ab:"BAL - CLE", g:"Ravens - Browns", t:"3-0", s:"ТБ", ln:41.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"27.12", ab:"PIT - CAR", g:"Steelers - Panthers", t:"3-0", s:"ТБ", ln:42.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"27.12", ab:"LV - TEN", g:"Raiders - Titans", t:"3-0", s:"ТБ", ln:51.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"27.12", ab:"NO - ARI", g:"Saints - Cardinals", t:"3-0", s:"ТМ", ln:44.5, fact:null, rows:"дома − · гости − · очные −" },
+    { d:"29.12", ab:"DET - NYG", g:"Lions - Giants", t:"2-1", s:"ТБ", ln:50.5, fact:null, rows:"дома + · гости − · очные +" },
+  ]},
+];
+
+
+const f0 = n => n.toFixed(0);
+const pct = (w,n) => n ? Math.round(w/n*100) : null;
+
+function all(){
+  const out = [];
+  TOURS.forEach(t => t.games.forEach(g => out.push({...g, tour:t.tour, label:t.label})));
+  return out;
+}
+
+function res(g){
+  if (g.fact === null || g.fact === undefined) return "";
+  const over = g.fact > g.ln;
+  return (g.s === "ТБ") === over ? "W" : "L";
+}
+
+// ровно 50% — жёлтый, выше — зелёный, ниже — красный
+const MARKS = [
+ {d:"11.10",g:"Jaguars - Eagles",line:41.5,tot:36,h:"++-++",a:"++++-",x:"-----"},
+ {d:"11.10",g:"Packers - Bears",line:46.5,tot:38,h:"-++++",a:"--+--",x:"-+-+-"},
+ {d:"11.10",g:"Dolphins - Bengals",line:43.5,tot:55,h:"+----",a:"+++++",x:"+----"},
+ {d:"11.10",g:"Patriots - Raiders",line:45.5,tot:62,h:"----+",a:"-++++",x:"-++++"},
+ {d:"11.10",g:"Saints - Vikings",line:41.5,tot:36,h:"--+--",a:"+++-+",x:"+++++"},
+ {d:"11.10",g:"Jets - Browns",line:39.5,tot:29,h:"+++++",a:"+++++",x:"+++--"},
+ {d:"11.10",g:"Steelers - Colts",line:43.5,tot:56,h:"----+",a:"+++--",x:"+++++"},
+ {d:"11.10",g:"Titans - Texans",line:37.5,tot:29,h:"+--++",a:"++---",x:"----+"},
+ {d:"11.10",g:"Commanders - Giants",line:41.5,tot:54,h:"++++-",a:"+----",x:"-+-++"},
+ {d:"11.10",g:"Chargers - Broncos",line:41.5,tot:40,h:"+++-+",a:"-++-+",x:"---+-"},
+ {d:"11.10",g:"Cardinals - Lions",line:54.5,tot:66,h:"-----",a:"--+--",x:"-----"},
+ {d:"11.10",g:"Seahawks - 49ers",line:45.5,tot:61,h:"++++-",a:"--+-+",x:"--+-+"},
+ {d:"12.10",g:"Falcons - Ravens",line:43.5,tot:53,h:"+++++",a:"+++++",x:"-----"},
+ {d:"13.10",g:"Rams - Bills",line:54.5,tot:71,h:"-----",a:"--+--",x:"-++++"},
+ {d:"16.10",g:"Broncos - Seahawks",line:40.5,tot:31,h:"+++++",a:"+++++",x:"++++-"},
+ {d:"18.10",g:"Jaguars - Texans",line:41.5,tot:65,h:"++-++",a:"+-+++",x:"-++++"},
+ {d:"18.10",g:"Falcons - Bears",line:52.5,tot:54,h:"-----",a:"-----",x:"-----"},
+ {d:"18.10",g:"Browns - Ravens",line:39.5,tot:23,h:"--+--",a:"+++++",x:"-----"},
+ {d:"18.10",g:"Colts - Titans",line:44.5,tot:46,h:"+++++",a:"--+-+",x:"-++++"},
+ {d:"18.10",g:"Patriots - Jets",line:43.5,tot:45,h:"---++",a:"-++--",x:"+++++"},
+ {d:"18.10",g:"Giants - Saints",line:46.5,tot:61,h:"-++++",a:"-----",x:"--+++"},
+ {d:"18.10",g:"Eagles - Panthers",line:39.5,tot:39,h:"++++-",a:"++-++",x:"-+--+"},
+ {d:"18.10",g:"Buccaneers - Steelers",line:38.5,tot:45,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"18.10",g:"Rams - Cardinals",line:51.5,tot:34,h:"-----",a:"-----",x:"--++-"},
+ {d:"18.10",g:"Chiefs - Chargers",line:41.5,tot:28,h:"+-+++",a:"+++++",x:"++--+"},
+ {d:"18.10",g:"Raiders - Bills",line:53.5,tot:63,h:"-----",a:"--+--",x:"-++++"},
+ {d:"19.10",g:"Packers - Cowboys",line:53.5,tot:36,h:"----+",a:"-----",x:"--+++"},
+ {d:"20.10",g:"49ers - Commanders",line:52.5,tot:40,h:"-----",a:"----+",x:"-++++"},
+ {d:"23.10",g:"Bears - Patriots",line:50.5,tot:54,h:"-----",a:"-----",x:"-++++"},
+ {d:"25.10",g:"Saints - Steelers",line:43.5,tot:26,h:"--++-",a:"-++++",x:"+-+++"},
+ {d:"25.10",g:"Falcons - 49ers",line:50.5,tot:49,h:"--+--",a:"-----",x:"+----"},
+ {d:"25.10",g:"Ravens - Bengals",line:46.5,tot:48,h:"-----",a:"--++-",x:"-----"},
+ {d:"25.10",g:"Panthers - Buccaneers",line:44.5,tot:56,h:"+++++",a:"++-++",x:"-----"},
+ {d:"25.10",g:"Texans - Giants",line:42.5,tot:48,h:"+--++",a:"++-+-",x:"+++++"},
+ {d:"25.10",g:"Vikings - Colts",line:41.5,tot:26,h:"+++-+",a:"+++++",x:"-----"},
+ {d:"25.10",g:"Jets - Dolphins",line:39.5,tot:53,h:"++-++",a:"++---",x:"++++-"},
+ {d:"25.10",g:"Titans - Browns",line:36.5,tot:51,h:"+++-+",a:"+++-+",x:"+++++"},
+ {d:"25.10",g:"Cardinals - Broncos",line:43.5,tot:46,h:"+++--",a:"----+",x:"+++++"},
+ {d:"25.10",g:"Lions - Packers",line:55.5,tot:37,h:"-++++",a:"-----",x:"-----"},
+ {d:"25.10",g:"Raiders - Rams",line:48.5,tot:56,h:"--+++",a:"+++++",x:"-----"},
+ {d:"25.10",g:"Seahawks - Chiefs",line:42.5,tot:23,h:"++++-",a:"+++++",x:"+++++"},
+ {d:"27.10",g:"Eagles - Cowboys",line:43.5,tot:59,h:"+----",a:"+----",x:"--++-"},
+ {d:"30.10",g:"Packers - Panthers",line:47.5,tot:46,h:"-----",a:"-++-+",x:"-----"},
+ {d:"01.11",g:"Bills - Ravens",line:54.5,tot:46,h:"--+-+",a:"-----",x:"-++++"},
+ {d:"01.11",g:"Bengals - Titans",line:46.5,tot:79,h:"+-+--",a:"-----",x:"---+-"},
+ {d:"01.11",g:"Cowboys - Cardinals",line:54.5,tot:63,h:"-----",a:"---+-",x:"-----"},
+ {d:"01.11",g:"Lions - Vikings",line:46.5,tot:34,h:"++-+-",a:"+---+",x:"+--+-"},
+ {d:"01.11",g:"Jaguars - Colts",line:46.5,tot:49,h:"-----",a:"++-+-",x:"+-++-"},
+ {d:"01.11",g:"Jets - Raiders",line:46.5,tot:71,h:"----+",a:"-----",x:"---+-"},
+ {d:"01.11",g:"Steelers - Browns",line:38.5,tot:33,h:"+----",a:"+++++",x:"++--+"},
+ {d:"01.11",g:"Buccaneers - Falcons",line:43.5,tot:16,h:"++++-",a:"+++++",x:"+++++"},
+ {d:"01.11",g:"Rams - Chargers",line:45.5,tot:33,h:"--+-+",a:"+++--",x:"+++++"},
+ {d:"01.11",g:"Broncos - Chiefs",line:40.5,tot:52,h:"+-+-+",a:"++---",x:"+++++"},
+ {d:"01.11",g:"Dolphins - Patriots",line:43.5,tot:43,h:"+++++",a:"++++-",x:"+--+-"},
+ {d:"01.11",g:"Commanders - Eagles",line:40.5,tot:37,h:"++++-",a:"+++++",x:"+++++"},
+ {d:"03.11",g:"Seahawks - Bears",line:46.5,tot:51,h:"----+",a:"-+---",x:"--++-"},
+ {d:"06.11",g:"Ravens - Jaguars",line:40.5,tot:43,h:"+++++",a:"+---+",x:"+-++-"},
+ {d:"08.11",g:"Falcons - Bengals",line:52.5,tot:51,h:"-----",a:"-----",x:"+++++"},
+ {d:"08.11",g:"Panthers - Broncos",line:44.5,tot:47,h:"+++++",a:"--+-+",x:"-+---"},
+ {d:"08.11",g:"Colts - Cowboys",line:51.5,tot:50,h:"-----",a:"-----",x:"-++-+"},
+ {d:"08.11",g:"Chiefs - Jets",line:48.5,tot:47,h:"---++",a:"-----",x:"-----"},
+ {d:"08.11",g:"Dolphins - Lions",line:49.5,tot:28,h:"-----",a:"--+--",x:"+++++"},
+ {d:"08.11",g:"Saints - Browns",line:42.5,tot:45,h:"--++-",a:"+++++",x:"--++-"},
+ {d:"08.11",g:"Eagles - Giants",line:38.5,tot:30,h:"+++++",a:"++++-",x:"+++++"},
+ {d:"08.11",g:"Commanders - Rams",line:47.5,tot:33,h:"-+--+",a:"+++++",x:"-----"},
+ {d:"08.11",g:"Chargers - Texans",line:40.5,tot:66,h:"++--+",a:"+-+++",x:"++---"},
+ {d:"08.11",g:"49ers - Raiders",line:51.5,tot:55,h:"-----",a:"--++-",x:"-----"},
+ {d:"08.11",g:"Patriots - Packers",line:44.5,tot:72,h:"-++++",a:"+----",x:"+++++"},
+ {d:"08.11",g:"Seahawks - Cardinals",line:39.5,tot:20,h:"+++++",a:"+++++",x:"++++-"},
+ {d:"08.11",g:"Bears - Buccaneers",line:47.5,tot:51,h:"-----",a:"+++-+",x:"---++"},
+ {d:"10.11",g:"Vikings - Bills",line:43.5,tot:29,h:"+----",a:"++++-",x:"+----"},
+ {d:"13.11",g:"Giants - Commanders",line:40.5,tot:45,h:"---+-",a:"+---+",x:"--++-"},
+ {d:"15.11",g:"Lions - Patriots",line:49.5,tot:45,h:"++--+",a:"---+-",x:"-----"},
+ {d:"15.11",g:"Falcons - Chiefs",line:47.5,tot:48,h:"-++++",a:"+-+-+",x:"-+---"},
+ {d:"15.11",g:"Browns - Texans",line:40.5,tot:51,h:"----+",a:"+----",x:"+++++"},
+ {d:"15.11",g:"Packers - Vikings",line:42.5,tot:40,h:"+++++",a:"+---+",x:"+++++"},
+ {d:"15.11",g:"Colts - Dolphins",line:37.5,tot:46,h:"+++++",a:"+++++",x:"+-+++"},
+ {d:"15.11",g:"Saints - Panthers",line:48.5,tot:37,h:"-+---",a:"----+",x:"+++--"},
+ {d:"15.11",g:"Jets - Bills",line:51.5,tot:43,h:"-----",a:"-+-+-",x:"-----"},
+ {d:"15.11",g:"Titans - Jaguars",line:46.5,tot:63,h:"--+--",a:"+----",x:"--+-+"},
+ {d:"15.11",g:"Cardinals - Rams",line:38.5,tot:40,h:"+++++",a:"++-+-",x:"+++++"},
+ {d:"15.11",g:"Raiders - Seahawks",line:40.5,tot:34,h:"+-+++",a:"+++-+",x:"++--+"},
+ {d:"15.11",g:"Cowboys - 49ers",line:55.5,tot:86,h:"-+-+-",a:"---++",x:"+++++"},
+ {d:"15.11",g:"Bengals - Steelers",line:49.5,tot:56,h:"+-+-+",a:"-++--",x:"--+--"},
+ {d:"17.11",g:"Ravens - Chargers",line:38.5,tot:43,h:"+++++",a:"+---+",x:"+++++"},
+ {d:"20.11",g:"Texans - Colts",line:43.5,tot:29,h:"+++--",a:"++++-",x:"+-+-+"},
+ {d:"22.11",g:"Chiefs - Cardinals",line:40.5,tot:41,h:"+----",a:"++---",x:"+----"},
+ {d:"22.11",g:"Panthers - Ravens",line:43.5,tot:68,h:"+++++",a:"+++-+",x:"+++++"},
+ {d:"22.11",g:"Bills - Dolphins",line:44.5,tot:35,h:"+++++",a:"+----",x:"++++-"},
+ {d:"22.11",g:"Bears - Saints",line:48.5,tot:34,h:"-----",a:"--+-+",x:"+----"},
+ {d:"22.11",g:"Cowboys - Titans",line:54.5,tot:81,h:"+++++",a:"---+-",x:"-+---"},
+ {d:"22.11",g:"Lions - Buccaneers",line:47.5,tot:52,h:"++--+",a:"+++++",x:"-----"},
+ {d:"22.11",g:"Eagles - Steelers",line:37.5,tot:35,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"22.11",g:"Chargers - Jets",line:41.5,tot:51,h:"+++++",a:"+-+--",x:"+++--"},
+ {d:"22.11",g:"Broncos - Raiders",line:41.5,tot:62,h:"----+",a:"+++++",x:"-----"},
+ {d:"22.11",g:"Giants - Jaguars",line:45.5,tot:41,h:"-----",a:"+++++",x:"-----"},
+ {d:"22.11",g:"49ers - Vikings",line:46.5,tot:45,h:"+---+",a:"+---+",x:"-++++"},
+ {d:"24.11",g:"Commanders - Bengals",line:54.5,tot:42,h:"-----",a:"-----",x:"-+---"},
+ {d:"26.11",g:"Rams - Packers",line:43.5,tot:39,h:"-+---",a:"+++++",x:"+----"},
+ {d:"26.11",g:"Lions - Bears",line:55.5,tot:74,h:"-----",a:"-----",x:"-----"},
+ {d:"26.11",g:"Cowboys - Eagles",line:48.5,tot:77,h:"++-+-",a:"----+",x:"-+-++"},
+ {d:"27.11",g:"Bills - Chiefs",line:45.5,tot:23,h:"+----",a:"+++++",x:"+++++"},
+ {d:"27.11",g:"Steelers - Broncos",line:37.5,tot:32,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"29.11",g:"Bengals - Saints",line:47.5,tot:28,h:"+++++",a:"-----",x:"+++++"},
+ {d:"29.11",g:"Texans - Ravens",line:47.5,tot:49,h:"--+-+",a:"---+-",x:"++-++"},
+ {d:"29.11",g:"Colts - Giants",line:41.5,tot:64,h:"+++-+",a:"+----",x:"+++++"},
+ {d:"29.11",g:"Jaguars - Titans",line:48.5,tot:57,h:"---++",a:"-++++",x:"-----"},
+ {d:"29.11",g:"Dolphins - Jets",line:40.5,tot:35,h:"++-+-",a:"+++++",x:"+++++"},
+ {d:"29.11",g:"Vikings - Falcons",line:41.5,tot:42,h:"+++-+",a:"+++++",x:"---+-"},
+ {d:"29.11",g:"Chargers - Patriots",line:35.5,tot:45,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"29.11",g:"Cardinals - Commanders",line:41.5,tot:44,h:"++---",a:"+++--",x:"--++-"},
+ {d:"29.11",g:"49ers - Seahawks",line:41.5,tot:37,h:"+++++",a:"+-++-",x:"-----"},
+ {d:"29.11",g:"Browns - Raiders",line:38.5,tot:29,h:"+-++-",a:"+++++",x:"-----"},
+ {d:"01.12",g:"Buccaneers - Panthers",line:43.5,tot:58,h:"+++++",a:"-----",x:"++-++"},
+ {d:"04.12",g:"Rams - Chiefs",line:42.5,tot:27,h:"+----",a:"+++++",x:"+-+++"},
+ {d:"06.12",g:"Falcons - Lions",line:53.5,tot:32,h:"-----",a:"-----",x:"-+--+"},
+ {d:"06.12",g:"Bears - Jaguars",line:42.5,tot:36,h:"-----",a:"++---",x:"-----"},
+ {d:"06.12",g:"Browns - Bengals",line:39.5,tot:37,h:"-----",a:"+++-+",x:"-----"},
+ {d:"06.12",g:"Saints - Packers",line:43.5,tot:53,h:"-----",a:"+++++",x:"+++++"},
+ {d:"06.12",g:"Buccaneers - Chargers",line:41.5,tot:32,h:"+++++",a:"+++-+",x:"+++++"},
+ {d:"06.12",g:"Giants - 49ers",line:47.5,tot:56,h:"-----",a:"-+++-",x:"-----"},
+ {d:"06.12",g:"Titans - Commanders",line:42.5,tot:47,h:"+++++",a:"++---",x:"-----"},
+ {d:"06.12",g:"Cardinals - Eagles",line:37.5,tot:77,h:"++++-",a:"++-+-",x:"+++++"},
+ {d:"06.12",g:"Broncos - Dolphins",line:36.5,tot:51,h:"+++++",a:"+++-+",x:"+----"},
+ {d:"06.12",g:"Patriots - Bills",line:44.5,tot:50,h:"-+---",a:"-+-+-",x:"--+++"},
+ {d:"06.12",g:"Vikings - Panthers",line:44.5,tot:47,h:"++--+",a:"-++--",x:"--+--"},
+ {d:"06.12",g:"Steelers - Texans",line:36.5,tot:23,h:"+-+--",a:"+++++",x:"++---"},
+ {d:"08.12",g:"Seahawks - Cowboys",line:51.5,tot:46,h:"-----",a:"-----",x:"-----"},
+ {d:"11.12",g:"Patriots - Vikings",line:39.5,tot:19,h:"+++++",a:"+++++",x:"-+---"},
+ {d:"13.12",g:"Browns - Falcons",line:36.5,tot:40,h:"+++++",a:"++++-",x:"+-+++"},
+ {d:"13.12",g:"Ravens - Buccaneers",line:43.5,tot:65,h:"++---",a:"+----",x:"-----"},
+ {d:"13.12",g:"Panthers - Saints",line:45.5,tot:87,h:"++++-",a:"--+--",x:"-----"},
+ {d:"13.12",g:"Dolphins - Bears",line:39.5,tot:52,h:"+++++",a:"++-+-",x:"-++++"},
+ {d:"13.12",g:"Bengals - Chiefs",line:48.5,tot:50,h:"+----",a:"----+",x:"+++++"},
+ {d:"13.12",g:"Jets - Broncos",line:43.5,tot:46,h:"-----",a:"-++-+",x:"++--+"},
+ {d:"13.12",g:"Lions - Titans",line:53.5,tot:55,h:"+++++",a:"--+--",x:"+--+-"},
+ {d:"13.12",g:"Commanders - Texans",line:45.5,tot:41,h:"+----",a:"-----",x:"-+---"},
+ {d:"13.12",g:"Eagles - Colts",line:42.5,tot:27,h:"++++-",a:"+++++",x:"+----"},
+ {d:"13.12",g:"Raiders - Chargers",line:43.5,tot:59,h:"++---",a:"+----",x:"+---+"},
+ {d:"13.12",g:"49ers - Rams",line:46.5,tot:39,h:"++++-",a:"+----",x:"--+-+"},
+ {d:"13.12",g:"Seahawks - Giants",line:39.5,tot:48,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"13.12",g:"Packers - Bills",line:50.5,tot:77,h:"-----",a:"-----",x:"-----"},
+ {d:"15.12",g:"Jaguars - Steelers",line:37.5,tot:36,h:"++++-",a:"++-+-",x:"-+--+"},
+ {d:"18.12",g:"Chargers - 49ers",line:50.5,tot:52,h:"----+",a:"--+--",x:"+-+++"},
+ {d:"19.12",g:"Eagles - Seahawks",line:38.5,tot:42,h:"+---+",a:"++--+",x:"+++++"},
+ {d:"20.12",g:"Bills - Bears",line:56.5,tot:62,h:"-----",a:"-----",x:"-----"},
+ {d:"20.12",g:"Commanders - Falcons",line:43.5,tot:43,h:"+----",a:"+----",x:"--++-"},
+ {d:"20.12",g:"Steelers - Ravens",line:39.5,tot:26,h:"-+--+",a:"+++++",x:"+++++"},
+ {d:"20.12",g:"Panthers - Bengals",line:55.5,tot:65,h:"-++++",a:"-----",x:"--++-"},
+ {d:"20.12",g:"Giants - Browns",line:41.5,tot:34,h:"-++++",a:"+++++",x:"-+---"},
+ {d:"20.12",g:"Packers - Dolphins",line:43.5,tot:35,h:"+++++",a:"+++++",x:"-++++"},
+ {d:"20.12",g:"Texans - Jaguars",line:40.5,tot:26,h:"+--+-",a:"+---+",x:"+++++"},
+ {d:"20.12",g:"Titans - Colts",line:46.5,tot:34,h:"-++++",a:"+--+-",x:"+-+-+"},
+ {d:"20.12",g:"Buccaneers - Saints",line:42.5,tot:52,h:"++++-",a:"--+++",x:"+-+++"},
+ {d:"20.12",g:"Cardinals - Jets",line:43.5,tot:49,h:"++-+-",a:"-+-+-",x:"-----"},
+ {d:"20.12",g:"Rams - Cowboys",line:51.5,tot:53,h:"-----",a:"-----",x:"-+--+"},
+ {d:"20.12",g:"Raiders - Broncos",line:45.5,tot:61,h:"+++-+",a:"---++",x:"-+++-"},
+ {d:"20.12",g:"Vikings - Lions",line:45.5,tot:51,h:"+----",a:"+++++",x:"-----"},
+ {d:"22.12",g:"Chiefs - Patriots",line:37.5,tot:43,h:"++++-",a:"+++++",x:"++---"},
+ {d:"25.12",g:"Eagles - Texans",line:36.5,tot:30,h:"+++++",a:"+++--",x:"+++++"},
+ {d:"25.12",g:"Bears - Packers",line:47.5,tot:40,h:"----+",a:"+----",x:"--+++"},
+ {d:"25.12",g:"Broncos - Bills",line:52.5,tot:44,h:"-----",a:"--++-",x:"+++++"},
+ {d:"26.12",g:"Seahawks - Rams",line:38.5,tot:33,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"26.12",g:"Colts - Bengals",line:53.5,tot:64,h:"-----",a:"-----",x:"-++++"},
+ {d:"27.12",g:"Vikings - Commanders",line:42.5,tot:27,h:"+++-+",a:"++-++",x:"+----"},
+ {d:"27.12",g:"Saints - Cardinals",line:44.5,h:"-+---",a:"+----",x:"-----"},
+ {d:"27.12",g:"Falcons - Buccaneers",line:40.5,h:"+++++",a:"+++++",x:"+++++"},
+ {d:"27.12",g:"Ravens - Browns",line:41.5,h:"+++++",a:"+++-+",x:"-+++-"},
+ {d:"27.12",g:"Steelers - Panthers",line:42.5,h:"--+++",a:"++-+-",x:"+++++"},
+ {d:"27.12",g:"Dolphins - Chargers",line:42.5,h:"+++--",a:"+----",x:"-++++"},
+ {d:"27.12",g:"Jets - Patriots",line:40.5,h:"+++++",a:"+++++",x:"--+-+"},
+ {d:"27.12",g:"Raiders - Titans",line:51.5,h:"-++++",a:"-+++-",x:"++-++"},
+ {d:"27.12",g:"Chiefs - 49ers",line:46.5,h:"-----",a:"-++++",x:"-++++"},
+ {d:"27.12",g:"Cowboys - Jaguars",line:54.5,h:"+++--",a:"----+",x:"-----"},
+ {d:"29.12",g:"Lions - Giants",line:50.5,h:"+++++",a:"-----",x:"-++++"},
+];
+const wrc = p => (p===null||p===undefined||isNaN(p)) ? "mut" : (p>50 ? "pos" : (p<50 ? "neg" : "eq"));
+function hitHtml(){
+  const NAMES=[["h","Дома"],["a","Гости"],["x","Очные"]],
+    CR=["1 · сумма","2 · проход","3 · после ±","4 · после своей","5 · рифма","Σ · вердикт"];
+  const vset = new Set(TOURS.flatMap(t=>t.games.map(g=>g.d+"|"+g.g)));
+  const done = MARKS.filter(m=>vset.has(m.d+"|"+m.g) && m.tot!=null && m.tot!==m.line).map(m=>Object.assign({o:m.tot>m.line?"+":"-"},m));
+  const vd = r => ((r.match(/\+/g)||[]).length>=3) ? "+" : "-";
+  let html = `<h2>Проходимость знаков</h2>
+    <div class="hint" style="text-align:left;margin:0 0 4px">Как часто знак каждого критерия совпал с фактом (тотал выше линии = +). Только по вердиктным матчам · игр в выборке: ${done.length}</div>
+    <div class="hint" style="text-align:left;margin:0 0 8px">1 сумма · 2 проход серии · 3 после противоположной · 4 после своей · 5 рифма · Σ вердикт строки</div>`;
+  NAMES.forEach(([k,nm])=>{
+    const tr = CR.map((c,i)=>{
+      let n=0,w=0,plus=0;
+      done.forEach(m=>{ const mk = i<5 ? m[k][i] : vd(m[k]); n++; if(mk===m.o) w++; if(mk==="+") plus++; });
+      const pc = n ? w/n*100 : null;
+      return `<tr${i===5?' class="tot"':''}><td>${c}</td><td>${n}</td><td>${w}</td>
+        <td class="${wrc(pc)}">${pc===null?"—":Math.round(pc)+"%"}</td>
+        <td class="mut">${n?Math.round(plus/n*100)+"% +":"—"}</td></tr>`; }).join("");
+    html += `<div class="sub" style="margin:10px 0 4px;font-size:12px;letter-spacing:.12em;color:var(--dim);text-transform:uppercase">${nm}</div>
+      <div class="tbl"><table><tr><th>Критерий</th><th>Игр</th><th>Попал</th><th>%</th><th>Голос</th></tr>${tr}</table></div>`;
+  });
+  return html;
+}
+const kpi = (lab,q) => { const n=q.w+q.l, p=n?q.w/n*100:null;
+  return `<div class="kpi"><div class="k">${lab}</div><div class="v ${pcls(p)}">${p===null?"—":p.toFixed(1)+"%"}<small>${n?`${q.w}–${q.l}`:"нет данных"}</small></div></div>`; };
+function pcls(v){ return v===null ? "mut" : (v===50 ? "eq" : (v>50 ? "pos" : "neg")); }
+
+function stat(rows){
+  const done = rows.filter(g => res(g));
+  const w = done.filter(g => res(g) === "W").length;
+  return { n: done.length, w, l: done.length - w, pct: pct(w, done.length) };
+}
+
+function render(){
+  const rows = all();
+  const S = stat(rows);
+  const s30 = stat(rows.filter(g => g.t === "3-0"));
+  const s21 = stat(rows.filter(g => g.t === "2-1"));
+  const pend = rows.filter(g => !res(g)).length;
+  const recent = TOURS.slice(-3).map(t => t.tour);
+
+  // ---- последовательности проходимости ----
+  // Хронологически: старые слева, новые справа.
+  const CAP = 1e9;
+
+  // Тур в NFL растянут на четыре дня, поэтому позиция считается внутри ДНЯ.
+  // Внутри дня карточки всегда идут 2-1 ТБ, 2-1 ТМ, 3-0 ТБ, 3-0 ТМ.
+  // Позиция дня считается по этому же порядку.
+  const rank = g => (g.t === "2-1" ? 0 : 2) + (g.s === "ТБ" ? 0 : 1);
+  const byRank = (x, y) => rank(x) - rank(y);
+
+  const played = all().filter(g => res(g));
+  const byDay = {};
+  played.forEach(g => { (byDay[g.d] = byDay[g.d] || []).push(g); });
+  Object.keys(byDay).forEach(d => byDay[d].sort(byRank));
+  const posRow = idx => Object.keys(byDay).map(d => {
+    const list = byDay[d];
+    const g = idx === "last" ? list[list.length-1] : list[idx];
+    return g ? res(g) : null;
+  });
+
+  const strip = arr => {
+    const a = arr.filter(x => x).slice(-CAP);
+    if(!a.length) return `<div class="st"><span class="none">пусто</span></div>`;
+    return `<div class="st">` + a.map(r =>
+      `<span class="m ${r==="W"?"w":"l"}">${r==="W"?"+":"−"}</span>`).join("") + `</div>`;
+  };
+  const line = (label, arr) => `<div class="sr"><div class="sl">${label}</div>${strip(arr)}</div>`;
+  const mk = arr => arr.filter(x => x).map(r =>
+    `<span class="m ${r==="W"?"w":"l"}">${r==="W"?"+":"−"}</span>`).join("");
+  const sq = defs => `<div class="sq"><div class="sqbox">
+      <div class="sqlabs">${defs.map(d=>`<div class="sqlab">${d[0]}</div>`).join("")}</div>
+      <div class="sqscroll"><div class="sqin">${defs.map(d=>`<div class="sqrow">${mk(d[1])||'<span class="none">пусто</span>'}</div>`).join("")}</div></div>
+    </div><div class="sbar"><div class="sthumb"></div></div></div>`;
+
+  // Внутри дня строка категории читается снизу вверх: карточки идут
+  // 2-1 ТБ → 3-0 ТМ сверху вниз, а в полосу попадают в обратном порядке.
+  const bucket = (t, side) => {
+    const out = [];
+    Object.keys(byDay).forEach(d => {
+      byDay[d].filter(g => g.t===t && g.s===side).reverse().forEach(g => out.push(res(g)));
+    });
+    return out;
+  };
+
+  let h = `
+  <div class="eyebrow"><span>МЕТОД <b>×</b> ТОТАЛЫ</span>
+    <span>${TOURS[TOURS.length-1].label.toUpperCase()}</span></div>
+  <h1>ТРИ <span>СТРОКИ</span></h1>
+  <p class="lead">Собственный метод Сергея, версия для NFL. Три строки голосуют: домашние игры хозяев, выездные игры гостей, очные на поле хозяев. Учёт только по проходимости — банк не ведётся.</p>
+
+  <div class="kpis">${kpi("Всего",S)}
+    <div class="kpi"><div class="k">Дней</div>
+      <div class="v">${new Set(rows.map(g=>g.d)).size}<small>${rows.length} вердиктов</small></div></div>
+    ${kpi("2-1 ТБ",stat(rows.filter(g=>g.t==="2-1"&&g.s==="ТБ")))}${kpi("2-1 ТМ",stat(rows.filter(g=>g.t==="2-1"&&g.s==="ТМ")))}
+    ${kpi("3-0 ТБ",stat(rows.filter(g=>g.t==="3-0"&&g.s==="ТБ")))}${kpi("3-0 ТМ",stat(rows.filter(g=>g.t==="3-0"&&g.s==="ТМ")))}
+  </div>`;
+
+  h += hitHtml();
+
+  // по категориям
+  h += `<h2>По категориям</h2><div class="tbl"><table>
+    <tr><th>Категория</th><th>Игр</th><th>W−L</th><th>%</th></tr>`;
+  [["2-1","ТБ"],["2-1","ТМ"],["3-0","ТБ"],["3-0","ТМ"]].forEach(([t,s])=>{
+    const q = stat(rows.filter(g => g.t===t && g.s===s));
+    h += `<tr><td>${t} · ${s}</td><td>${q.n}</td>
+      <td>${q.n? `${q.w}−${q.l}` : "—"}</td>
+      <td class="${pcls(q.pct)}">${q.pct===null?"—":q.pct+"%"}</td></tr>`;
+  });
+  h += `<tr class="tot"><td>Итого</td><td>${S.n}</td>
+    <td>${S.n? `${S.w}−${S.l}` : "—"}</td>
+    <td class="${pcls(S.pct)}">${S.pct===null?"—":S.pct+"%"}</td></tr>
+    </table></div>`;
+
+  // по дням
+  const dkey = d => { const [a,b] = d.split("."); return b*100 + (+a); };
+  const allDays = [...new Set(rows.map(g=>g.d))].sort((a,b)=>dkey(b)-dkey(a));
+  const MON2 = {"09":"сен","10":"окт","11":"ноя","12":"дек","01":"янв","02":"фев"};
+  h += `<h2>По дням</h2><div class="scroll"><table>
+    <tr><th>Дата</th><th>2-1</th><th>3-0</th><th>Итог</th></tr>`;
+  allDays.forEach(d=>{
+    const [dd,mm] = d.split(".");
+    const lab = `${+dd} ${MON2[mm]||mm}`;
+    const r = rows.filter(x => x.d === d);
+    const q = stat(r);
+    if(!q.n){
+      h += `<tr><td>${lab}</td><td colspan="3" class="mut">ожидание</td></tr>`;
+      return;
+    }
+    const c = tt => { const z = stat(r.filter(x=>x.t===tt)); return z.n? `${z.w}/${z.n}` : "—"; };
+    h += `<tr><td>${lab}</td><td>${c("2-1")}</td><td>${c("3-0")}</td>
+      <td>${q.w}/${q.n}</td></tr>`;
+  });
+  h += `</table></div><div class="hint">игровых дней в логе: ${allDays.length}</div>`;
+
+  // по позиции дня — те же 1-я / 2-я / последняя, что в полосах
+  const posRows = idx => Object.keys(byDay).map(d => {
+    const list = byDay[d];
+    return idx === "last" ? list[list.length-1] : list[idx];
+  }).filter(Boolean);
+  h += `<h2>По позиции дня</h2><div class="scroll"><table>
+    <tr><th>Позиция</th><th>Игр</th><th>W−L</th><th>%</th></tr>`;
+  [["1-я",0],["2-я",1],["последняя","last"]].forEach(([lab,idx])=>{
+    const q = stat(posRows(idx));
+    h += `<tr><td>${lab}</td><td>${q.n}</td>
+      <td>${q.n? `${q.w}−${q.l}` : "—"}</td>
+      <td class="${pcls(q.pct)}">${q.pct===null?"—":q.pct+"%"}</td></tr>`;
+  });
+  h += `</table></div><div class="hint">дни с одним вердиктом попадают и в «1-я», и в «последняя»</div>`;
+
+  h += `
+  <h2>Последовательности</h2>
+  <div class="sub">Позиция дня</div>
+  ${sq([["1-я",posRow(0)],["2-я",posRow(1)],["посл.",posRow("last")]])}
+  <div class="sub">По категориям</div>
+  ${sq([["2-1 ТБ",bucket("2-1","ТБ")],["2-1 ТМ",bucket("2-1","ТМ")],["3-0 ТБ",bucket("3-0","ТБ")],["3-0 ТМ",bucket("3-0","ТМ")]])}`;
+
+  // вердикты — росписью по дням, новые сверху
+  h += `<h2>Вердикты</h2>`;
+  if(!rows.length){
+    h += `<div class="empty">Пока пусто.</div>`;
+  } else {
+    const key = d => { const [a,b] = d.split("."); return b*100 + (+a); };
+    const days = [...new Set(rows.map(g=>g.d))].sort((a,b)=>key(b)-key(a));
+    const MON = {"09":"СЕН","10":"ОКТ","11":"НОЯ","12":"ДЕК","01":"ЯНВ","02":"ФЕВ"};
+    days.forEach((d,di)=>{
+      const [dd,mm] = d.split(".");
+      if(di===3) h += `<div class="sub">Прошлые дни</div><div class="scroll" style="max-height:340px;padding:0 8px 4px">`;
+      h += `<div class="day">${+dd} ${MON[mm]||mm}</div>`;
+      rows.filter(g=>g.d===d).sort(byRank).forEach(g=>{
+        const r = res(g);
+        h += `<div class="v">
+          <div class="tag">${g.t}</div>
+          <div class="gm">${g.ab||g.g}</div>
+          <div class="side">${g.s} ${g.ln}</div>
+          <div class="fact ${r==="W"?"pos":r==="L"?"neg":"mut"}">${g.fact===null||g.fact===undefined?"—":f0(g.fact)}</div>
+          <div class="res ${r==="W"?"pos":r==="L"?"neg":"mut"}">${r||"·"}</div>
+        </div>`;
+      });
+    });
+    if(days.length>3) h += `</div>`;
+  }
+
+  // заметки
+  h += `<h2>Заметки</h2>
+  <div class="note"><span class="lbl">ОТБОР</span>
+    <p>3-0 — все три строки согласны. 2-1 — засчитывается ТОЛЬКО когда совпали строка хозяев и строка очных: строка гостей не учитывает фактор стадиона и в паре не годится.</p></div>
+  <div class="note"><span class="lbl">ЛИНИЯ</span>
+    <p>Плюсы и минусы в истории ставятся против сегодняшней линии, задним числом по всем прошлым играм. Только .5, целые не берём.</p></div>
+  <div class="note"><span class="lbl">ГЛУБИНА</span>
+    <p>Дома и в гостях — минимум 60 матчей, добираются прошлыми сезонами: в NFL за сезон у команды всего 8-9 домашних игр, поэтому 60 уходит примерно на 7 сезонов назад. Очные — только на поле сегодняшних хозяев, потолок 60, но дивизионный соперник приезжает раз в год, а недивизионный раз в 3-4 года, так что до потолка строка не дотягивает и обычно выходит 5-12.</p></div>
+  <div class="note"><span class="lbl">УЧЁТ</span>
+    <p>Вердикт выносится алгоритмом по пяти критериям и заносится сразу, без подтверждения. Считаются все квалифицирующиеся вердикты дня, а не только сыгранная ставка. Банка и ROI здесь нет — только проходимость.</p></div>
+
+  <h2>Пять критериев</h2>
+  <div class="note">
+    <p>Строка: старые знаки слева, свежие справа. Хвост — текущая серия, её знак и длина L. Общее правило «поезд ушёл»: прошлые серии короче L в счёт не идут. Вердикт строки — большинство из пяти голосов, ничьей быть не может.</p>
+  </div>
+  <ol class="rules">
+    <li><b>Суммы.</b> Чего в строке больше — плюсов или минусов. Поровну — голос по текущему знаку.</li>
+    <li><b>Проход длины.</b> Прошлые серии текущего знака длиной не меньше L: чаще шли дальше или вставали ровно на L? Дальше — продолжение, вставали — слом. Поровну или нет прецедента — продолжение.</li>
+    <li><b>После противоположной серии.</b> Серия перед хвостом имеет длину M. Найти прошлые серии противоположного знака ровно длины M и посмотреть, что делала следующая за ними серия текущего знака: уходила дальше L — продолжение, вставала ровно на L — слом. Поровну или нет прецедента — продолжение.</li>
+    <li><b>После такой же серии.</b> Предыдущая серия текущего знака имеет длину N. Найти прошлые серии текущего знака ровно длиной N (если таких нет — длиной не меньше N) и посмотреть, какой длины была следующая серия того же знака. Счёт тот же.</li>
+    <li><b>Рифма.</b> Самый длинный хвостовой блок не короче двух знаков, у которого есть более ранняя копия, целиком помещающаяся в строку и не пересекающаяся с самим хвостом. Голос — знак, шедший сразу за копией. Копий несколько — большинство. Копии нет — по текущему знаку.</li>
+  </ol>`;
+
+  document.getElementById("app").innerHTML = h;
+
+  // полоса прокрутки под каждой таблицей; открываются на последних знаках
+  document.querySelectorAll(".sq").forEach(q => {
+    const sc = q.querySelector(".sqscroll"), bar = q.querySelector(".sbar"),
+          th = q.querySelector(".sthumb");
+    const upd = () => {
+      const vis = sc.clientWidth, tot = sc.scrollWidth, bw = bar.clientWidth;
+      if(tot <= vis + 1){ bar.style.visibility = "hidden"; return; }
+      bar.style.visibility = "visible";
+      const w = Math.max(24, bw * vis / tot);
+      th.style.width = w + "px";
+      th.style.left = ((bw - w) * sc.scrollLeft / (tot - vis)) + "px";
+    };
+    const toX = x => {
+      const r = bar.getBoundingClientRect(), w = th.offsetWidth;
+      const f = Math.min(1, Math.max(0, (x - r.left - w/2) / (r.width - w)));
+      sc.scrollLeft = f * (sc.scrollWidth - sc.clientWidth);
+    };
+    sc.addEventListener("scroll", upd);
+    bar.addEventListener("pointerdown", e => { bar.setPointerCapture(e.pointerId); toX(e.clientX);
+      const mv = ev => toX(ev.clientX);
+      const up = () => { bar.removeEventListener("pointermove", mv); bar.removeEventListener("pointerup", up); };
+      bar.addEventListener("pointermove", mv); bar.addEventListener("pointerup", up); });
+    sc.scrollLeft = sc.scrollWidth;
+    upd();
+    window.addEventListener("resize", () => { upd(); });
+  });
+}
+render();
+</script>
+</body>
+</html>
