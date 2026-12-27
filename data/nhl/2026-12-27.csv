@@ -2205,3 +2205,434 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2026-12-27T22:50:39Z,closing,33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,pinnacle,alternate_totals,Under,6.5,1.76
 2026-12-27T22:50:39Z,closing,33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,pinnacle,alternate_totals,Under,7.0,1.41
 2026-12-27T22:50:39Z,closing,33001d208175dc426f1199592aa64173,2026-12-27T23:10:00Z,Columbus Blue Jackets,Edmonton Oilers,pinnacle,alternate_totals,Under,8.5,1.19
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,h2h,Boston Bruins,,2.64
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,h2h,New Jersey Devils,,1.51
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,spreads,Boston Bruins,1.5,1.68
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,spreads,New Jersey Devils,-1.5,2.24
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,totals,Over,6.5,1.8
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,totals,Under,6.5,2.05
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,h2h_3way,Boston Bruins,,3.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,h2h_3way,New Jersey Devils,,1.85
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,h2h_3way,Draw,,4.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,spreads,Boston Bruins,1.5,1.66
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,spreads,New Jersey Devils,-1.5,2.23
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,totals,Over,6.5,2.02
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,totals,Under,6.5,1.8
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betsson,h2h,Boston Bruins,,2.59
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betsson,h2h,New Jersey Devils,,1.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betsson,spreads,Boston Bruins,1.5,1.65
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betsson,spreads,New Jersey Devils,-1.5,2.25
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,h2h,Boston Bruins,,2.65
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,h2h,New Jersey Devils,,1.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,spreads,Boston Bruins,1.5,1.67
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,spreads,New Jersey Devils,-1.5,2.25
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,totals,Over,6.5,1.77
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betmgm,totals,Under,6.5,2.1
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,h2h,Boston Bruins,,2.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,h2h,New Jersey Devils,,1.52
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,spreads,Boston Bruins,1.5,1.65
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,spreads,New Jersey Devils,-1.5,2.26
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,totals,Over,6.5,1.77
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,totals,Under,6.5,2.06
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,h2h,Boston Bruins,,2.65
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,h2h,New Jersey Devils,,1.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,spreads,Boston Bruins,1.5,1.68
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,spreads,New Jersey Devils,-1.5,2.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,totals,Over,6.5,1.79
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,betrivers,totals,Under,6.5,2.02
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,h2h,Boston Bruins,,2.66
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,h2h,New Jersey Devils,,1.57
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,h2h_lay,Boston Bruins,,2.76
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,h2h_lay,New Jersey Devils,,1.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,spreads,Boston Bruins,1.5,1.68
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,spreads,New Jersey Devils,-1.5,2.34
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,totals,Over,6.5,1.85
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,matchbook,totals,Under,6.5,2.1
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,h2h,Boston Bruins,,2.67
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,h2h,New Jersey Devils,,1.53
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,spreads,Boston Bruins,1.5,1.68
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,spreads,New Jersey Devils,-1.5,2.31
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,totals,Over,6.5,1.81
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,totals,Under,6.5,2.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,h2h,Dallas Stars,,1.74
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,h2h,Montréal Canadiens,,2.14
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,spreads,Dallas Stars,-1.5,3.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,spreads,Montréal Canadiens,1.5,1.41
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,totals,Over,5.5,2.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,totals,Under,5.5,1.77
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,h2h_3way,Dallas Stars,,2.3
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,h2h_3way,Montréal Canadiens,,2.74
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,h2h_3way,Draw,,4.05
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,spreads,Dallas Stars,-1.5,3.07
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,spreads,Montréal Canadiens,1.5,1.38
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,totals,Over,5.5,2.08
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,totals,Under,5.5,1.76
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betsson,h2h,Dallas Stars,,1.75
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betsson,h2h,Montréal Canadiens,,2.08
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betsson,spreads,Dallas Stars,-1.5,2.8
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betsson,spreads,Montréal Canadiens,1.5,1.44
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,h2h,Dallas Stars,,1.74
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,h2h,Montréal Canadiens,,2.15
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,spreads,Dallas Stars,-1.5,3.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,spreads,Montréal Canadiens,1.5,1.4
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,totals,Over,5.5,2.05
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betmgm,totals,Under,5.5,1.77
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,h2h,Dallas Stars,,1.75
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,h2h,Montréal Canadiens,,2.12
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,spreads,Dallas Stars,-1.5,2.98
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,spreads,Montréal Canadiens,1.5,1.4
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,totals,Over,5.5,2.08
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,totals,Under,5.5,1.76
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,h2h,Dallas Stars,,1.83
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,h2h,Montréal Canadiens,,2.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,spreads,Dallas Stars,-1.5,3.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,spreads,Montréal Canadiens,1.5,1.35
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,totals,Over,5.5,2.02
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,betrivers,totals,Under,5.5,1.79
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,h2h,Dallas Stars,,1.82
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,h2h,Montréal Canadiens,,2.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,h2h_lay,Dallas Stars,,1.83
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,h2h_lay,Montréal Canadiens,,2.22
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,spreads,Dallas Stars,-1.5,3.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,spreads,Montréal Canadiens,1.5,1.45
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,totals,Over,5.5,2.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,matchbook,totals,Under,5.5,1.76
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,h2h,Dallas Stars,,1.79
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,h2h,Montréal Canadiens,,2.14
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,spreads,Dallas Stars,-1.5,3.04
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,spreads,Montréal Canadiens,1.5,1.42
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,totals,Over,5.5,2.13
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,totals,Under,5.5,1.79
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,h2h,New York Islanders,,2.64
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,h2h,Ottawa Senators,,1.51
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,spreads,New York Islanders,1.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,spreads,Ottawa Senators,-1.5,2.36
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,totals,Over,5.5,1.87
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,totals,Under,5.5,1.95
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,h2h_3way,New York Islanders,,3.58
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,h2h_3way,Ottawa Senators,,1.87
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,h2h_3way,Draw,,4.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,spreads,New York Islanders,1.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,spreads,Ottawa Senators,-1.5,2.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,totals,Over,5.5,1.85
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,totals,Under,5.5,1.96
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betsson,h2h,New York Islanders,,2.6
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betsson,h2h,Ottawa Senators,,1.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betsson,spreads,New York Islanders,1.5,1.65
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betsson,spreads,Ottawa Senators,-1.5,2.25
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,h2h,New York Islanders,,2.7
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,h2h,Ottawa Senators,,1.48
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,spreads,New York Islanders,1.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,spreads,Ottawa Senators,-1.5,2.35
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,totals,Over,5.5,1.87
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betmgm,totals,Under,5.5,1.95
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,h2h,New York Islanders,,2.68
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,h2h,Ottawa Senators,,1.49
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,spreads,New York Islanders,1.5,1.63
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,spreads,Ottawa Senators,-1.5,2.28
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,totals,Over,5.5,1.88
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,totals,Under,5.5,1.94
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,h2h,New York Islanders,,2.6
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,h2h,Ottawa Senators,,1.53
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,spreads,New York Islanders,1.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,spreads,Ottawa Senators,-1.5,2.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,totals,Over,5.5,1.79
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,betrivers,totals,Under,5.5,2.02
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,h2h,New York Islanders,,2.76
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,h2h,Ottawa Senators,,1.54
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,h2h_lay,New York Islanders,,2.82
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,h2h_lay,Ottawa Senators,,1.57
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,spreads,New York Islanders,1.5,1.66
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,spreads,Ottawa Senators,-1.5,2.4
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,totals,Over,5.5,1.94
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,matchbook,totals,Under,5.5,2.02
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,h2h,New York Islanders,,2.77
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,h2h,Ottawa Senators,,1.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,spreads,New York Islanders,1.5,1.64
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,spreads,Ottawa Senators,-1.5,2.37
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,totals,Over,5.5,1.89
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,totals,Under,5.5,2.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,Boston Bruins,-3.5,14.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,Boston Bruins,-2.5,6.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,Boston Bruins,-1.5,4.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,Boston Bruins,2.5,1.36
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,Boston Bruins,3.5,1.13
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,New Jersey Devils,3.5,1.03
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,New Jersey Devils,2.5,1.11
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,New Jersey Devils,1.5,1.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,New Jersey Devils,-2.5,2.9
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_spreads,New Jersey Devils,-3.5,5.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,3.5,1.08
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,4.5,1.17
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,5.5,1.47
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,7.5,2.65
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,8.5,3.45
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Over,9.5,6.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,3.5,7.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,4.5,4.9
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,5.5,2.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,7.5,1.43
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,8.5,1.28
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,draftkings,alternate_totals,Under,9.5,1.11
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,Boston Bruins,-1.5,4.8
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,Boston Bruins,2.5,1.36
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,Boston Bruins,1.5,1.66
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,Boston Bruins,-2.5,6.7
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,New Jersey Devils,1.5,1.19
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,New Jersey Devils,-2.5,3.18
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,New Jersey Devils,-1.5,2.23
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_spreads,New Jersey Devils,2.5,1.11
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,5.5,1.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,7.5,2.78
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,6.5,2.02
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,4.5,1.25
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,8.5,4.3
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Over,3.5,1.08
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,5.5,2.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,7.5,1.45
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,6.5,1.8
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,4.5,4.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,8.5,1.22
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,coolbet,alternate_totals,Under,3.5,8.1
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,1.5,1.64
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,2.5,1.34
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,3.5,1.12
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,4.5,1.03
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,-1.5,4.7
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,-2.5,7.8
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,-3.5,18.5
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,Boston Bruins,-4.5,56.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,1.5,1.17
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,2.5,1.08
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,3.5,1.02
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,-1.5,2.22
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,-2.5,3.1
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,-3.5,6.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,-4.5,14.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_spreads,New Jersey Devils,-5.5,33.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,2.5,1.01
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,3.5,1.07
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,4.5,1.14
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,5.5,1.47
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,6.5,1.77
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,7.5,2.76
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,8.5,3.7
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,9.5,7.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,10.5,10.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,11.5,21.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Over,12.5,39.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,2.5,37.0
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,3.5,8.6
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,4.5,5.3
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,5.5,2.62
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,6.5,2.04
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,7.5,1.43
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,8.5,1.26
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,9.5,1.09
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,10.5,1.06
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,11.5,1.02
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,fanduel,alternate_totals,Under,12.5,1.01
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,Boston Bruins,1.5,1.68
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,Boston Bruins,-2.5,7.15
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,Boston Bruins,-1.5,4.75
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,Boston Bruins,2.5,1.38
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,New Jersey Devils,-1.5,2.31
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,New Jersey Devils,2.5,1.11
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,New Jersey Devils,1.5,1.2
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_spreads,New Jersey Devils,-2.5,3.15
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,6.5,1.81
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,5.5,1.51
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,6.0,1.61
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,7.0,2.3
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,7.5,2.88
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Over,9.5,7.44
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,6.5,2.1
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,5.5,2.67
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,6.0,2.4
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,7.0,1.66
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,7.5,1.45
+2026-12-27T23:50:39Z,closing,183d00f3b95fd677662f3e82848834a2,2026-12-28T00:10:00Z,New Jersey Devils,Boston Bruins,pinnacle,alternate_totals,Under,9.5,1.11
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Dallas Stars,-3.5,9.5
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Dallas Stars,-2.5,4.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Dallas Stars,1.5,1.29
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Dallas Stars,2.5,1.14
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Dallas Stars,3.5,1.04
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Montréal Canadiens,3.5,1.06
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Montréal Canadiens,2.5,1.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Montréal Canadiens,-1.5,3.35
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Montréal Canadiens,-2.5,5.25
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_spreads,Montréal Canadiens,-3.5,12.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,3.5,1.21
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,4.5,1.37
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,6.5,2.55
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,7.5,4.7
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,8.5,6.5
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Over,9.5,15.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,3.5,4.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,4.5,2.85
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,6.5,1.44
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,7.5,1.17
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,8.5,1.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,draftkings,alternate_totals,Under,9.5,1.03
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Dallas Stars,1.5,1.28
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Dallas Stars,-2.5,4.9
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Dallas Stars,-1.5,3.07
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Dallas Stars,2.5,1.13
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Montréal Canadiens,-1.5,3.7
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Montréal Canadiens,2.5,1.18
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Montréal Canadiens,1.5,1.38
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_spreads,Montréal Canadiens,-2.5,6.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Over,3.5,1.22
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Over,4.5,1.56
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Over,6.5,3.18
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Over,5.5,2.08
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Over,7.5,4.9
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Under,3.5,4.3
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Under,4.5,2.45
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Under,6.5,1.36
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Under,5.5,1.76
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,coolbet,alternate_totals,Under,7.5,1.18
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,1.5,1.25
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,2.5,1.12
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,3.5,1.03
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,-1.5,2.92
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,-2.5,4.7
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,-3.5,11.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Dallas Stars,-4.5,27.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,1.5,1.38
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,2.5,1.17
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,3.5,1.05
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,-1.5,3.8
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,-2.5,6.2
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,-3.5,15.6
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_spreads,Montréal Canadiens,-4.5,51.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,2.5,1.03
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,3.5,1.18
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,4.5,1.34
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,5.5,2.06
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,6.5,2.66
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,7.5,5.1
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,8.5,7.4
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,9.5,16.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Over,10.5,27.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,2.5,15.0
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,3.5,4.6
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,4.5,3.15
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,5.5,1.75
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,6.5,1.47
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,7.5,1.15
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,8.5,1.07
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,9.5,1.03
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,fanduel,alternate_totals,Under,10.5,1.02
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Dallas Stars,-1.5,3.04
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Dallas Stars,-2.5,4.44
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Dallas Stars,1.5,1.29
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Dallas Stars,2.5,1.16
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Montréal Canadiens,1.5,1.42
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Montréal Canadiens,2.5,1.22
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Montréal Canadiens,-1.5,3.74
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_spreads,Montréal Canadiens,-2.5,5.56
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,5.5,2.13
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,4.5,1.38
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,5.0,1.6
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,6.0,2.45
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,6.5,2.72
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Over,8.5,7.52
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,5.5,1.79
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,4.5,3.18
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,5.0,2.42
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,6.0,1.59
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,6.5,1.49
+2026-12-27T23:50:39Z,closing,bb2c0783274699f4f7bed41279165089,2026-12-28T00:10:00Z,Montréal Canadiens,Dallas Stars,pinnacle,alternate_totals,Under,8.5,1.11
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,New York Islanders,3.5,1.11
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,New York Islanders,2.5,1.31
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,New York Islanders,-1.5,4.2
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,New York Islanders,-2.5,6.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,New York Islanders,-3.5,15.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,Ottawa Senators,-3.5,6.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,Ottawa Senators,-2.5,3.15
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,Ottawa Senators,1.5,1.2
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,Ottawa Senators,2.5,1.1
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_spreads,Ottawa Senators,3.5,1.03
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,3.5,1.15
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,4.5,1.29
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,6.5,2.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,7.5,4.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,8.5,5.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Over,9.5,11.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,3.5,5.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,4.5,3.35
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,6.5,1.56
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,7.5,1.22
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,8.5,1.13
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,draftkings,alternate_totals,Under,9.5,1.04
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,New York Islanders,1.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,New York Islanders,2.5,1.33
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,New York Islanders,-1.5,5.1
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,Ottawa Senators,-1.5,2.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,Ottawa Senators,-2.5,3.35
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_spreads,Ottawa Senators,1.5,1.17
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,6.5,2.67
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,5.5,1.85
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,4.5,1.43
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,3.5,1.16
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,7.5,4.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Over,8.5,6.7
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,6.5,1.48
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,5.5,1.96
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,4.5,2.85
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,3.5,5.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,7.5,1.25
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,coolbet,alternate_totals,Under,8.5,1.11
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,1.5,1.63
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,2.5,1.32
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,3.5,1.09
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,4.5,1.03
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,-1.5,5.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,-2.5,8.9
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,-3.5,23.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,New York Islanders,-4.5,66.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,1.5,1.15
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,2.5,1.07
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,-1.5,2.24
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,-2.5,3.25
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,-3.5,7.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,-4.5,16.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_spreads,Ottawa Senators,-5.5,39.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,3.5,1.14
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,4.5,1.29
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,5.5,1.85
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,6.5,2.4
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,7.5,4.4
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,8.5,6.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,9.5,14.4
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,10.5,20.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Over,11.5,50.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,2.5,19.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,3.5,5.3
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,4.5,3.5
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,5.5,1.93
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,6.5,1.56
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,7.5,1.18
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,8.5,1.11
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,9.5,1.03
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,fanduel,alternate_totals,Under,10.5,1.02
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,New York Islanders,1.5,1.64
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,New York Islanders,2.5,1.35
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,New York Islanders,-1.5,5.17
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,Ottawa Senators,-1.5,2.37
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,Ottawa Senators,-2.5,3.31
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_spreads,Ottawa Senators,1.5,1.17
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,5.5,1.89
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,4.5,1.29
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,5.0,1.44
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,6.0,2.11
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,6.5,2.37
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Over,8.5,5.93
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,5.5,2.0
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,4.5,3.77
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,5.0,2.92
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,6.0,1.77
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,6.5,1.62
+2026-12-27T23:50:39Z,closing,fd30e84081191d7299710432b3f7ca7b,2026-12-28T00:10:00Z,New York Islanders,Ottawa Senators,pinnacle,alternate_totals,Under,8.5,1.15
