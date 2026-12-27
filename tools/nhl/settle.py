@@ -13,11 +13,16 @@ def settle(html,day,results_csv,mov_txt):
     names=set(); [names.update([r[3],r[4]]) for r in res]
     i=html.index('{d:"%s"'%day); j=html.find('\n{d:"',i+5); j=len(html) if j<0 else j
     seg=html[i:j]; out=[]
+    MON=['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек']
+    dd,mm=day.split(); import datetime as _d
+    d0=_d.date(2028,MON.index(mm)+1,int(dd)); okd={(d0+_d.timedelta(k)).strftime('%m-%d') for k in (0,1)}
     for g in re.split(r'(?=\n \{g:")',seg):
         m=re.match(r'\n \{g:"([^"]+) - ([^"]+)"',g)
         if not m or 'sc:"' in g: out.append(g); continue
         H=full_of(m.group(1),names); A=full_of(m.group(2),names)
-        r=[x for x in res if x[3]==H and x[4]==A][-1]; hs,as_=int(r[5]),int(r[6])
+        rr=[x for x in res if x[3]==H and x[4]==A and x[2][5:10] in okd]
+        if not rr: out.append(g); continue
+        r=rr[-1]; hs,as_=int(r[5]),int(r[6])
         mb=blocks.get('%s - %s'%(H,A),'')
         g=re.sub(r'(t:"[^"]*", )',r'\1sc:"%d:%d", '%(hs,as_),g,count=1)
         def fix(mm):
