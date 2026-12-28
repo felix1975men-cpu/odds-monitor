@@ -1,8 +1,5 @@
-import re,sys,glob; sys.path.insert(0,'/home/claude/w')
+import re,sys,glob
 from v import verdict
-meth=open('/mnt/user-data/outputs/nhl-totals-method.html',encoding='utf-8').read()
-MK={}
-for d,g,h,a,x in re.findall(r'\{d:"([^"]+)",g:"([^"]+)",line:[\d.]+,(?:tot:\d+,)?h:"([^"]+)",a:"([^"]+)",x:"([^"]+)"\}',meth): MK[(d,g)]=(h,a,x)
 def parse(t):
     t=re.sub(r'\n\(\d/\d\)\n\n','\n',t)
     out=[]
@@ -17,6 +14,9 @@ def parse(t):
         out.append((f'{codes[0]} - {codes[1]}',line,rows))
     return out
 if __name__=='__main__':
+    meth=open('docs/nhl/method.html',encoding='utf-8').read()
+    MK={}
+    for d,g,h,a,x in re.findall(r'\{d:"([^"]+)",g:"([^"]+)",line:[\d.]+,(?:tot:\d+,)?h:"([^"]+)",a:"([^"]+)",x:"([^"]+)"\}',meth): MK[(d,g)]=(h,a,x)
     ok=bad=0
     for f in glob.glob('/mnt/user-data/uploads/*attachment.txt'):
         t=open(f,encoding='utf-8').read()

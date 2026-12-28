@@ -45,7 +45,7 @@ def digest(text):
         H,A=m.group(1),m.group(2); d={'H':H,'A':A,'ml':{},'T':{},'F':{}}
         for line in b.split('\n')[1:]:
             line=line.strip()
-            mm=re.match(r'(T|F)? ?(.+?): ([\d.]+) \((\w+)[^)]*\) \| (?:fair ([\d.]+)\s+([+-][\d.]+)%)?',line)
+            mm=re.match(r'(?:(T|F) )?(.+?): ([\d.]+) \((\w+)[^)]*\) \| (?:fair ([\d.]+)\s+([+-][\d.]+)%)?',line)
             if not mm: continue
             k,name,pr,bk,fair,gap=mm.groups(); pr=float(pr); fair=float(fair) if fair else None
             if k=='T':

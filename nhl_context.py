@@ -21,6 +21,7 @@ import urllib.request
 import urllib.parse
 import urllib.error
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 
 BASE = "https://api-web.nhle.com/v1"
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
@@ -277,7 +278,9 @@ def rest_info(team, games, kickoff):
         pd = datetime.strptime(prev["gameDate"], "%Y-%m-%d").replace(tzinfo=timezone.utc)
     except Exception:
         return None, False, 0
-    days = (kickoff.date() - pd.date()).days
+    # gameDate — дата по восточному времени США, а kickoff в UTC: без перевода
+    # матчи после 00:00 UTC получали лишний день отдыха и теряли бэк-ту-бэк
+    days = (kickoff.astimezone(ZoneInfo("America/New_York")).date() - pd.date()).days
     b2b = days <= 1
     trip = 0
     for g in reversed(done):
