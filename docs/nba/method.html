@@ -512,11 +512,14 @@ const DAYS = [
     {home:'Dallas Mavericks', away:'Phoenix Suns', line:222.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'++-+-',v:'+'}, x:{c:'+++++',v:'+'}, total:226, res:'win'}
   ]},
   {d:'2026-12-27', v:[
-    {home:'Cleveland Cavaliers', away:'Washington Wizards', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'-+++-',v:'+'}, total:null, res:'pending'},
-    {home:'San Antonio Spurs', away:'Atlanta Hawks', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Golden State Warriors', away:'Minnesota Timberwolves', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Los Angeles Clippers', away:'Philadelphia 76ers', line:220.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+--++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Los Angeles Lakers', away:'Memphis Grizzlies', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'}
+    {home:'Cleveland Cavaliers', away:'Washington Wizards', line:228.5, cat:'3-0 ТБ', q:true, h:{c:'+-+-+',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'-+++-',v:'+'}, total:227, res:'loss'},
+    {home:'San Antonio Spurs', away:'Atlanta Hawks', line:219.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:228, res:'win'},
+    {home:'Golden State Warriors', away:'Minnesota Timberwolves', line:225.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:209, res:'loss'},
+    {home:'Los Angeles Clippers', away:'Philadelphia 76ers', line:220.5, cat:'3-0 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'+--++',v:'+'}, x:{c:'+++++',v:'+'}, total:236, res:'win'},
+    {home:'Los Angeles Lakers', away:'Memphis Grizzlies', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:208, res:'loss'}
+  ]},
+  {d:'2026-12-28', v:[
+    {home:'Denver Nuggets', away:'Minnesota Timberwolves', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'-++++',v:'+'}, total:null, res:'pending'}
   ]}
 ];
 
@@ -869,11 +872,12 @@ const MARKS=[
   {d:"26 дек",g:"UTAH - IND",line:232.5,tot:232,h:"+++++",a:"--+--",x:"-++++"},
   {d:"26 дек",g:"ORL - TOR",line:215.5,tot:178,h:"+++++",a:"++-++",x:"-++++"},
   {d:"26 дек",g:"DAL - PHX",line:222.5,tot:226,h:"++-+-",a:"++-+-",x:"+++++"},
-  {d:"27 дек",g:"CLE - WSH",line:228.5,h:"+-+-+",a:"+++-+",x:"-+++-"},
-  {d:"27 дек",g:"SA - ATL",line:219.5,h:"+++++",a:"+++++",x:"+++++"},
-  {d:"27 дек",g:"GS - MIN",line:225.5,h:"+++--",a:"++++-",x:"+++++"},
-  {d:"27 дек",g:"LAC - PHI",line:220.5,h:"++-+-",a:"+--++",x:"+++++"},
-  {d:"27 дек",g:"LAL - MEM",line:221.5,h:"+++++",a:"++++-",x:"+++++"}
+  {d:"27 дек",g:"CLE - WSH",line:228.5,tot:227,h:"+-+-+",a:"+++-+",x:"-+++-"},
+  {d:"27 дек",g:"SA - ATL",line:219.5,tot:228,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"27 дек",g:"GS - MIN",line:225.5,tot:209,h:"+++--",a:"++++-",x:"+++++"},
+  {d:"27 дек",g:"LAC - PHI",line:220.5,tot:236,h:"++-+-",a:"+--++",x:"+++++"},
+  {d:"27 дек",g:"LAL - MEM",line:221.5,tot:208,h:"+++++",a:"++++-",x:"+++++"},
+  {d:"28 дек",g:"DEN - MIN",line:229.5,h:"++++-",a:"+----",x:"-++++"}
 ];
 const wrc=p=>(p===null||p===undefined||isNaN(p))?"":p>50?"pos":p<50?"neg":"neu";
 (function(){
