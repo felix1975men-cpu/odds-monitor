@@ -28,6 +28,7 @@ import urllib.request
 import urllib.parse
 import urllib.error
 from datetime import datetime, timezone, timedelta
+from zoneinfo import ZoneInfo
 
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/basketball/nba"
 
@@ -330,6 +331,12 @@ def split_line(label, pf, pa, used, from_prev):
     return "    %s: набрано %.1f, пропущено %.1f за игру (%s)" % (label, pf, pa, src)
 
 
+def us_date(t):
+    """Игровая дата по восточному времени США: по UTC вечерние матчи
+    попадают то на одни сутки, то на другие, и бэк-ту-бэк теряется."""
+    return t.astimezone(ZoneInfo("America/New_York")).date()
+
+
 def rest_info(tid, kickoff, now):
     """Дни отдыха, бэк-ту-бэк, игры за последние 4 дня, длина выезда.
 
@@ -342,9 +349,9 @@ def rest_info(tid, kickoff, now):
         done = [r for r in merged(tid, season_year(now) - 1, (2, 3, 5)) if r["done"]]
     if not done:
         return None, False, 0, 0
-    days = (kickoff.date() - done[-1]["t"].date()).days
+    days = (us_date(kickoff) - us_date(done[-1]["t"])).days
     b2b = days <= 1
-    in4 = 1 + sum(1 for r in done if 0 <= (kickoff.date() - r["t"].date()).days <= 3)
+    in4 = 1 + sum(1 for r in done if 0 <= (us_date(kickoff) - us_date(r["t"])).days <= 3)
     trip = 0
     for r in reversed(done):
         if not r["home"]:
