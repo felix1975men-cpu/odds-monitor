@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Отчёты агентов</title>
+<style>
+body{margin:0;background:#0d1117;color:#e6edf3;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;font-size:16px;line-height:1.45}
+.wrap{max-width:640px;margin:0 auto;padding:16px 10px 40px}
+h1{font-size:22px;font-weight:600;margin:4px 0 12px}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top a{color:#8b949e;text-decoration:none;font-size:15px}
+.tabs{display:flex;gap:8px;margin-bottom:14px;position:sticky;top:0;background:#0d1117;padding:8px 0;z-index:2}
+.tabs button{flex:1;font-size:16px;padding:11px 4px;border-radius:8px;border:1px solid #30363d;background:#21262d;color:#e6edf3}
+.tabs button.on.nhl{background:#1f3a5f;border-color:#58a6ff}.tabs button.on.nba{background:#5a3412;border-color:#f0883e}.tabs button.on.nfl{background:#1b4426;border-color:#3fb950}
+details{background:#161b22;border:1px solid #30363d;border-radius:10px;margin-bottom:10px}
+summary{padding:13px 14px;font-weight:600;font-size:16px;cursor:pointer;list-style:none;display:flex;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary span{color:#8b949e;font-weight:400;font-size:14px}
+.body{padding:0 12px 14px;overflow-wrap:anywhere}
+.body h1,.body h2,.body h3{font-size:17px;margin:12px 0 6px}
+.body p{margin:6px 0}.body ul,.body ol{margin:6px 0;padding-left:22px}
+.body code{background:#21262d;border-radius:4px;padding:0 2px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13px}
+.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}
+.body table{border-collapse:collapse;font-size:13px;white-space:nowrap}
+.body th,.body td{border:1px solid #30363d;padding:4px 4px;text-align:left}
+.body th{background:#21262d}
+.body a{color:#58a6ff}
+.empty{color:#8b949e;padding:20px 4px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="top"><h1>Отчёты агентов</h1><a href="index.html">← Журналы</a></div>
+<div class="tabs">
+<button class="nhl" data-s="nhl">НХЛ</button><button class="nba" data-s="nba">НБА</button><button class="nfl" data-s="nfl">НФЛ</button>
+</div>
+<div id="list"></div>
+</div>
+<script>
+const MON=['янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function inline(s){
+  s=esc(s);
+  s=s.replace(/`([^`]+)`/g,'<code>$1</code>');
+  s=s.replace(/\*\*([^*]+)\*\*/g,'<b>$1</b>');
+  s=s.replace(/(https?:\/\/[^\s)<]+)/g,'<a href="$1">$1</a>');
+  return s;
+}
+function md(t){
+  const L=t.split('\n');let h='',i=0;
+  while(i<L.length){
+    const l=L[i];
+    if(/^\s*\|/.test(l)){
+      const rows=[];while(i<L.length&&/^\s*\|/.test(L[i])){rows.push(L[i]);i++}
+      let o='<div class="tw"><table>';
+      rows.forEach((r,k)=>{
+        if(/^\s*\|[\s:|-]+\|\s*$/.test(r))return;
+        const c=r.trim().replace(/^\||\|$/g,'').split('|');
+        const tag=k===0?'th':'td';
+        o+='<tr>'+c.map(x=>'<'+tag+'>'+inline(x.trim())+'</'+tag+'>').join('')+'</tr>';
+      });
+      h+=o+'</table></div>';continue;
+    }
+    if(/^\s*[-*•] /.test(l)){let o='<ul>';while(i<L.length&&/^\s*[-*•] /.test(L[i])){o+='<li>'+inline(L[i].replace(/^\s*[-*•] /,''))+'</li>';i++}h+=o+'</ul>';continue}
+    if(/^\s*\d+[.)] /.test(l)){let o='<ol>';while(i<L.length&&/^\s*\d+[.)] /.test(L[i])){o+='<li>'+inline(L[i].replace(/^\s*\d+[.)] /,''))+'</li>';i++}h+=o+'</ol>';continue}
+    const m=l.match(/^(#{1,3}) (.*)/);
+    if(m){h+='<h3>'+inline(m[2])+'</h3>';i++;continue}
+    if(l.trim())h+='<p>'+inline(l)+'</p>';
+    i++;
+  }
+  return h;
+}
+function label(d){const p=d.split('-');return (+p[2])+' '+MON[+p[1]-1]}
+async function show(s){
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.toggle('on',b.dataset.s===s));
+  history.replaceState(null,'','#'+s);
+  const box=document.getElementById('list');box.innerHTML='<div class="empty">Загрузка…</div>';
+  let data=[];
+  try{const r=await fetch(s+'/reports.json?'+Date.now(),{cache:'no-store'});if(r.ok)data=await r.json()}catch(e){}
+  if(!data.length){box.innerHTML='<div class="empty">Отчётов пока нет. Первый появится после следующего запуска агента.</div>';return}
+  box.innerHTML=data.map((r,k)=>'<details'+(k===0?' open':'')+'><summary>'+label(r.date)+'<span>сохранён '+(r.saved_utc||'').slice(11)+' UTC</span></summary><div class="body">'+md(r.text)+'</div></details>').join('');
+}
+document.querySelectorAll('.tabs button').forEach(b=>b.onclick=()=>show(b.dataset.s));
+const h=location.hash.slice(1);show(['nhl','nba','nfl'].includes(h)?h:'nhl');
+</script>
+</body>
+</html>
