@@ -292,7 +292,7 @@ const TOURS = [
     { d:"27.12", ab:"PIT - CAR", g:"Steelers - Panthers", t:"3-0", s:"ТБ", ln:42.5, fact:22, rows:"дома + · гости + · очные +" },
     { d:"27.12", ab:"LV - TEN", g:"Raiders - Titans", t:"3-0", s:"ТБ", ln:51.5, fact:26, rows:"дома + · гости + · очные +" },
     { d:"27.12", ab:"NO - ARI", g:"Saints - Cardinals", t:"3-0", s:"ТМ", ln:44.5, fact:57, rows:"дома − · гости − · очные −" },
-    { d:"29.12", ab:"DET - NYG", g:"Lions - Giants", t:"2-1", s:"ТБ", ln:50.5, fact:null, rows:"дома + · гости − · очные +" },
+    { d:"29.12", ab:"DET - NYG", g:"Lions - Giants", t:"2-1", s:"ТБ", ln:50.5, fact:27, rows:"дома + · гости − · очные +" },
   ]},
   { tour:17, label:"Тур 17", games:[
     { d:"01.01", ab:"CIN - BAL", g:"Bengals - Ravens", t:"3-0", s:"ТМ", ln:51.5, fact:null, rows:"дома − · гости − · очные −" },
@@ -491,7 +491,7 @@ const MARKS = [
  {d:"27.12",g:"Raiders - Titans",line:51.5,tot:26,h:"-++++",a:"-+++-",x:"++-++"},
  {d:"27.12",g:"Chiefs - 49ers",line:46.5,tot:29,h:"-----",a:"-++++",x:"-++++"},
  {d:"27.12",g:"Cowboys - Jaguars",line:54.5,tot:54,h:"+++--",a:"----+",x:"-----"},
- {d:"29.12",g:"Lions - Giants",line:50.5,h:"+++++",a:"-----",x:"-++++"},
+ {d:"29.12",g:"Lions - Giants",line:50.5,tot:27,h:"+++++",a:"-----",x:"-++++"},
  {d:"01.01",g:"Bengals - Ravens",line:51.5,h:"-----",a:"-----",x:"---++"},
 ];
 const wrc = p => (p===null||p===undefined||isNaN(p)) ? "mut" : (p>50 ? "pos" : (p<50 ? "neg" : "eq"));
