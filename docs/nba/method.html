@@ -521,7 +521,17 @@ const DAYS = [
     {home:'Los Angeles Lakers', away:'Memphis Grizzlies', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++++-',v:'+'}, x:{c:'+++++',v:'+'}, total:208, res:'loss'}
   ]},
   {d:'2026-12-28', v:[
-    {home:'Denver Nuggets', away:'Minnesota Timberwolves', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'-++++',v:'+'}, total:null, res:'pending'}
+    {home:'Denver Nuggets', away:'Minnesota Timberwolves', line:229.5, cat:'2-1 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'-++++',v:'+'}, total:214, res:'loss'}
+  ]},
+  {d:'2026-12-29', v:[
+    {home:'Charlotte Hornets', away:'Orlando Magic', line:204.5, cat:'2-1 ТБ', q:true, h:{c:'++-++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Indiana Pacers', away:'Los Angeles Clippers', line:224.5, cat:'2-1 ТБ', q:true, h:{c:'++-+-',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Memphis Grizzlies', away:'San Antonio Spurs', line:217.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'-++-+',v:'+'}, total:null, res:'pending'},
+    {home:'Atlanta Hawks', away:'Chicago Bulls', line:232.5, cat:'3-0 ТБ', q:true, h:{c:'-+-++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'++++-',v:'+'}, total:null, res:'pending'},
+    {home:'Portland Trail Blazers', away:'Brooklyn Nets', line:221.5, cat:'3-0 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Sacramento Kings', away:'Philadelphia 76ers', line:227.5, cat:'3-0 ТБ', q:true, h:{c:'+++-+',v:'+'}, a:{c:'-++++',v:'+'}, x:{c:'-++-+',v:'+'}, total:null, res:'pending'},
+    {home:'Dallas Mavericks', away:'Miami Heat', line:232.5, cat:'3-0 ТМ', q:true, h:{c:'---++',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'-----',v:'-'}, total:null, res:'pending'},
+    {home:'Los Angeles Lakers', away:'Houston Rockets', line:226.5, cat:'3-0 ТМ', q:true, h:{c:'+----',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'----+',v:'-'}, total:null, res:'pending'}
   ]}
 ];
 
@@ -879,7 +889,15 @@ const MARKS=[
   {d:"27 дек",g:"GS - MIN",line:225.5,tot:209,h:"+++--",a:"++++-",x:"+++++"},
   {d:"27 дек",g:"LAC - PHI",line:220.5,tot:236,h:"++-+-",a:"+--++",x:"+++++"},
   {d:"27 дек",g:"LAL - MEM",line:221.5,tot:208,h:"+++++",a:"++++-",x:"+++++"},
-  {d:"28 дек",g:"DEN - MIN",line:229.5,h:"++++-",a:"+----",x:"-++++"}
+  {d:"28 дек",g:"DEN - MIN",line:229.5,tot:214,h:"++++-",a:"+----",x:"-++++"},
+  {d:"29 дек",g:"ATL - CHI",line:232.5,h:"-+-++",a:"+++++",x:"++++-"},
+  {d:"29 дек",g:"CHA - ORL",line:204.5,h:"++-++",a:"+----",x:"+++++"},
+  {d:"29 дек",g:"IND - LAC",line:224.5,h:"++-+-",a:"-----",x:"+++++"},
+  {d:"29 дек",g:"DAL - MIA",line:232.5,h:"---++",a:"+----",x:"-----"},
+  {d:"29 дек",g:"MEM - SA",line:217.5,h:"+++++",a:"+----",x:"-++-+"},
+  {d:"29 дек",g:"POR - BKN",line:221.5,h:"+++--",a:"-++++",x:"+++++"},
+  {d:"29 дек",g:"SAC - PHI",line:227.5,h:"+++-+",a:"-++++",x:"-++-+"},
+  {d:"29 дек",g:"LAL - HOU",line:226.5,h:"+----",a:"-----",x:"----+"}
 ];
 const wrc=p=>(p===null||p===undefined||isNaN(p))?"":p>50?"pos":p<50?"neg":"neu";
 (function(){
