@@ -93,7 +93,10 @@ th{font-size:11.5px}
 body{font-variant-numeric:tabular-nums}
 /* phone: enlarge everything */
 @media (max-width:640px){html{-webkit-text-size-adjust:100%;text-size-adjust:100%}body{padding-left:6px!important;padding-right:6px!important}.wrap{zoom:1.15}th,td{padding-left:4px!important;padding-right:4px!important}.tbl:has(th:nth-child(6)){zoom:.88}}
+html.phone body{padding-left:6px!important;padding-right:6px!important}html.phone .wrap{zoom:1.15}html.phone th,html.phone td{padding-left:4px!important;padding-right:4px!important}html.phone .tbl:has(th:nth-child(6)){zoom:.88}
 </style>
+<script>(function(){var d=document.documentElement,sw=Math.min(screen.width,screen.height);if(sw<700&&window.innerWidth>sw*1.3){d.classList.add("phone");d.style.zoom=window.innerWidth/sw}})();</script>
+
 
 <div class="wrap">
   <div>
