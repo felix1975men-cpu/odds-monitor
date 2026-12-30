@@ -3,8 +3,10 @@ const fs=require('fs');process.chdir(require('path').join(__dirname,'../../docs/
 const O=JSON.parse(fs.readFileSync('/tmp/nfl_r.json','utf8')).filter(o=>!o.wk||o.wk===tour);const q=JSON.stringify;
 const entry=o=>`  {g:${q(o.g)}, t:${q(o.t)}, sc:"", pw:${o.pw}, mk:${o.mk}, pt:${o.pt},\n   why:${q(o.why)},\n   p:[${o.p.map(x=>`[${q(x[0])},${q(x[1])},null,null,""]`).join(',')}]},\n`;
 let e=fs.readFileSync('edge.html','utf8');
-for(const o of O){const i=e.indexOf('  {g:'+q(o.g)+', t:'+q(o.t)+', sc:""');if(i>=0){const j=e.indexOf(']]},\n',i)+5;e=e.slice(0,i)+e.slice(j).replace(/^\n/,'');}}
 const h=`{ tour:${tour}, label:"Тур ${tour}", anchored:true, games:[\n`;
+// прежние незакрытые записи этих матчей в туре удаляются без сверки времени: начало матча может сдвинуться
+for(const o of O)for(;;){const a=e.indexOf(h);if(a<0)break;const b=e.indexOf('  ]},\n',a);const m=e.slice(a,b).match(new RegExp('  \\{g:'+q(o.g)+', t:"[^"]*", sc:""'));if(!m)break;
+ const i=a+m.index;const j=e.indexOf(']]},\n',i)+5;e=e.slice(0,i)+e.slice(j).replace(/^\n/,'');}
 if(e.indexOf(h)<0){const end=e.lastIndexOf('  ]},\n];');e=e.slice(0,end)+'  ]},\n  '+h+'  ]},\n'+e.slice(end+'  ]},\n'.length);}
 {const a=e.indexOf(h);const b=e.indexOf('  ]},\n',a);e=e.slice(0,b)+'\n'+O.map(entry).join('\n')+e.slice(b);}
 e=e.replace(/\n\n\n+/g,'\n\n');fs.writeFileSync('edge.html',e);
