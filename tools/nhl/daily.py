@@ -21,8 +21,13 @@ def merged_results(path):
             f.write(open(f2, encoding='utf-8').read().rstrip('\n') + '\n')
 
 def label_from_context(text):
-    m = re.search(r'\((\d\d)\.(\d\d) \d\d:\d\d UTC\)', text)
-    return '%d %s' % (int(m.group(1)), MON[int(m.group(2)) - 1]) if m else None
+    # матчи 00:00-05:59 UTC относятся к предыдущему игровому дню
+    from datetime import date, timedelta
+    m = re.search(r'\((\d\d)\.(\d\d) (\d\d):\d\d UTC\)', text)
+    if not m: return None
+    d = date(2028, int(m.group(2)), int(m.group(1)))
+    if int(m.group(3)) < 6: d -= timedelta(days=1)
+    return '%d %s' % (d.day, MON[d.month - 1])
 
 def read_notes(date):
     p = 'notes/nhl/%s.md' % date

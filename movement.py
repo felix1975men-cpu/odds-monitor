@@ -26,6 +26,7 @@ import os
 import csv
 import urllib.request
 import urllib.parse
+import urllib.error
 from collections import defaultdict, Counter
 from datetime import datetime, timezone, timedelta
 
@@ -57,12 +58,23 @@ def tg_send(text):
         "text": text[:4000],
         "disable_web_page_preview": "true",
     }).encode()
-    try:
-        urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
-    except Exception as e:
-        # раньше ошибка глушилась и job оставался зелёным при пустом телеграме
-        print("Telegram send failed: %s" % e)
-        raise
+    # обрыв соединения с Telegram (Errno 104) бывает разовым: до 5 попыток
+    import time
+    last = None
+    for attempt in range(1, 6):
+        try:
+            urllib.request.urlopen(urllib.request.Request(url, data=data), timeout=30).read()
+            return
+        except urllib.error.HTTPError as e:
+            last = e
+            if 400 <= e.code < 500:
+                break
+        except Exception as e:
+            last = e
+        print("Telegram attempt %d failed: %s" % (attempt, last))
+        time.sleep(10 * attempt)
+    print("Telegram send failed: %s" % last)
+    raise last
 
 
 def load_rows(sport):

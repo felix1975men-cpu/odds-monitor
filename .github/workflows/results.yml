@@ -50,6 +50,7 @@ jobs:
         run: python movement.py
 
       - name: Commit results
+        if: ${{ !cancelled() }}
         run: |
           git config user.name "odds-bot"
           git config user.email "odds-bot@users.noreply.github.com"
