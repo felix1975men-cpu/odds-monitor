@@ -1221,3 +1221,582 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2026-12-31T15:09:13Z,scheduled,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,matchbook,spreads,New York Rangers,1.5,1.49
 2026-12-31T15:09:13Z,scheduled,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,matchbook,totals,Over,5.5,1.83
 2026-12-31T15:09:13Z,scheduled,a2c4b2d6dca9176a28784f7708b9082d,2027-01-01T02:10:00Z,Dallas Stars,New York Rangers,matchbook,totals,Under,5.5,2.08
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,h2h,Carolina Hurricanes,,1.38
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,h2h,Detroit Red Wings,,3.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,spreads,Carolina Hurricanes,-1.5,1.95
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,spreads,Detroit Red Wings,1.5,1.87
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,totals,Over,6.5,2.05
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,totals,Under,6.5,1.8
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,h2h_3way,Carolina Hurricanes,,1.67
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,h2h_3way,Detroit Red Wings,,4.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,h2h_3way,Draw,,4.7
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,spreads,Carolina Hurricanes,-1.5,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,spreads,Detroit Red Wings,1.5,1.89
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,totals,Over,5.5,1.66
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,totals,Under,5.5,2.23
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betsson,h2h,Carolina Hurricanes,,1.37
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betsson,h2h,Detroit Red Wings,,3.1
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betsson,spreads,Carolina Hurricanes,-1.5,1.95
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betsson,spreads,Detroit Red Wings,1.5,1.85
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,h2h,Carolina Hurricanes,,1.36
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,h2h,Detroit Red Wings,,3.3
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,spreads,Carolina Hurricanes,-1.5,1.88
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,spreads,Detroit Red Wings,1.5,1.91
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,totals,Over,6.5,2.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betrivers,totals,Under,6.5,1.8
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,h2h,Carolina Hurricanes,,1.33
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,h2h,Detroit Red Wings,,3.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,spreads,Carolina Hurricanes,-1.5,1.87
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,spreads,Detroit Red Wings,1.5,1.95
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,totals,Over,6.0,1.83
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,betmgm,totals,Under,6.0,2.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,h2h,Carolina Hurricanes,,1.36
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,h2h,Detroit Red Wings,,3.2
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,spreads,Carolina Hurricanes,-1.5,1.95
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,spreads,Detroit Red Wings,1.5,1.87
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,totals,Over,6.5,2.08
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,totals,Under,6.5,1.76
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,h2h,Carolina Hurricanes,,1.42
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,h2h,Detroit Red Wings,,3.3
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,h2h_lay,Carolina Hurricanes,,1.44
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,h2h_lay,Detroit Red Wings,,3.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,spreads,Carolina Hurricanes,-1.5,2.04
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,spreads,Detroit Red Wings,1.5,1.93
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,totals,Over,6.5,2.2
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,matchbook,totals,Under,6.5,1.79
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,h2h,Carolina Hurricanes,,1.37
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,h2h,Detroit Red Wings,,3.37
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,spreads,Carolina Hurricanes,-1.5,1.97
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,spreads,Detroit Red Wings,1.5,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,totals,Over,6.0,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,totals,Under,6.0,1.97
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,h2h,Columbus Blue Jackets,,1.93
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,h2h,Washington Capitals,,1.89
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,spreads,Columbus Blue Jackets,1.5,1.4
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,spreads,Washington Capitals,-1.5,3.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,totals,Over,6.5,1.82
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,totals,Under,6.5,2.02
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,h2h_3way,Columbus Blue Jackets,,2.5
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,h2h_3way,Washington Capitals,,2.42
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,h2h_3way,Draw,,4.3
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,spreads,Columbus Blue Jackets,1.5,1.39
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,spreads,Washington Capitals,-1.5,3.03
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,totals,Over,6.5,2.17
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,totals,Under,6.5,1.7
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,h2h,Columbus Blue Jackets,,1.95
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,h2h,Washington Capitals,,1.88
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,spreads,Columbus Blue Jackets,1.5,1.36
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,spreads,Washington Capitals,-1.5,3.1
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,totals,Over,6.5,1.82
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betrivers,totals,Under,6.5,1.97
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betsson,h2h,Columbus Blue Jackets,,1.94
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betsson,h2h,Washington Capitals,,1.86
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betsson,spreads,Columbus Blue Jackets,1.5,1.4
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betsson,spreads,Washington Capitals,-1.5,2.95
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,h2h,Columbus Blue Jackets,,1.95
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,h2h,Washington Capitals,,1.87
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,spreads,Columbus Blue Jackets,1.5,1.4
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,spreads,Washington Capitals,-1.5,3.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,totals,Over,6.5,1.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,betmgm,totals,Under,6.5,2.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,h2h,Columbus Blue Jackets,,1.95
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,h2h,Washington Capitals,,1.88
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,spreads,Columbus Blue Jackets,1.5,1.38
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,spreads,Washington Capitals,-1.5,3.1
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,totals,Over,6.5,1.83
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,totals,Under,6.5,1.98
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,h2h,Columbus Blue Jackets,,2.08
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,h2h,Washington Capitals,,1.91
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,h2h_lay,Columbus Blue Jackets,,2.1
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,h2h_lay,Washington Capitals,,1.92
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,spreads,Columbus Blue Jackets,1.5,1.42
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,spreads,Washington Capitals,-1.5,3.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,totals,Over,6.5,1.83
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,matchbook,totals,Under,6.5,2.14
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,h2h,Columbus Blue Jackets,,2.01
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,h2h,Washington Capitals,,1.89
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,spreads,Columbus Blue Jackets,1.5,1.41
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,spreads,Washington Capitals,-1.5,3.11
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,totals,Over,6.5,1.81
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,totals,Under,6.5,2.09
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,h2h,Montréal Canadiens,,1.89
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,h2h,Tampa Bay Lightning,,1.93
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,spreads,Montréal Canadiens,-1.5,3.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,spreads,Tampa Bay Lightning,1.5,1.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,totals,Over,5.5,1.87
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,totals,Under,5.5,1.95
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,h2h_3way,Montréal Canadiens,,2.45
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,h2h_3way,Tampa Bay Lightning,,2.57
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,h2h_3way,Draw,,4.05
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,spreads,Montréal Canadiens,1.5,1.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,spreads,Tampa Bay Lightning,-1.5,3.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,totals,Over,5.5,1.93
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,totals,Under,5.5,1.88
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betsson,h2h,Montréal Canadiens,,1.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betsson,h2h,Tampa Bay Lightning,,1.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betsson,spreads,Montréal Canadiens,1.5,1.4
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betsson,spreads,Tampa Bay Lightning,-1.5,2.95
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,h2h,Montréal Canadiens,,1.81
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,h2h,Tampa Bay Lightning,,2.04
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,spreads,Montréal Canadiens,1.5,1.28
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,spreads,Tampa Bay Lightning,-1.5,3.65
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,totals,Over,5.5,1.88
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betrivers,totals,Under,5.5,1.92
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,h2h,Montréal Canadiens,,1.91
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,h2h,Tampa Bay Lightning,,1.91
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,spreads,Montréal Canadiens,1.5,1.36
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,spreads,Tampa Bay Lightning,-1.5,3.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,totals,Over,5.5,1.87
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,betmgm,totals,Under,5.5,1.95
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,h2h,Montréal Canadiens,,1.94
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,h2h,Tampa Bay Lightning,,1.88
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,spreads,Montréal Canadiens,1.5,1.32
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,spreads,Tampa Bay Lightning,-1.5,3.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,totals,Over,5.5,1.87
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,totals,Under,5.5,1.95
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,h2h,Montréal Canadiens,,1.99
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,h2h,Tampa Bay Lightning,,1.95
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,h2h_lay,Montréal Canadiens,,2.06
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,h2h_lay,Tampa Bay Lightning,,2.02
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,spreads,Montréal Canadiens,-1.5,3.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,spreads,Tampa Bay Lightning,1.5,1.36
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,totals,Over,5.5,1.92
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,matchbook,totals,Under,5.5,2.02
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,h2h,Montréal Canadiens,,1.97
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,h2h,Tampa Bay Lightning,,1.93
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,spreads,Montréal Canadiens,1.5,1.38
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,spreads,Tampa Bay Lightning,-1.5,3.27
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,totals,Over,5.5,1.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,totals,Under,5.5,1.99
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,h2h,Ottawa Senators,,1.49
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,h2h,Pittsburgh Penguins,,2.7
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,spreads,Ottawa Senators,-1.5,2.24
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,spreads,Pittsburgh Penguins,1.5,1.68
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,totals,Over,6.5,2.05
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,totals,Under,6.5,1.8
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,h2h_3way,Ottawa Senators,,1.82
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,h2h_3way,Pittsburgh Penguins,,3.6
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,h2h_3way,Draw,,4.5
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,spreads,Ottawa Senators,-1.5,2.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,spreads,Pittsburgh Penguins,1.5,1.68
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,totals,Over,5.5,1.66
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,totals,Under,5.5,2.23
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betsson,h2h,Ottawa Senators,,1.48
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betsson,h2h,Pittsburgh Penguins,,2.65
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betsson,spreads,Ottawa Senators,-1.5,2.25
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betsson,spreads,Pittsburgh Penguins,1.5,1.65
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,h2h,Ottawa Senators,,1.48
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,h2h,Pittsburgh Penguins,,2.7
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,spreads,Ottawa Senators,-1.5,2.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,spreads,Pittsburgh Penguins,1.5,1.69
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,totals,Over,6.0,1.83
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betmgm,totals,Under,6.0,2.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,h2h,Ottawa Senators,,1.5
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,h2h,Pittsburgh Penguins,,2.65
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,spreads,Ottawa Senators,-1.5,2.23
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,spreads,Pittsburgh Penguins,1.5,1.65
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,totals,Over,6.5,2.02
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,betrivers,totals,Under,6.5,1.8
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,h2h,Ottawa Senators,,1.48
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,h2h,Pittsburgh Penguins,,2.72
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,spreads,Ottawa Senators,-1.5,2.22
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,spreads,Pittsburgh Penguins,1.5,1.68
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,totals,Over,6.5,2.06
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,totals,Under,6.5,1.77
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,h2h,Ottawa Senators,,1.52
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,h2h,Pittsburgh Penguins,,2.86
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,h2h_lay,Ottawa Senators,,1.54
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,h2h_lay,Pittsburgh Penguins,,2.92
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,spreads,Ottawa Senators,-1.5,2.26
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,spreads,Pittsburgh Penguins,1.5,1.74
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,totals,Over,6.5,2.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,matchbook,totals,Under,6.5,1.8
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,h2h,Ottawa Senators,,1.51
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,h2h,Pittsburgh Penguins,,2.76
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,spreads,Ottawa Senators,-1.5,2.25
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,spreads,Pittsburgh Penguins,1.5,1.71
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,totals,Over,6.0,1.89
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,totals,Under,6.0,1.99
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Carolina Hurricanes,-3.5,4.6
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Carolina Hurricanes,-2.5,2.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Carolina Hurricanes,1.5,1.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Carolina Hurricanes,2.5,1.07
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Carolina Hurricanes,3.5,1.02
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Detroit Red Wings,3.5,1.17
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Detroit Red Wings,2.5,1.49
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Detroit Red Wings,-1.5,5.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Detroit Red Wings,-2.5,8.5
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_spreads,Detroit Red Wings,-3.5,19.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,3.5,1.11
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,4.5,1.22
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,5.5,1.61
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,7.5,3.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,8.5,4.3
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Over,9.5,8.5
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,3.5,6.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,4.5,3.9
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,5.5,2.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,7.5,1.31
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,8.5,1.19
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,draftkings,alternate_totals,Under,9.5,1.07
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Carolina Hurricanes,-1.5,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Carolina Hurricanes,-2.5,2.67
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Carolina Hurricanes,1.5,1.12
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Detroit Red Wings,1.5,1.89
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Detroit Red Wings,2.5,1.48
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_spreads,Detroit Red Wings,-1.5,6.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,5.5,1.66
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,4.5,1.34
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,6.5,2.33
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,3.5,1.12
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,8.5,5.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Over,7.5,3.35
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,5.5,2.23
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,4.5,3.3
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,6.5,1.61
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,3.5,6.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,8.5,1.16
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,coolbet,alternate_totals,Under,7.5,1.33
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,1.5,1.12
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,2.5,1.06
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-1.5,1.93
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-2.5,2.6
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-3.5,5.1
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-4.5,11.2
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-5.5,22.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Carolina Hurricanes,-6.5,56.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,1.5,1.85
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,2.5,1.48
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,3.5,1.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,4.5,1.05
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,-1.5,6.1
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,-2.5,10.4
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_spreads,Detroit Red Wings,-3.5,25.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,3.5,1.1
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,4.5,1.21
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,5.5,1.64
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,6.5,2.04
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,7.5,3.5
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,8.5,5.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,9.5,9.8
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,10.5,14.6
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,11.5,35.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Over,12.5,66.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,2.5,24.0
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,3.5,6.8
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,4.5,4.2
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,5.5,2.22
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,6.5,1.75
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,7.5,1.29
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,8.5,1.15
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,9.5,1.06
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,10.5,1.03
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,fanduel,alternate_totals,Under,11.5,1.01
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Carolina Hurricanes,-1.5,1.97
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Carolina Hurricanes,-2.5,2.64
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Carolina Hurricanes,1.5,1.13
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Detroit Red Wings,1.5,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Detroit Red Wings,2.5,1.51
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_spreads,Detroit Red Wings,-1.5,6.33
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,6.0,1.92
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,5.0,1.34
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,5.5,1.71
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,6.5,2.14
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,7.0,2.99
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Over,8.5,5.07
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,6.0,1.97
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,5.0,3.43
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,5.5,2.2
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,6.5,1.75
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,7.0,1.42
+2026-12-31T18:51:00Z,closing,9a7c53c18b811a8aff90aaea0aff9b3f,2026-12-31T19:10:00Z,Detroit Red Wings,Carolina Hurricanes,pinnacle,alternate_totals,Under,8.5,1.19
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Columbus Blue Jackets,3.5,1.06
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Columbus Blue Jackets,2.5,1.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Columbus Blue Jackets,-1.5,2.75
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Columbus Blue Jackets,-2.5,3.95
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Columbus Blue Jackets,-3.5,8.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Washington Capitals,-3.5,9.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Washington Capitals,-2.5,4.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Washington Capitals,1.5,1.4
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Washington Capitals,2.5,1.22
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_spreads,Washington Capitals,3.5,1.07
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,3.5,1.08
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,4.5,1.15
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,5.5,1.47
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,7.5,2.65
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,8.5,3.45
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Over,9.5,6.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,3.5,7.5
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,4.5,4.9
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,5.5,2.5
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,7.5,1.43
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,8.5,1.27
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,draftkings,alternate_totals,Under,9.5,1.11
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Columbus Blue Jackets,1.5,1.39
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Columbus Blue Jackets,-2.5,4.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Columbus Blue Jackets,2.5,1.21
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Columbus Blue Jackets,-1.5,3.25
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Washington Capitals,-1.5,3.03
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Washington Capitals,2.5,1.19
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Washington Capitals,-2.5,4.5
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_spreads,Washington Capitals,1.5,1.35
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,4.5,1.3
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,8.5,4.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,6.5,2.17
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,7.5,3.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,5.5,1.58
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Over,3.5,1.08
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,4.5,3.55
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,8.5,1.19
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,6.5,1.7
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,7.5,1.38
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,5.5,2.41
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,coolbet,alternate_totals,Under,3.5,8.1
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,1.5,1.36
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,2.5,1.18
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,3.5,1.06
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,-1.5,3.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,-2.5,4.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,-3.5,10.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,-4.5,25.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Columbus Blue Jackets,-5.5,66.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,1.5,1.32
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,2.5,1.17
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,3.5,1.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,-1.5,3.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,-2.5,4.6
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,-3.5,10.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,-4.5,25.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_spreads,Washington Capitals,-5.5,66.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,2.5,1.01
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,3.5,1.08
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,4.5,1.15
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,5.5,1.51
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,6.5,1.82
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,7.5,2.92
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,8.5,3.9
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,9.5,7.8
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,10.5,11.6
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,11.5,26.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Over,12.5,47.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,2.5,32.0
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,3.5,8.2
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,4.5,5.3
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,5.5,2.52
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,6.5,1.96
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,7.5,1.38
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,8.5,1.23
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,9.5,1.08
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,10.5,1.05
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,11.5,1.02
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,fanduel,alternate_totals,Under,12.5,1.01
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Columbus Blue Jackets,1.5,1.41
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Columbus Blue Jackets,2.5,1.22
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Columbus Blue Jackets,-1.5,3.31
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Columbus Blue Jackets,-2.5,4.88
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Washington Capitals,-1.5,3.11
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Washington Capitals,-2.5,4.42
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Washington Capitals,1.5,1.35
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_spreads,Washington Capitals,2.5,1.19
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,6.5,1.81
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,5.5,1.51
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,6.0,1.61
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,7.0,2.33
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,7.5,2.92
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Over,9.5,7.76
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,6.5,2.09
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,5.5,2.65
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,6.0,2.39
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,7.0,1.65
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,7.5,1.44
+2026-12-31T18:51:00Z,closing,b99000fb6de5782563a48e05c5a88e8c,2026-12-31T19:10:00Z,Columbus Blue Jackets,Washington Capitals,pinnacle,alternate_totals,Under,9.5,1.1
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Montréal Canadiens,-3.5,10.5
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Montréal Canadiens,-2.5,4.6
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Montréal Canadiens,1.5,1.36
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Montréal Canadiens,2.5,1.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Montréal Canadiens,3.5,1.06
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Tampa Bay Lightning,3.5,1.06
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Tampa Bay Lightning,2.5,1.17
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Tampa Bay Lightning,-1.5,2.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Tampa Bay Lightning,-2.5,4.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_spreads,Tampa Bay Lightning,-3.5,9.5
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,3.5,1.17
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,4.5,1.29
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,6.5,2.25
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,7.5,3.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,8.5,5.25
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Over,9.5,11.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,3.5,4.8
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,4.5,3.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,6.5,1.56
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,7.5,1.22
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,8.5,1.14
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,draftkings,alternate_totals,Under,9.5,1.05
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Montréal Canadiens,1.5,1.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Montréal Canadiens,-1.5,3.45
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Montréal Canadiens,2.5,1.16
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Montréal Canadiens,-2.5,5.1
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Tampa Bay Lightning,-1.5,3.35
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Tampa Bay Lightning,1.5,1.33
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Tampa Bay Lightning,-2.5,5.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_spreads,Tampa Bay Lightning,2.5,1.17
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,3.5,1.18
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,5.5,1.93
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,6.5,2.8
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,7.5,4.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,4.5,1.47
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Over,8.5,7.5
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,3.5,4.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,5.5,1.88
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,6.5,1.44
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,7.5,1.22
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,4.5,2.7
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,coolbet,alternate_totals,Under,8.5,1.09
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,1.5,1.32
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,2.5,1.15
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,3.5,1.05
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,-1.5,3.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,-2.5,5.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,-3.5,12.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Montréal Canadiens,-4.5,33.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,1.5,1.31
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,2.5,1.14
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,3.5,1.04
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,-1.5,3.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,-2.5,5.1
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,-3.5,12.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_spreads,Tampa Bay Lightning,-4.5,32.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,3.5,1.13
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,4.5,1.26
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,5.5,1.85
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,6.5,2.38
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,7.5,4.3
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,8.5,6.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,9.5,14.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,10.5,20.5
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Over,11.5,56.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,2.5,19.0
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,3.5,5.6
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,4.5,3.7
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,5.5,1.94
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,6.5,1.57
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,7.5,1.21
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,8.5,1.12
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,9.5,1.03
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,fanduel,alternate_totals,Under,10.5,1.02
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Montréal Canadiens,1.5,1.38
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Montréal Canadiens,-2.5,5.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Montréal Canadiens,-1.5,3.46
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Montréal Canadiens,2.5,1.2
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Tampa Bay Lightning,-1.5,3.27
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Tampa Bay Lightning,2.5,1.17
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Tampa Bay Lightning,1.5,1.32
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_spreads,Tampa Bay Lightning,-2.5,4.66
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,5.5,1.9
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,4.5,1.29
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,5.0,1.44
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,6.0,2.14
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,6.5,2.39
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Over,8.5,5.91
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,5.5,1.99
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,4.5,3.75
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,5.0,2.89
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,6.0,1.75
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,6.5,1.61
+2026-12-31T18:51:00Z,closing,302ea8c3354a7e856039f838aeeeaaf9,2026-12-31T19:10:00Z,Tampa Bay Lightning,Montréal Canadiens,pinnacle,alternate_totals,Under,8.5,1.15
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Ottawa Senators,3.5,1.02
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Ottawa Senators,2.5,1.09
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Ottawa Senators,1.5,1.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Ottawa Senators,-2.5,2.95
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Ottawa Senators,-3.5,5.75
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Pittsburgh Penguins,-3.5,16.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Pittsburgh Penguins,-2.5,7.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Pittsburgh Penguins,-1.5,4.5
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Pittsburgh Penguins,2.5,1.35
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_spreads,Pittsburgh Penguins,3.5,1.12
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,3.5,1.11
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,4.5,1.22
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,5.5,1.62
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,7.5,3.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,8.5,4.3
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Over,9.5,8.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,3.5,6.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,4.5,3.95
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,5.5,2.15
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,7.5,1.31
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,8.5,1.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,draftkings,alternate_totals,Under,9.5,1.07
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Ottawa Senators,-2.5,3.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Ottawa Senators,-1.5,2.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Ottawa Senators,1.5,1.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Ottawa Senators,2.5,1.09
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Pittsburgh Penguins,2.5,1.36
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Pittsburgh Penguins,1.5,1.68
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Pittsburgh Penguins,-1.5,4.9
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_spreads,Pittsburgh Penguins,-2.5,7.5
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,4.5,1.34
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,7.5,3.42
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,8.5,5.5
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,5.5,1.66
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,3.5,1.12
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Over,6.5,2.33
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,4.5,3.3
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,7.5,1.32
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,8.5,1.15
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,5.5,2.23
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,3.5,6.4
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,coolbet,alternate_totals,Under,6.5,1.61
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,1.5,1.15
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,2.5,1.07
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,-1.5,2.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,-2.5,3.1
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,-3.5,6.3
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,-4.5,14.2
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Ottawa Senators,-5.5,30.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,1.5,1.67
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,2.5,1.34
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,3.5,1.11
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,4.5,1.03
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,-1.5,5.1
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,-2.5,8.7
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_spreads,Pittsburgh Penguins,-3.5,21.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,2.5,1.02
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,3.5,1.1
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,4.5,1.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,5.5,1.65
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,6.5,2.04
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,7.5,3.45
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,8.5,4.9
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,9.5,9.8
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,10.5,15.6
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Over,11.5,41.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,2.5,25.0
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,3.5,6.8
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,4.5,4.4
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,5.5,2.22
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,6.5,1.76
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,7.5,1.29
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,8.5,1.17
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,9.5,1.06
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,10.5,1.03
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,fanduel,alternate_totals,Under,11.5,1.01
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Ottawa Senators,-1.5,2.25
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Ottawa Senators,1.5,1.18
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Ottawa Senators,-2.5,3.12
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Pittsburgh Penguins,1.5,1.71
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Pittsburgh Penguins,-1.5,5.05
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_spreads,Pittsburgh Penguins,2.5,1.38
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,6.0,1.89
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,5.0,1.33
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,5.5,1.69
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,6.5,2.13
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,7.0,2.93
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Over,8.5,4.99
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,6.0,1.99
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,5.0,3.47
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,5.5,2.24
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,6.5,1.76
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,7.0,1.43
+2026-12-31T18:51:00Z,closing,66a76c7f11627c9a53b23b6e705da200,2026-12-31T19:10:00Z,Ottawa Senators,Pittsburgh Penguins,pinnacle,alternate_totals,Under,8.5,1.19
