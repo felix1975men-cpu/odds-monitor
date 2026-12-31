@@ -297,6 +297,11 @@ const TOURS = [
   { tour:17, label:"Тур 17", games:[
     { d:"01.01", ab:"CIN - BAL", g:"Bengals - Ravens", t:"3-0", s:"ТМ", ln:51.5, fact:null, rows:"дома − · гости − · очные −" },
     { d:"03.01", ab:"LAC - KC", g:"Chargers - Chiefs", t:"2-1", s:"ТБ", ln:43.5, fact:null, rows:"дома + · гости − · очные +" },
+    { d:"03.01", ab:"ATL - NO", g:"Falcons - Saints", t:"2-1", s:"ТБ", ln:45.5, fact:null, rows:"дома + · гости − · очные +" },
+    { d:"03.01", ab:"MIA - BUF", g:"Dolphins - Bills", t:"2-1", s:"ТМ", ln:43.5, fact:null, rows:"дома − · гости + · очные −" },
+    { d:"03.01", ab:"TEN - PIT", g:"Titans - Steelers", t:"3-0", s:"ТБ", ln:38.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"03.01", ab:"SF - PHI", g:"49ers - Eagles", t:"3-0", s:"ТБ", ln:41.5, fact:null, rows:"дома + · гости + · очные +" },
+    { d:"04.01", ab:"NE - DEN", g:"Patriots - Broncos", t:"2-1", s:"ТБ", ln:38.5, fact:null, rows:"дома + · гости − · очные +" },
   ]},
 ];
 
@@ -496,6 +501,18 @@ const MARKS = [
  {d:"01.01",g:"Bengals - Ravens",line:51.5,h:"-----",a:"-----",x:"---++"},
  {d:"02.01",g:"Jaguars - Commanders",line:43.5,h:"++-+-",a:"+----",x:"-----"},
  {d:"03.01",g:"Chargers - Chiefs",line:43.5,h:"+++++",a:"++---",x:"-++++"},
+ {d:"03.01",g:"Falcons - Saints",line:45.5,h:"-++++",a:"-----",x:"-+++-"},
+ {d:"03.01",g:"Dolphins - Bills",line:43.5,h:"+----",a:"++++-",x:"-+--+"},
+ {d:"03.01",g:"Panthers - Seahawks",line:45.5,h:"++++-",a:"-++-+",x:"-----"},
+ {d:"03.01",g:"Browns - Colts",line:41.5,h:"-----",a:"+----",x:"+-++-"},
+ {d:"03.01",g:"Cowboys - Giants",line:53.5,h:"+++++",a:"-----",x:"-+-+-"},
+ {d:"03.01",g:"Buccaneers - Rams",line:40.5,h:"+++++",a:"+---+",x:"---+-"},
+ {d:"03.01",g:"Jets - Vikings",line:38.5,h:"++---",a:"++---",x:"+++++"},
+ {d:"03.01",g:"Titans - Steelers",line:38.5,h:"++-++",a:"+++-+",x:"+++++"},
+ {d:"03.01",g:"Cardinals - Raiders",line:46.5,h:"+++++",a:"---+-",x:"+----"},
+ {d:"03.01",g:"Bears - Lions",line:50.5,h:"-----",a:"---+-",x:"-++++"},
+ {d:"03.01",g:"49ers - Eagles",line:41.5,h:"+++-+",a:"+++++",x:"+++++"},
+ {d:"04.01",g:"Patriots - Broncos",line:38.5,h:"+++++",a:"+----",x:"++--+"},
 ];
 const wrc = p => (p===null||p===undefined||isNaN(p)) ? "mut" : (p>50 ? "pos" : (p<50 ? "neg" : "eq"));
 function hitHtml(){
