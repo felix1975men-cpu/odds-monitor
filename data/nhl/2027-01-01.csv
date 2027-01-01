@@ -1372,3 +1372,489 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2027-01-01T20:50:02Z,closing,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,alternate_totals,Under,6.5,1.82
 2027-01-01T20:50:02Z,closing,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,alternate_totals,Under,7.0,1.46
 2027-01-01T20:50:02Z,closing,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,alternate_totals,Under,8.5,1.2
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,h2h,Anaheim Ducks,,2.24
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,h2h,New Jersey Devils,,1.68
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,spreads,Anaheim Ducks,1.5,1.51
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,spreads,New Jersey Devils,-1.5,2.64
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,totals,Over,6.5,1.74
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,draftkings,totals,Under,6.5,2.14
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,h2h_3way,Anaheim Ducks,,2.8
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,h2h_3way,New Jersey Devils,,2.1
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,h2h_3way,Draw,,4.35
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,spreads,Anaheim Ducks,0.5,1.75
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,spreads,New Jersey Devils,-0.5,2.05
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,totals,Over,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,coolbet,totals,Under,6.5,1.85
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,h2h,Anaheim Ducks,,2.25
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,h2h,New Jersey Devils,,1.67
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,spreads,Anaheim Ducks,1.5,1.52
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,spreads,New Jersey Devils,-1.5,2.68
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,totals,Over,6.5,1.77
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,fanduel,totals,Under,6.5,2.06
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,h2h,Anaheim Ducks,,2.18
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,h2h,New Jersey Devils,,1.69
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,spreads,Anaheim Ducks,1.5,1.5
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,spreads,New Jersey Devils,-1.5,2.65
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,totals,Over,6.5,1.77
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,betmgm,totals,Under,6.5,2.05
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,h2h,Anaheim Ducks,,2.25
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,h2h,New Jersey Devils,,1.72
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,spreads,Anaheim Ducks,1.5,1.52
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,spreads,New Jersey Devils,-1.5,2.68
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,totals,Over,6.5,1.75
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,pinnacle,totals,Under,6.5,2.19
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,h2h,Anaheim Ducks,,2.28
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,h2h,New Jersey Devils,,1.71
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,h2h_lay,Anaheim Ducks,,2.42
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,h2h_lay,New Jersey Devils,,1.78
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,spreads,Anaheim Ducks,-1.5,3.5
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,spreads,New Jersey Devils,1.5,1.24
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,totals,Over,7.5,2.58
+2027-01-01T21:09:15Z,scheduled,5ee4c90ae3b0e36645afdfc5b4e6ce29,2027-01-01T21:10:00Z,Anaheim Ducks,New Jersey Devils,matchbook,totals,Under,7.5,1.38
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,h2h,Philadelphia Flyers,,1.98
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,h2h,San Jose Sharks,,1.85
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,spreads,Philadelphia Flyers,1.5,1.39
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,spreads,San Jose Sharks,-1.5,3.1
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,totals,Over,6.5,2.02
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,draftkings,totals,Under,6.5,1.82
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,h2h_3way,Philadelphia Flyers,,2.6
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,h2h_3way,San Jose Sharks,,2.35
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,spreads,Philadelphia Flyers,1.5,1.38
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,spreads,San Jose Sharks,-1.5,3.07
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,totals,Over,5.5,1.65
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,coolbet,totals,Under,5.5,2.25
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,h2h,Philadelphia Flyers,,2.0
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,h2h,San Jose Sharks,,1.83
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,spreads,Philadelphia Flyers,1.5,1.38
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,spreads,San Jose Sharks,-1.5,3.05
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,fanduel,totals,Under,6.5,1.75
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,h2h,Philadelphia Flyers,,2.0
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,h2h,San Jose Sharks,,1.83
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,spreads,Philadelphia Flyers,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,spreads,San Jose Sharks,-1.5,3.0
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,totals,Over,6.0,1.83
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,betmgm,totals,Under,6.0,2.0
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,h2h,Philadelphia Flyers,,2.04
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,h2h,San Jose Sharks,,1.81
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,h2h_lay,Philadelphia Flyers,,2.22
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,h2h_lay,San Jose Sharks,,1.96
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,spreads,Philadelphia Flyers,1.5,1.39
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,spreads,San Jose Sharks,-1.5,2.24
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,totals,Over,5.5,1.52
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,matchbook,totals,Under,5.5,2.04
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,h2h,Philadelphia Flyers,,2.05
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,h2h,San Jose Sharks,,1.86
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,spreads,Philadelphia Flyers,1.5,1.41
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,spreads,San Jose Sharks,-1.5,3.1
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,totals,Over,6.0,1.85
+2027-01-01T21:09:15Z,scheduled,641e60c8f48f57a221fc315cb5330534,2027-01-01T21:10:00Z,San Jose Sharks,Philadelphia Flyers,pinnacle,totals,Under,6.0,2.05
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,h2h,Minnesota Wild,,1.43
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,h2h,Pittsburgh Penguins,,2.9
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,spreads,Minnesota Wild,-1.5,2.1
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,spreads,Pittsburgh Penguins,1.5,1.77
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,totals,Over,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,draftkings,totals,Under,6.5,1.89
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,h2h_3way,Minnesota Wild,,1.73
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,h2h_3way,Pittsburgh Penguins,,3.95
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,h2h_3way,Draw,,4.6
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,spreads,Minnesota Wild,-1.5,2.08
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,spreads,Pittsburgh Penguins,1.5,1.76
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,totals,Over,6.5,2.2
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,coolbet,totals,Under,6.5,1.68
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,h2h,Minnesota Wild,,1.43
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,h2h,Pittsburgh Penguins,,2.88
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,spreads,Minnesota Wild,-1.5,2.08
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,spreads,Pittsburgh Penguins,1.5,1.75
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,totals,Over,6.5,1.92
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betrivers,totals,Under,6.5,1.88
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,h2h,Minnesota Wild,,1.41
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,h2h,Pittsburgh Penguins,,2.98
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,spreads,Minnesota Wild,-1.5,2.08
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,spreads,Pittsburgh Penguins,1.5,1.76
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,totals,Over,6.5,2.0
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,fanduel,totals,Under,6.5,1.82
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,h2h,Minnesota Wild,,1.43
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,h2h,Pittsburgh Penguins,,2.95
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,spreads,Minnesota Wild,-1.5,2.1
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,spreads,Pittsburgh Penguins,1.5,1.74
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,totals,Over,6.5,1.98
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,betmgm,totals,Under,6.5,1.85
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,h2h,Minnesota Wild,,1.46
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,h2h,Pittsburgh Penguins,,3.1
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,h2h_lay,Minnesota Wild,,1.48
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,h2h_lay,Pittsburgh Penguins,,3.2
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,spreads,Minnesota Wild,-1.5,2.12
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,spreads,Pittsburgh Penguins,1.5,1.81
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,totals,Over,6.5,2.04
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,matchbook,totals,Under,6.5,1.9
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,h2h,Minnesota Wild,,1.45
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,h2h,Pittsburgh Penguins,,2.98
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,spreads,Minnesota Wild,-1.5,2.15
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,spreads,Pittsburgh Penguins,1.5,1.78
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,totals,Over,6.5,1.99
+2027-01-01T21:09:15Z,scheduled,ea45dd769f60f2e0e0770554f0f1d3fe,2027-01-01T23:10:00Z,Pittsburgh Penguins,Minnesota Wild,pinnacle,totals,Under,6.5,1.9
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,h2h,Florida Panthers,,1.77
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,h2h,Montréal Canadiens,,2.1
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,spreads,Florida Panthers,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,spreads,Montréal Canadiens,1.5,1.46
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,draftkings,totals,Under,6.5,1.77
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,h2h_3way,Florida Panthers,,2.2
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,h2h_3way,Montréal Canadiens,,2.8
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,spreads,Florida Panthers,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,spreads,Montréal Canadiens,1.5,1.44
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,totals,Over,5.5,1.65
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,coolbet,totals,Under,5.5,2.25
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,h2h,Florida Panthers,,1.69
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,h2h,Montréal Canadiens,,2.0
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,h2h_lay,Florida Panthers,,2.0
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,h2h_lay,Montréal Canadiens,,2.44
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,spreads,Florida Panthers,-1.5,2.48
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,spreads,Montréal Canadiens,1.5,1.42
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,totals,Over,6.5,1.96
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,matchbook,totals,Under,6.5,1.7
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,h2h,Florida Panthers,,1.76
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,h2h,Montréal Canadiens,,2.12
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,spreads,Florida Panthers,-1.5,2.85
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,spreads,Montréal Canadiens,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,totals,Over,6.5,1.97
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betrivers,totals,Under,6.5,1.83
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,h2h,Florida Panthers,,1.71
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,h2h,Montréal Canadiens,,2.16
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,spreads,Florida Panthers,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,spreads,Montréal Canadiens,1.5,1.44
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,totals,Over,5.5,1.71
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,fanduel,totals,Under,5.5,2.14
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,h2h,Florida Panthers,,1.74
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,h2h,Montréal Canadiens,,2.1
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,spreads,Florida Panthers,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,spreads,Montréal Canadiens,1.5,1.45
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,totals,Over,6.0,1.87
+2027-01-01T21:09:15Z,scheduled,f81750414c506f0dc6e6ec76f3dfab21,2027-01-02T18:10:00Z,Florida Panthers,Montréal Canadiens,betmgm,totals,Under,6.0,1.95
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,h2h,Detroit Red Wings,,2.2
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,h2h,Edmonton Oilers,,1.7
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,spreads,Detroit Red Wings,1.5,1.46
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,spreads,Edmonton Oilers,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,totals,Over,5.5,1.74
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,draftkings,totals,Under,5.5,2.14
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,h2h_3way,Detroit Red Wings,,2.85
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,h2h_3way,Edmonton Oilers,,2.2
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,spreads,Detroit Red Wings,1.5,1.45
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,spreads,Edmonton Oilers,-1.5,2.78
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,totals,Over,5.5,1.73
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,coolbet,totals,Under,5.5,2.12
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,h2h,Detroit Red Wings,,2.2
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,h2h,Edmonton Oilers,,1.7
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,spreads,Detroit Red Wings,1.5,1.45
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,spreads,Edmonton Oilers,-1.5,2.7
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,totals,Over,6.5,2.08
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betrivers,totals,Under,6.5,1.75
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,h2h,Detroit Red Wings,,2.14
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,h2h,Edmonton Oilers,,1.73
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,spreads,Detroit Red Wings,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,spreads,Edmonton Oilers,-1.5,2.86
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,totals,Over,5.5,1.81
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,fanduel,totals,Under,5.5,2.02
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,h2h,Detroit Red Wings,,2.14
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,h2h,Edmonton Oilers,,1.69
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,h2h_lay,Detroit Red Wings,,2.46
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,h2h_lay,Edmonton Oilers,,1.88
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,spreads,Detroit Red Wings,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,spreads,Edmonton Oilers,-1.5,2.64
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,totals,Over,5.5,1.69
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,matchbook,totals,Under,5.5,1.96
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,h2h,Detroit Red Wings,,2.22
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,h2h,Edmonton Oilers,,1.74
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,spreads,Detroit Red Wings,1.5,1.47
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,spreads,Edmonton Oilers,-1.5,2.83
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,totals,Over,6.0,1.99
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,pinnacle,totals,Under,6.0,1.9
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,h2h,Detroit Red Wings,,2.2
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,h2h,Edmonton Oilers,,1.69
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,spreads,Detroit Red Wings,1.5,1.44
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,spreads,Edmonton Oilers,-1.5,2.85
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,totals,Over,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,24d63aab529a18d41b492f81eb361a90,2027-01-02T20:30:00Z,Detroit Red Wings,Edmonton Oilers,betmgm,totals,Under,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,h2h,Boston Bruins,,2.2
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,h2h,Columbus Blue Jackets,,1.7
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,spreads,Boston Bruins,1.5,1.49
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,spreads,Columbus Blue Jackets,-1.5,2.7
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,totals,Over,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,draftkings,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,coolbet,h2h_3way,Boston Bruins,,2.8
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,coolbet,h2h_3way,Columbus Blue Jackets,,2.2
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,coolbet,spreads,Boston Bruins,1.5,1.44
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,coolbet,spreads,Columbus Blue Jackets,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,h2h,Boston Bruins,,2.17
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,h2h,Columbus Blue Jackets,,1.72
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,spreads,Boston Bruins,1.5,1.45
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,spreads,Columbus Blue Jackets,-1.5,2.75
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,totals,Over,6.5,1.92
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betrivers,totals,Under,6.5,1.88
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,h2h,Boston Bruins,,2.25
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,h2h,Columbus Blue Jackets,,1.67
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,spreads,Boston Bruins,1.5,1.49
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,spreads,Columbus Blue Jackets,-1.5,2.64
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,totals,Over,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,fanduel,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,h2h,Boston Bruins,,2.2
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,h2h,Columbus Blue Jackets,,1.69
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,spreads,Boston Bruins,1.5,1.48
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,spreads,Columbus Blue Jackets,-1.5,2.7
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,totals,Over,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,d0823f42c8b448c7a08fa6fff2503b2d,2027-01-03T00:10:00Z,Columbus Blue Jackets,Boston Bruins,betmgm,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,h2h,Buffalo Sabres,,2.05
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,h2h,Tampa Bay Lightning,,1.8
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,spreads,Buffalo Sabres,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,spreads,Tampa Bay Lightning,-1.5,3.05
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,draftkings,totals,Under,6.5,1.77
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,coolbet,h2h_3way,Buffalo Sabres,,2.63
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,coolbet,h2h_3way,Tampa Bay Lightning,,2.35
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,coolbet,spreads,Buffalo Sabres,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,coolbet,spreads,Tampa Bay Lightning,-1.5,3.0
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,h2h,Buffalo Sabres,,2.1
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,h2h,Tampa Bay Lightning,,1.77
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,spreads,Buffalo Sabres,1.5,1.42
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,spreads,Tampa Bay Lightning,-1.5,2.9
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betrivers,totals,Under,6.5,1.73
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,h2h,Buffalo Sabres,,2.04
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,h2h,Tampa Bay Lightning,,1.8
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,spreads,Buffalo Sabres,1.5,1.38
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,spreads,Tampa Bay Lightning,-1.5,3.05
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,totals,Over,5.5,1.72
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,fanduel,totals,Under,5.5,2.12
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,h2h,Buffalo Sabres,,2.05
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,h2h,Tampa Bay Lightning,,1.86
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,spreads,Buffalo Sabres,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,spreads,Tampa Bay Lightning,-1.5,3.13
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,totals,Over,6.0,1.89
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,pinnacle,totals,Under,6.0,1.97
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,h2h,Buffalo Sabres,,2.05
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,h2h,Tampa Bay Lightning,,1.77
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,spreads,Buffalo Sabres,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,spreads,Tampa Bay Lightning,-1.5,2.95
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,totals,Over,6.0,1.87
+2027-01-01T21:09:15Z,scheduled,8bc38d2280722e66aa67ba53bc6b13e9,2027-01-03T00:10:00Z,Tampa Bay Lightning,Buffalo Sabres,betmgm,totals,Under,6.0,1.95
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,h2h,Calgary Flames,,2.42
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,h2h,Winnipeg Jets,,1.59
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,spreads,Calgary Flames,1.5,1.54
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,spreads,Winnipeg Jets,-1.5,2.54
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,draftkings,totals,Under,6.5,1.77
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,coolbet,h2h_3way,Calgary Flames,,3.15
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,coolbet,h2h_3way,Winnipeg Jets,,1.99
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,coolbet,h2h_3way,Draw,,4.3
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,coolbet,spreads,Calgary Flames,1.5,1.53
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,coolbet,spreads,Winnipeg Jets,-1.5,2.52
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,h2h,Calgary Flames,,2.4
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,h2h,Winnipeg Jets,,1.6
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,spreads,Calgary Flames,1.5,1.54
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,spreads,Winnipeg Jets,-1.5,2.48
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,totals,Over,6.5,2.0
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betrivers,totals,Under,6.5,1.8
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,h2h,Calgary Flames,,2.42
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,h2h,Winnipeg Jets,,1.58
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,spreads,Calgary Flames,1.5,1.57
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,spreads,Winnipeg Jets,-1.5,2.42
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,fanduel,totals,Under,6.5,1.75
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,h2h,Calgary Flames,,2.42
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,h2h,Winnipeg Jets,,1.63
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,spreads,Calgary Flames,1.5,1.55
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,spreads,Winnipeg Jets,-1.5,2.6
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,totals,Over,6.0,1.89
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,pinnacle,totals,Under,6.0,1.98
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,h2h,Calgary Flames,,2.4
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,h2h,Winnipeg Jets,,1.59
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,spreads,Calgary Flames,1.5,1.61
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,spreads,Winnipeg Jets,-1.5,2.35
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,totals,Over,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,4b2e229062df9b71c197c28867f0ff33,2027-01-03T00:10:00Z,Winnipeg Jets,Calgary Flames,betmgm,totals,Under,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,h2h,Carolina Hurricanes,,1.33
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,h2h,Nashville Predators,,3.45
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,spreads,Carolina Hurricanes,-1.5,1.74
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,spreads,Nashville Predators,1.5,2.14
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,totals,Over,6.5,1.89
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,draftkings,totals,Under,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,coolbet,h2h_3way,Carolina Hurricanes,,1.57
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,coolbet,h2h_3way,Nashville Predators,,4.8
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,coolbet,h2h_3way,Draw,,4.95
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,coolbet,spreads,Carolina Hurricanes,-1.5,1.85
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,coolbet,spreads,Nashville Predators,1.5,1.96
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,h2h,Carolina Hurricanes,,1.33
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,h2h,Nashville Predators,,3.45
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,spreads,Carolina Hurricanes,-1.5,1.82
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,spreads,Nashville Predators,1.5,1.97
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,totals,Over,6.5,1.88
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betrivers,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,h2h,Carolina Hurricanes,,1.29
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,h2h,Nashville Predators,,3.75
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,spreads,Carolina Hurricanes,-1.5,1.7
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,spreads,Nashville Predators,1.5,2.16
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,totals,Over,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,fanduel,totals,Under,6.5,1.89
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,h2h,Carolina Hurricanes,,1.29
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,h2h,Nashville Predators,,3.8
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,spreads,Carolina Hurricanes,-2.5,2.35
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,spreads,Nashville Predators,2.5,1.62
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,totals,Over,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,904524d96407b9008b9afe628ddf1b43,2027-01-03T00:10:00Z,Carolina Hurricanes,Nashville Predators,betmgm,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,h2h,Minnesota Wild,,1.62
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,h2h,St Louis Blues,,2.36
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,spreads,Minnesota Wild,-1.5,2.54
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,spreads,St Louis Blues,1.5,1.54
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,totals,Over,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,draftkings,totals,Under,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,coolbet,h2h_3way,Minnesota Wild,,1.99
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,coolbet,h2h_3way,St Louis Blues,,3.15
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,coolbet,h2h_3way,Draw,,4.4
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,coolbet,spreads,Minnesota Wild,-1.5,2.47
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,coolbet,spreads,St Louis Blues,1.5,1.55
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,h2h,Minnesota Wild,,1.62
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,h2h,St Louis Blues,,2.34
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,spreads,Minnesota Wild,-1.5,2.48
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,spreads,St Louis Blues,1.5,1.54
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,totals,Over,6.5,2.04
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,fanduel,totals,Under,6.5,1.78
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,h2h,Minnesota Wild,,1.65
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,h2h,St Louis Blues,,2.3
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,spreads,Minnesota Wild,-1.5,2.55
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,spreads,St Louis Blues,1.5,1.5
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,totals,Over,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betrivers,totals,Under,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,h2h,Minnesota Wild,,1.62
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,h2h,St Louis Blues,,2.35
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,spreads,Minnesota Wild,-1.5,2.5
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,spreads,St Louis Blues,1.5,1.54
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,totals,Over,6.0,1.8
+2027-01-01T21:09:15Z,scheduled,bd2c9e29b45e324e4a4a3acea72f0cfd,2027-01-03T00:10:00Z,Minnesota Wild,St Louis Blues,betmgm,totals,Under,6.0,2.05
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,h2h,Ottawa Senators,,2.14
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,h2h,Washington Capitals,,1.74
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,spreads,Ottawa Senators,1.5,1.42
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,spreads,Washington Capitals,-1.5,2.95
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,totals,Over,5.5,1.74
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,draftkings,totals,Under,5.5,2.14
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,coolbet,h2h_3way,Ottawa Senators,,2.74
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,coolbet,h2h_3way,Washington Capitals,,2.26
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,coolbet,spreads,Ottawa Senators,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,coolbet,spreads,Washington Capitals,-1.5,2.85
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,h2h,Ottawa Senators,,2.1
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,h2h,Washington Capitals,,1.76
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,spreads,Ottawa Senators,-1.5,3.7
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,spreads,Washington Capitals,1.5,1.28
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,totals,Over,6.5,2.1
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betrivers,totals,Under,6.5,1.73
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,h2h,Ottawa Senators,,2.06
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,h2h,Washington Capitals,,1.78
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,spreads,Ottawa Senators,1.5,1.41
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,spreads,Washington Capitals,-1.5,2.94
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,totals,Over,6.5,2.16
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,fanduel,totals,Under,6.5,1.7
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,h2h,Ottawa Senators,,2.14
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,h2h,Washington Capitals,,1.79
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,spreads,Ottawa Senators,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,spreads,Washington Capitals,-1.5,2.99
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,totals,Over,6.0,1.94
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,pinnacle,totals,Under,6.0,1.93
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,h2h,Ottawa Senators,,2.1
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,h2h,Washington Capitals,,1.74
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,spreads,Ottawa Senators,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,spreads,Washington Capitals,-1.5,2.9
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,totals,Over,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,523f3ed1bb7ca897f32188d5d0ac973f,2027-01-03T00:10:00Z,Washington Capitals,Ottawa Senators,betmgm,totals,Under,6.0,1.91
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,h2h,San Jose Sharks,,2.2
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,h2h,Toronto Maple Leafs,,1.7
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,spreads,San Jose Sharks,1.5,1.49
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,spreads,Toronto Maple Leafs,-1.5,2.7
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,totals,Over,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,draftkings,totals,Under,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,coolbet,h2h_3way,San Jose Sharks,,2.74
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,coolbet,h2h_3way,Toronto Maple Leafs,,2.26
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,coolbet,spreads,San Jose Sharks,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,coolbet,spreads,Toronto Maple Leafs,-1.5,2.85
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,h2h,San Jose Sharks,,2.1
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,h2h,Toronto Maple Leafs,,1.77
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,spreads,San Jose Sharks,1.5,1.43
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,spreads,Toronto Maple Leafs,-1.5,2.8
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,totals,Over,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betrivers,totals,Under,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,h2h,San Jose Sharks,,2.22
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,h2h,Toronto Maple Leafs,,1.68
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,spreads,San Jose Sharks,1.5,1.48
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,spreads,Toronto Maple Leafs,-1.5,2.68
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,totals,Over,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,fanduel,totals,Under,6.5,1.91
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,h2h,San Jose Sharks,,2.2
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,h2h,Toronto Maple Leafs,,1.69
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,spreads,San Jose Sharks,1.5,1.5
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,spreads,Toronto Maple Leafs,-1.5,2.65
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,totals,Over,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,06206fcfecee73decb99d12ea54803fa,2027-01-03T00:10:00Z,San Jose Sharks,Toronto Maple Leafs,betmgm,totals,Under,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,h2h,Chicago Blackhawks,,3.5
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,h2h,Dallas Stars,,1.32
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,spreads,Chicago Blackhawks,1.5,2.05
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,spreads,Dallas Stars,-1.5,1.8
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,totals,Over,5.5,1.8
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,draftkings,totals,Under,5.5,2.05
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,coolbet,h2h_3way,Chicago Blackhawks,,4.95
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,coolbet,h2h_3way,Dallas Stars,,1.55
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,coolbet,h2h_3way,Draw,,5.0
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,coolbet,spreads,Chicago Blackhawks,1.5,1.96
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,coolbet,spreads,Dallas Stars,-1.5,1.85
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,h2h,Chicago Blackhawks,,3.6
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,h2h,Dallas Stars,,1.32
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,spreads,Chicago Blackhawks,1.5,1.97
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,spreads,Dallas Stars,-1.5,1.83
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,totals,Over,5.5,1.73
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betrivers,totals,Under,5.5,2.1
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,h2h,Chicago Blackhawks,,3.45
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,h2h,Dallas Stars,,1.32
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,spreads,Chicago Blackhawks,1.5,1.93
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,spreads,Dallas Stars,-1.5,1.89
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,totals,Over,5.5,1.88
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,fanduel,totals,Under,5.5,1.94
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,h2h,Chicago Blackhawks,,3.4
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,h2h,Dallas Stars,,1.33
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,spreads,Chicago Blackhawks,1.5,1.98
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,spreads,Dallas Stars,-1.5,1.85
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,totals,Over,5.5,1.83
+2027-01-01T21:09:15Z,scheduled,93a99f25db5262b0b1bf76b3c47b1b94,2027-01-03T01:10:00Z,Dallas Stars,Chicago Blackhawks,betmgm,totals,Under,5.5,2.0
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,h2h,Los Angeles Kings,,1.87
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,h2h,New Jersey Devils,,1.95
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,spreads,Los Angeles Kings,-1.5,3.05
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,spreads,New Jersey Devils,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,totals,Over,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,draftkings,totals,Under,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,coolbet,h2h_3way,Los Angeles Kings,,2.5
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,coolbet,h2h_3way,New Jersey Devils,,2.45
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,coolbet,h2h_3way,Draw,,4.2
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,coolbet,spreads,Los Angeles Kings,1.5,1.36
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,coolbet,spreads,New Jersey Devils,-1.5,3.18
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,h2h,Los Angeles Kings,,1.87
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,h2h,New Jersey Devils,,1.96
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,spreads,Los Angeles Kings,-1.5,3.05
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,spreads,New Jersey Devils,1.5,1.38
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,totals,Over,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,fanduel,totals,Under,6.5,1.87
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,h2h,Los Angeles Kings,,1.88
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,h2h,New Jersey Devils,,1.94
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,spreads,Los Angeles Kings,-1.5,3.2
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,spreads,New Jersey Devils,1.5,1.35
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,totals,Over,6.5,1.93
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betrivers,totals,Under,6.5,1.88
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,h2h,Los Angeles Kings,,1.87
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,h2h,New Jersey Devils,,1.95
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,spreads,Los Angeles Kings,1.5,1.4
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,spreads,New Jersey Devils,-1.5,3.0
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,totals,Over,6.5,1.95
+2027-01-01T21:09:15Z,scheduled,5a109fcbde347dd505fb86eb1949e97f,2027-01-03T02:10:00Z,Los Angeles Kings,New Jersey Devils,betmgm,totals,Under,6.5,1.87
