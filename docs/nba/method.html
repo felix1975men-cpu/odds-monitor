@@ -543,14 +543,22 @@ const DAYS = [
     {home:'Golden State Warriors', away:'Houston Rockets', line:218.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+--++',v:'+'}, total:211, res:'loss'}
   ]},
   {d:'2026-12-31', v:[
-    {home:'New Orleans Pelicans', away:'Los Angeles Lakers', line:226.5, cat:'2-1 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Phoenix Suns', away:'New York Knicks', line:213.5, cat:'2-1 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+-++-',v:'+'}, total:null, res:'pending'},
-    {home:'Indiana Pacers', away:'Orlando Magic', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Sacramento Kings', away:'Brooklyn Nets', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'--+++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
-    {home:'Atlanta Hawks', away:'Milwaukee Bucks', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:null, res:'pending'},
-    {home:'Cleveland Cavaliers', away:'Los Angeles Clippers', line:229.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'--++-',v:'-'}, x:{c:'-----',v:'-'}, total:null, res:'pending'},
-    {home:'Minnesota Timberwolves', away:'Denver Nuggets', line:230.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'-----',v:'-'}, total:null, res:'pending'},
-    {home:'Oklahoma City Thunder', away:'Miami Heat', line:229.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'--++-',v:'-'}, total:null, res:'pending'}
+    {home:'New Orleans Pelicans', away:'Los Angeles Lakers', line:226.5, cat:'2-1 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+++++',v:'+'}, total:227, res:'win'},
+    {home:'Phoenix Suns', away:'New York Knicks', line:213.5, cat:'2-1 ТБ', q:true, h:{c:'++--+',v:'+'}, a:{c:'+----',v:'-'}, x:{c:'+-++-',v:'+'}, total:223, res:'win'},
+    {home:'Indiana Pacers', away:'Orlando Magic', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'++++-',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:245, res:'win'},
+    {home:'Sacramento Kings', away:'Brooklyn Nets', line:224.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'--+++',v:'+'}, x:{c:'+++++',v:'+'}, total:234, res:'win'},
+    {home:'Atlanta Hawks', away:'Milwaukee Bucks', line:228.5, cat:'3-0 ТМ', q:true, h:{c:'-+-+-',v:'-'}, a:{c:'-----',v:'-'}, x:{c:'-----',v:'-'}, total:239, res:'loss'},
+    {home:'Cleveland Cavaliers', away:'Los Angeles Clippers', line:229.5, cat:'3-0 ТМ', q:true, h:{c:'+---+',v:'-'}, a:{c:'--++-',v:'-'}, x:{c:'-----',v:'-'}, total:258, res:'loss'},
+    {home:'Minnesota Timberwolves', away:'Denver Nuggets', line:230.5, cat:'3-0 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'-----',v:'-'}, total:237, res:'loss'},
+    {home:'Oklahoma City Thunder', away:'Miami Heat', line:229.5, cat:'3-0 ТМ', q:true, h:{c:'----+',v:'-'}, a:{c:'+----',v:'-'}, x:{c:'--++-',v:'-'}, total:223, res:'win'}
+  ]},
+  {d:'2027-01-01', v:[
+    {home:'Washington Wizards', away:'San Antonio Spurs', line:217.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'++---',v:'-'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Milwaukee Bucks', away:'Philadelphia 76ers', line:226.5, cat:'2-1 ТБ', q:true, h:{c:'+++--',v:'+'}, a:{c:'-----',v:'-'}, x:{c:'++-+-',v:'+'}, total:null, res:'pending'},
+    {home:'Utah Jazz', away:'Boston Celtics', line:225.5, cat:'2-1 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'----+',v:'-'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Houston Rockets', away:'Dallas Mavericks', line:220.5, cat:'2-1 ТМ', q:true, h:{c:'-----',v:'-'}, a:{c:'++++-',v:'+'}, x:{c:'--+--',v:'-'}, total:null, res:'pending'},
+    {home:'Detroit Pistons', away:'Orlando Magic', line:209.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++++',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'},
+    {home:'Toronto Raptors', away:'Los Angeles Clippers', line:217.5, cat:'3-0 ТБ', q:true, h:{c:'+++++',v:'+'}, a:{c:'+++-+',v:'+'}, x:{c:'+++++',v:'+'}, total:null, res:'pending'}
   ]}
 ];
 
@@ -921,14 +929,20 @@ const MARKS=[
   {d:"30 дек",g:"PHX - PHI",line:218.5,tot:240,h:"+++-+",a:"+++++",x:"+++++"},
   {d:"30 дек",g:"UTAH - NY",line:226.5,tot:226,h:"+++++",a:"-----",x:"+++++"},
   {d:"30 дек",g:"GS - HOU",line:218.5,tot:211,h:"+++++",a:"+++++",x:"+--++"},
-  {d:"31 дек",g:"ATL - MIL",line:228.5,h:"-+-+-",a:"-----",x:"-----"},
-  {d:"31 дек",g:"CLE - LAC",line:229.5,h:"+---+",a:"--++-",x:"-----"},
-  {d:"31 дек",g:"IND - ORL",line:217.5,h:"++++-",a:"+++-+",x:"+++++"},
-  {d:"31 дек",g:"MIN - DEN",line:230.5,h:"-----",a:"+----",x:"-----"},
-  {d:"31 дек",g:"SAC - BKN",line:224.5,h:"+++++",a:"--+++",x:"+++++"},
-  {d:"31 дек",g:"NO - LAL",line:226.5,h:"++--+",a:"+----",x:"+++++"},
-  {d:"31 дек",g:"OKC - MIA",line:229.5,h:"----+",a:"+----",x:"--++-"},
-  {d:"31 дек",g:"PHX - NY",line:213.5,h:"++--+",a:"+----",x:"+-++-"}
+  {d:"31 дек",g:"ATL - MIL",line:228.5,tot:239,h:"-+-+-",a:"-----",x:"-----"},
+  {d:"31 дек",g:"CLE - LAC",line:229.5,tot:258,h:"+---+",a:"--++-",x:"-----"},
+  {d:"31 дек",g:"IND - ORL",line:217.5,tot:245,h:"++++-",a:"+++-+",x:"+++++"},
+  {d:"31 дек",g:"MIN - DEN",line:230.5,tot:237,h:"-----",a:"+----",x:"-----"},
+  {d:"31 дек",g:"SAC - BKN",line:224.5,tot:234,h:"+++++",a:"--+++",x:"+++++"},
+  {d:"31 дек",g:"NO - LAL",line:226.5,tot:227,h:"++--+",a:"+----",x:"+++++"},
+  {d:"31 дек",g:"OKC - MIA",line:229.5,tot:223,h:"----+",a:"+----",x:"--++-"},
+  {d:"31 дек",g:"PHX - NY",line:213.5,tot:223,h:"++--+",a:"+----",x:"+-++-"},
+  {d:"1 янв",g:"WSH - SA",line:217.5,h:"+++++",a:"++---",x:"+++++"},
+  {d:"1 янв",g:"DET - ORL",line:209.5,h:"+++++",a:"+++++",x:"+++++"},
+  {d:"1 янв",g:"TOR - LAC",line:217.5,h:"+++++",a:"+++-+",x:"+++++"},
+  {d:"1 янв",g:"MIL - PHI",line:226.5,h:"+++--",a:"-----",x:"++-+-"},
+  {d:"1 янв",g:"HOU - DAL",line:220.5,h:"-----",a:"++++-",x:"--+--"},
+  {d:"1 янв",g:"UTAH - BOS",line:225.5,h:"+++++",a:"----+",x:"+++++"}
 ];
 const wrc=p=>(p===null||p===undefined||isNaN(p))?"":p>50?"pos":p<50?"neg":"neu";
 (function(){
