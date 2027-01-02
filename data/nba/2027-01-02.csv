@@ -3025,3 +3025,770 @@ snapshot_utc,mode,event_id,commence_utc,home,away,book,market,outcome,point,pric
 2027-01-02T01:20:41Z,closing,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,alternate_totals,Under,221.5,1.81
 2027-01-02T01:20:41Z,closing,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,alternate_totals,Under,222.0,1.76
 2027-01-02T01:20:41Z,closing,73848306120bddb1683f27c1ce84357a,2027-01-02T01:40:00Z,Houston Rockets,Dallas Mavericks,pinnacle,alternate_totals,Under,222.5,1.74
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,h2h,Boston Celtics,,1.27
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,h2h,Utah Jazz,,3.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,spreads,Boston Celtics,-8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,spreads,Utah Jazz,8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,totals,Under,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,h2h,Boston Celtics,,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,h2h,Utah Jazz,,4.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,spreads,Boston Celtics,-9.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,spreads,Utah Jazz,9.5,1.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,totals,Under,224.5,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,h2h,Boston Celtics,,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,h2h,Utah Jazz,,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,spreads,Boston Celtics,-9.0,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,spreads,Utah Jazz,9.0,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,totals,Over,224.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,totals,Under,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,h2h,Boston Celtics,,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,h2h,Utah Jazz,,3.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,spreads,Boston Celtics,-8.5,1.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,spreads,Utah Jazz,8.5,1.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,totals,Over,224.5,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,totals,Under,224.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betsson,h2h,Boston Celtics,,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betsson,h2h,Utah Jazz,,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betsson,totals,Over,224.5,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betsson,totals,Under,224.5,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,h2h,Boston Celtics,,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,h2h,Utah Jazz,,3.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,spreads,Boston Celtics,-8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,spreads,Utah Jazz,8.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,totals,Under,224.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,h2h,Boston Celtics,,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,h2h,Utah Jazz,,3.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,spreads,Boston Celtics,-8.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,spreads,Utah Jazz,8.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,totals,Over,224.0,1.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,totals,Under,224.0,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betfair_ex_eu,h2h,Boston Celtics,,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betfair_ex_eu,h2h,Utah Jazz,,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betfair_ex_eu,h2h_lay,Boston Celtics,,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betfair_ex_eu,h2h_lay,Utah Jazz,,4.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,h2h,Boston Celtics,,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,h2h,Utah Jazz,,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,h2h_lay,Boston Celtics,,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,h2h_lay,Utah Jazz,,4.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,spreads,Boston Celtics,-9.0,2.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,spreads,Utah Jazz,9.0,1.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,totals,Over,224.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,matchbook,totals,Under,224.5,1.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,22.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,21.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,20.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,19.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,18.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,17.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,16.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,15.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,14.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,13.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,12.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,11.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,10.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,9.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,8.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,7.5,1.09
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,6.5,1.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,5.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,4.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,3.5,1.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,2.5,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,1.5,1.27
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-1.5,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-2.5,1.36
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-3.5,1.41
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-4.5,1.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-5.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-6.5,1.64
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-7.5,1.76
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-9.5,2.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-10.5,2.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-11.5,2.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-12.5,2.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-13.5,2.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-14.5,2.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-15.5,3.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-16.5,3.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-17.5,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-18.5,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-19.5,4.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-20.5,4.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-21.5,5.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-22.5,5.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-23.5,6.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-24.5,6.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-25.5,7.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-26.5,7.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-27.5,8.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-28.5,9.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-29.5,10.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-30.5,11.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-31.5,12.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-32.5,12.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-33.5,14.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-34.5,15.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-35.5,15.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Boston Celtics,-36.5,19.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-23.5,34.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-22.5,31.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-21.5,23.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-20.5,23.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-19.5,21.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-18.5,19.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-17.5,15.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-16.5,15.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-15.5,14.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-14.5,14.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-13.5,13.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-12.5,12.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-11.5,11.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-10.5,10.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-9.5,9.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-8.5,8.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-7.5,7.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-6.5,6.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-5.5,5.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-4.5,4.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-3.5,4.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-2.5,3.85
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,-1.5,3.65
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,1.5,3.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,2.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,3.5,2.86
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,4.5,2.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,5.5,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,6.5,2.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,7.5,2.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,9.5,1.81
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,10.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,11.5,1.59
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,12.5,1.52
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,13.5,1.44
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,14.5,1.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,15.5,1.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,16.5,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,17.5,1.28
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,18.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,19.5,1.22
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,20.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,21.5,1.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,22.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,23.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,24.5,1.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,25.5,1.09
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,26.5,1.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,27.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,28.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,29.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,30.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,31.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,32.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,33.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,34.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,35.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_spreads,Utah Jazz,36.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,186.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,187.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,188.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,189.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,190.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,191.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,192.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,193.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,194.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,195.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,196.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,197.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,198.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,199.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,200.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,201.5,1.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,202.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,203.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,204.5,1.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,205.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,206.5,1.13
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,207.5,1.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,208.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,209.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,210.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,211.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,212.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,213.5,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,214.5,1.33
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,215.5,1.37
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,216.5,1.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,217.5,1.47
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,218.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,219.5,1.57
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,220.5,1.62
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,221.5,1.69
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,222.5,1.76
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,223.5,1.83
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,225.5,1.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,226.5,2.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,227.5,2.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,228.5,2.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,229.5,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,230.5,2.54
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,231.5,2.66
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,232.5,2.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,233.5,3.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,234.5,3.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,235.5,3.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,236.5,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,237.5,3.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,238.5,4.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,239.5,4.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,240.5,4.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,241.5,5.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,242.5,5.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,243.5,6.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,244.5,6.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,245.5,7.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,246.5,7.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,247.5,8.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,248.5,9.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,249.5,10.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,250.5,11.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,251.5,12.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,252.5,13.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,253.5,14.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,254.5,15.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,255.5,16.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,256.5,17.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,257.5,19.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,258.5,22.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,259.5,25.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,260.5,27.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,261.5,30.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,262.5,34.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,263.5,37.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Over,264.5,44.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,186.5,51.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,187.5,42.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,188.5,37.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,189.5,33.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,190.5,29.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,191.5,25.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,192.5,22.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,193.5,20.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,194.5,17.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,195.5,16.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,196.5,15.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,197.5,13.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,198.5,12.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,199.5,11.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,200.5,10.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,201.5,9.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,202.5,8.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,203.5,7.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,204.5,7.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,205.5,6.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,206.5,6.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,207.5,5.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,208.5,5.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,209.5,4.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,210.5,4.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,211.5,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,212.5,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,213.5,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,214.5,3.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,215.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,216.5,2.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,217.5,2.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,218.5,2.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,219.5,2.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,220.5,2.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,221.5,2.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,222.5,2.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,223.5,1.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,225.5,1.85
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,226.5,1.77
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,227.5,1.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,228.5,1.65
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,229.5,1.59
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,230.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,231.5,1.49
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,232.5,1.44
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,233.5,1.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,234.5,1.36
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,235.5,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,236.5,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,237.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,238.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,239.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,240.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,241.5,1.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,242.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,243.5,1.13
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,244.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,245.5,1.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,246.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,247.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,248.5,1.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,249.5,1.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,250.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,251.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,252.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,253.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,254.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,255.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,256.5,1.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,257.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,258.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,259.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,260.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,261.5,1.02
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,262.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,263.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,fanduel,alternate_totals,Under,264.5,1.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-17.5,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-13.5,2.55
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-1.5,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-8.5,1.82
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-10.5,2.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-19.5,4.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,2.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,1.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-11.5,2.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-20.5,4.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-5.5,1.55
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-18.5,3.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-3.5,1.38
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-14.5,2.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,0.5,1.24
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-16.5,3.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-12.5,2.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-4.5,1.44
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-9.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-15.5,3.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-0.5,1.24
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-2.5,1.33
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-21.5,5.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-7.5,1.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Boston Celtics,-6.5,1.63
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,17.5,1.27
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,13.5,1.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,1.5,3.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,8.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,10.5,1.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,19.5,1.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,-2.5,4.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,-1.5,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,11.5,1.65
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,20.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,5.5,2.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,18.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,3.5,2.85
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,14.5,1.41
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,-0.5,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,16.5,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,12.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,4.5,2.63
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,9.5,1.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,15.5,1.36
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,0.5,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,2.5,3.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,21.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,7.5,2.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_spreads,Utah Jazz,6.5,2.28
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,230.5,2.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,206.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,242.5,5.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,223.5,1.83
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,229.5,2.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,209.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,240.5,4.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,217.5,1.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,238.5,3.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,220.5,1.61
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,215.5,1.38
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,222.5,1.76
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,221.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,228.5,2.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,236.5,3.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,211.5,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,208.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,218.5,1.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,213.5,1.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,231.5,2.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,235.5,3.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,207.5,1.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,239.5,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,234.5,3.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,243.5,5.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,241.5,4.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,232.5,2.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,214.5,1.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,227.5,2.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,237.5,3.65
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,233.5,2.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,219.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,212.5,1.28
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,216.5,1.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,210.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,225.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,226.5,2.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Over,205.5,1.13
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,230.5,1.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,206.5,5.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,242.5,1.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,223.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,229.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,209.5,4.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,240.5,1.19
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,217.5,2.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,238.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,220.5,2.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,215.5,2.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,222.5,2.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,221.5,2.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,228.5,1.61
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,236.5,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,211.5,3.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,208.5,4.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,218.5,2.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,213.5,3.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,231.5,1.47
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,235.5,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,207.5,4.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,239.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,234.5,1.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,243.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,241.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,232.5,1.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,214.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,227.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,237.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,233.5,1.38
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,219.5,2.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,212.5,3.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,216.5,2.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,210.5,3.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,225.5,1.82
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,224.5,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,226.5,1.76
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betrivers,alternate_totals,Under,205.5,5.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Boston Celtics,-8.0,1.81
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Boston Celtics,-10.0,2.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Boston Celtics,-8.5,1.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Boston Celtics,-9.5,1.99
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Boston Celtics,-9.0,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Utah Jazz,8.0,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Utah Jazz,10.0,1.77
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Utah Jazz,8.5,1.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Utah Jazz,9.5,1.86
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_spreads,Utah Jazz,9.0,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Over,224.0,1.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Over,224.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Over,225.0,1.99
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Over,223.5,1.86
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Over,225.5,2.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Under,224.0,1.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Under,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Under,225.0,1.86
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Under,223.5,1.99
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,coolbet,alternate_totals,Under,225.5,1.82
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-31.5,10.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-30.5,9.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-29.5,8.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-28.5,7.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-27.5,7.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-26.5,6.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-25.5,6.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-24.5,5.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-23.5,5.27
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-22.5,4.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-21.5,4.51
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-20.5,4.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-19.5,3.89
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-18.5,3.58
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-17.5,3.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-16.5,3.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-15.5,2.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-14.5,2.77
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-13.5,2.64
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-12.5,2.51
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-11.5,2.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-10.5,2.19
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-9.5,2.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-7.5,1.81
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-6.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-5.5,1.59
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-4.5,1.51
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-3.5,1.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-2.5,1.37
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,-1.5,1.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,1.5,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,2.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,3.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,4.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,5.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,6.5,1.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,7.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,8.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,9.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Boston Celtics,10.5,1.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,31.5,1.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,30.5,1.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,29.5,1.07
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,28.5,1.08
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,27.5,1.09
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,26.5,1.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,25.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,24.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,23.5,1.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,22.5,1.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,21.5,1.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,20.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,19.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,18.5,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,17.5,1.33
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,16.5,1.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,15.5,1.39
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,14.5,1.44
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,13.5,1.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,12.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,11.5,1.62
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,10.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,9.5,1.78
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,7.5,2.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,6.5,2.18
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,5.5,2.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,4.5,2.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,3.5,2.82
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,2.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,1.5,3.37
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-1.5,3.98
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-2.5,4.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-3.5,4.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-4.5,5.63
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-5.5,6.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-6.5,7.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-7.5,7.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-8.5,8.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-9.5,9.7
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_spreads,Utah Jazz,-10.5,10.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,203.5,1.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,204.5,1.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,205.5,1.13
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,206.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,207.5,1.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,208.5,1.19
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,209.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,210.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,211.5,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,212.5,1.28
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,213.5,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,214.5,1.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,215.5,1.38
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,216.5,1.41
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,217.5,1.46
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,218.5,1.51
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,219.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,220.5,1.61
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,221.5,1.67
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,222.5,1.73
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,223.5,1.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,225.5,1.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,226.5,2.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,227.5,2.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,228.5,2.22
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,229.5,2.32
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,230.5,2.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,231.5,2.58
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,232.5,2.71
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,233.5,2.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,234.5,3.04
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,235.5,3.24
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,236.5,3.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,237.5,3.67
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,238.5,3.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,239.5,4.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,240.5,4.41
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,241.5,4.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,242.5,5.03
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,243.5,5.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,244.5,5.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,245.5,6.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,246.5,6.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Over,247.5,6.94
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,203.5,6.96
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,204.5,6.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,205.5,5.96
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,206.5,5.54
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,207.5,5.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,208.5,4.78
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,209.5,4.46
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,210.5,4.19
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,211.5,3.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,212.5,3.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,213.5,3.46
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,214.5,3.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,215.5,3.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,216.5,2.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,217.5,2.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,218.5,2.57
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,219.5,2.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,220.5,2.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,221.5,2.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,222.5,2.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,223.5,2.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,225.5,1.84
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,226.5,1.78
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,227.5,1.71
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,228.5,1.66
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,229.5,1.61
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,230.5,1.56
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,231.5,1.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,232.5,1.46
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,233.5,1.42
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,234.5,1.38
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,235.5,1.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,236.5,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,237.5,1.28
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,238.5,1.26
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,239.5,1.23
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,240.5,1.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,241.5,1.19
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,242.5,1.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,243.5,1.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,244.5,1.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,245.5,1.12
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,246.5,1.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,draftkings,alternate_totals,Under,247.5,1.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-10.5,2.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-5.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-6.5,1.62
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-7.5,1.71
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-8.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-17.5,3.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-13.5,2.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-16.5,3.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-3.5,1.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-2.5,1.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-18.5,4.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-9.5,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-12.5,2.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-11.5,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,1.5,1.24
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-14.5,3.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-15.5,3.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-4.5,1.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Boston Celtics,-1.5,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,10.5,1.62
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,5.5,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,6.5,2.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,7.5,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,8.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,17.5,1.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,13.5,1.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,16.5,1.29
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,3.5,2.85
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,2.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,18.5,1.22
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,9.5,1.74
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,12.5,1.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,11.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,-1.5,3.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,14.5,1.36
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,15.5,1.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,4.5,2.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_spreads,Utah Jazz,1.5,3.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,223.5,1.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,226.5,2.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,227.5,2.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,224.5,1.91
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,225.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,230.5,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,231.5,2.55
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,228.5,2.2
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,217.5,1.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,232.5,2.65
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,229.5,2.3
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,220.5,1.61
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,215.5,1.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,222.5,1.71
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,218.5,1.5
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,233.5,2.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,216.5,1.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,221.5,1.67
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,219.5,1.54
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,234.5,2.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Over,214.5,1.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,223.5,1.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,226.5,1.74
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,227.5,1.69
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,224.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,225.5,1.8
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,230.5,1.53
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,231.5,1.48
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,228.5,1.62
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,217.5,2.6
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,232.5,1.44
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,229.5,1.57
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,220.5,2.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,215.5,2.9
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,222.5,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,218.5,2.45
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,233.5,1.43
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,216.5,2.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,221.5,2.15
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,219.5,2.35
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,234.5,1.36
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,betmgm,alternate_totals,Under,214.5,3.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-8.5,1.93
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-11.0,2.34
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-10.5,2.25
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-10.0,2.17
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-9.5,2.09
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-9.0,2.0
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-8.0,1.85
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-7.5,1.78
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-7.0,1.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-6.5,1.68
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Boston Celtics,-6.0,1.63
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,8.5,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,11.0,1.66
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,10.5,1.71
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,10.0,1.76
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,9.5,1.82
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,9.0,1.88
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,8.0,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,7.5,2.14
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,7.0,2.22
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,6.5,2.31
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_spreads,Utah Jazz,6.0,2.4
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,224.0,1.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,221.5,1.72
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,222.0,1.75
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,222.5,1.79
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,223.0,1.83
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,223.5,1.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,224.5,1.95
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,225.0,2.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,225.5,2.05
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,226.0,2.11
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Over,226.5,2.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,224.0,1.97
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,221.5,2.21
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,222.0,2.16
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,222.5,2.1
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,223.0,2.06
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,223.5,2.01
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,224.5,1.92
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,225.0,1.87
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,225.5,1.83
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,226.0,1.79
+2027-01-02T02:20:48Z,closing,1ab2241c43e97bc22420e000a1521e9e,2027-01-02T02:40:00Z,Utah Jazz,Boston Celtics,pinnacle,alternate_totals,Under,226.5,1.75
